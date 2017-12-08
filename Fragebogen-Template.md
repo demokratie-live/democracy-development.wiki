@@ -11,17 +11,17 @@ Es dauert nicht länger als 3 Minuten, versprochen. Bis am Freitag, 08.12. 10:00
 
 Herzliche Grüße, Magnus Rembold & Team DEMOCRACY https://democracy-deutschland.de/#!wir
 
-RÜCKSCHLÜSSE
+### RÜCKSCHLÜSSE
 
 - 01 ${SCHLUSS_1}
 - 02 ${SCHLUSS_2}
 - 0N ${SCHLUSS_N}
 
-${SCHLUSS_1}<br>
+#### ${SCHLUSS_1}
 ${SCHLUSS_1_TEXT}
 
-${SCHLUSS_2}<br>
+#### ${SCHLUSS_2}
 ${SCHLUSS_2_TEXT}
 
-${SCHLUSS_N}<br>
+#### ${SCHLUSS_N}
 ${SCHLUSS_N_TEXT}
