@@ -82,7 +82,7 @@ Typeform: Internet-Service, mit dem wir die Befragung aller Spenderinnen durchf�
 
 # Rückschlüsse
 
-[Anonymisierte Ergebnisse des Fragebogens 02 können Sie hier einsehen](https://democracyapp.typeform.com/report/sdCSFv/ClEBj2elHUbiggaw)
+[Anonymisierte Ergebnisse des Fragebogens 02](https://democracyapp.typeform.com/report/sdCSFv/ClEBj2elHUbiggaw)
 
 # Ausgewählte Rückmeldungen
 
