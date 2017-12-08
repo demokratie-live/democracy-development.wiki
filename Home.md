@@ -1,3 +1,8 @@
 Welcome to the democracy-app wiki!
 
-[[Fragebogen 01|fragebogen_01]]
+# Fragebögen
+
+TODO: Intention
+
+- [[Fragebogen 01|Fragebogen 01]]
+- [[Fragebogen 02|Fragebogen 02]]
