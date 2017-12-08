@@ -13,9 +13,11 @@ Herzliche Grüße, Magnus Rembold & Team DEMOCRACY https://democracy-deutschland
 
 RÜCKSCHLÜSSE
 
-01 ${SCHLUSS_1}<br>
-02 ${SCHLUSS_2}<br>
-0N ${SCHLUSS_N}
+01 Kennen Sie unsere Online-Demo der DEMOCRACY App?<br>
+02 Warum konnten Sie sie noch nicht ansehen?<br>
+03 Was hat Ihnen am besten gefallen?<br>
+04 Möchten Sie unsere E-Mails schön formatiert als HTML-E-Mail empfangen?<br>
+05 Dürfen wir Ihnen einen personalisierten Link zur Umfrage senden?
 
 Anonymisierte Ergebnisse der letzten Umfrage können Sie hier einsehen:<br>
 https://democracyapp.typeform.com/report/sdCSFv/ClEBj2elHUbiggaw
@@ -26,5 +28,11 @@ ${SCHLUSS_1_TEXT}
 ${SCHLUSS_2}<br>
 ${SCHLUSS_2_TEXT}
 
-${SCHLUSS_N}<br>
-${SCHLUSS_N_TEXT}
+${SCHLUSS_3}<br>
+${SCHLUSS_3_TEXT}
+
+${SCHLUSS_4}<br>
+${SCHLUSS_4_TEXT}
+
+${SCHLUSS_5}<br>
+${SCHLUSS_5_TEXT}
