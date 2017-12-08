@@ -72,3 +72,8 @@ Startnext: Internet-Service, mit dem wir das Crowdfunding für das Projekt durch
 Typeform: Internet-Service, mit dem wir die Befragung aller Spenderinnen durchführen
 
 # Rückschlüsse
+
+[Anonymisierte Ergebnisse des Fragebogens 02 können Sie hier einsehen](https://democracyapp.typeform.com/report/sdCSFv/ClEBj2elHUbiggaw)
+
+# Feedback
+
