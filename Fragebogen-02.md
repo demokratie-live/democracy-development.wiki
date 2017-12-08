@@ -24,11 +24,11 @@ https://democracy-deutschland.de/#!wir
 
 RÜCKSCHLÜSSE
 
-01 Anrede
-02 Turnus der E-Mail
-03 E-Mail Programm
-04 Typeform als Befragungsinstrument
-05 Nachverfolgbarkeit der Antworten
+01 Anrede<br>
+02 Turnus der E-Mail<br>
+03 E-Mail Programm<br>
+04 Typeform als Befragungsinstrument<br>
+05 Nachverfolgbarkeit der Antworten<br>
 06 Begriffsklärung, Unklarheiten
 
 Anonymisierte Ergebnisse der Umfrage können Sie hier einsehen:
