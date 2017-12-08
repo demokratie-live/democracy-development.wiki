@@ -1,6 +1,6 @@
 Der Fragebogen 01 wurde am 02.12.2017 an ~ 540 Spender versendet und am XX.12.2017 ausgewertet
 
-# Anschreiben: 📱 DEMOCRACY App: Ihre Meinung ist gefragt
+# 📱 DEMOCRACY App: Ihre Meinung ist gefragt
 (Liebe|Lieber) ${NAME},
 
 VIELEN DANK für die Unterstützung der DEMOCRACY App auf Startnext!
