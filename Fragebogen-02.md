@@ -1,6 +1,6 @@
 Der Fragebogen 02 wurde am 05.12.2017 an ~ 545 Spender versendet und am 08.12.2017 ausgewertet
 
-# Anschreiben: 📱 DEMOCRACY App: Dickes Danke & weiter...
+# 📱 DEMOCRACY App: Dickes Danke & weiter...
 (Liebe|Lieber) ${NAME},
 
 VIELEN DANK für die rege Teilnahme an der ersten Umfrage. Wir hatten eine Beantwortungsquote von über 49%. Sensationell!
