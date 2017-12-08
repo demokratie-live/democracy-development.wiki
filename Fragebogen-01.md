@@ -28,7 +28,7 @@ Alexander Friedland
 
 # Rückschlüsse
 
-[Anonymisierte Ergebnisse der Umfrage können Sie hier einsehen](https://democracyapp.typeform.com/report/jDejeM/q7RXVqNkdJKjaM5X)
+[Anonymisierte Ergebnisse des Fragebogens 01 können Sie hier einsehen](https://democracyapp.typeform.com/report/jDejeM/q7RXVqNkdJKjaM5X)
 
 
 ## Anrede
