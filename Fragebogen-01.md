@@ -1,5 +1,13 @@
 Der Fragebogen 01 wurde am 02.12.2017 an ~ 540 Spender versendet und am XX.12.2017 ausgewertet
 
+Folgende Fragen wurden gestellt:
+- Möchten Sie in den Umfragen per "Sie" angeredet werden?
+- Wären Sie bereit, uns täglich maximal 3 Minuten zu helfen?
+- Welches Gerät nutzen Sie normalerweise?
+- Welches Programm benutzen Sie, um E-Mail zu lesen?
+
+[Fragebogen ansehen](https://democracyapp.typeform.com/to/jDejeM)
+
 # 📱 DEMOCRACY App: Ihre Meinung ist gefragt
 (Liebe|Lieber) ${NAME},
 
