@@ -1,5 +1,14 @@
 Der Fragebogen 02 wurde am 05.12.2017 an ~ 545 Spender versendet und am 08.12.2017 ausgewertet
 
+Folgende Fragen wurden gestellt:
+- Kennen Sie unsere Online-Demo der DEMOCRACY App?
+- Warum konnten Sie sie noch nicht ansehen?
+- Was hat Ihnen am besten gefallen?
+- Möchten Sie unsere E-Mails schön formatiert als HTML-E-Mail empfangen?
+- Dürfen wir Ihnen einen personalisierten Link zur Umfrage senden?
+
+[Fragebogen ansehen](https://democracyapp.typeform.com/to/sdCSFv)
+
 # 📱 DEMOCRACY App: Dickes Danke & weiter...
 (Liebe|Lieber) ${NAME},
 
