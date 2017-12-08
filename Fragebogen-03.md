@@ -17,7 +17,7 @@ Herzliche Grüße, Magnus Rembold & Team DEMOCRACY https://democracy-deutschland
 - 02 ${SCHLUSS_2}
 - 0N ${SCHLUSS_N}
 
-Anonymisierte Ergebnisse der Umfrage können Sie hier einsehen:<br>
+Anonymisierte Ergebnisse der letzten Umfrage können Sie hier einsehen:<br>
 https://democracyapp.typeform.com/report/sdCSFv/ClEBj2elHUbiggaw
 
 #### ${SCHLUSS_1}
