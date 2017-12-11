@@ -3,6 +3,7 @@ Der Fragebogen 03 wurde am XX.12.2017 an ~ XXX Spender versendet und am XX.12.20
 Folgende Fragen wurden gestellt:
 - **VORSCHLAG** Schätzen Sie, wieviele Leute, die App herunterladen/Die Seite aufrufen - würden? 0 / 70 / 707 / 7.070 / 70.707 / 707.707?
 - **VORSCHLAG** Sind Sie mit der derzeitigen Politik eher unzufrieden oder eher zufrieden? zufrieden / unzufrieden / sehr unzufrieden / sehr zufrieden / es ist ok / ich interessiere mich nicht für Politik
+- **VORSCHLAG** Werden unsere EMails bei Ihnen als SPAM markiert? Ja/Nein/Ich habe keinen Spamfilter/Weis nicht/Other
 
 [Fragebogen ansehen]()
 
