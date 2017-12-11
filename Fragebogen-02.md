@@ -15,8 +15,8 @@ Folgende Fragen wurden gestellt:
 VIELEN DANK für die rege Teilnahme an der ersten Umfrage. Wir hatten eine Beantwortungsquote von über 49%. Sensationell!
 
 Unsere Rückschlüsse aus den Antworten finden Sie weiter unten im Text. 
-Unsere nächsten Fragen haben wir hier zusammengestellt:
-https://democracyapp.typeform.com/to/sdCSFv
+Unsere nächsten Fragen haben wir hier zusammengestellt:  
+https://democracyapp.typeform.com/to/xxx
 
 Es dauert nicht länger als 3 Minuten, versprochen.
 Bis am Freitag, 08.12. 10:00 Uhr ist die Umfrage offen.
