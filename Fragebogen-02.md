@@ -7,9 +7,9 @@ Folgende Fragen wurden gestellt:
 - Möchten Sie unsere E-Mails schön formatiert als HTML-E-Mail empfangen?
 - Dürfen wir Ihnen einen personalisierten Link zur Umfrage senden?
 
-[Fragebogen ansehen](https://democracyapp.typeform.com/to/sdCSFv)
 
 # 📱 DEMOCRACY App: Dickes Danke & weiter...
+
 (Liebe|Lieber) ${NAME},
 
 VIELEN DANK für die rege Teilnahme an der ersten Umfrage. Wir hatten eine Beantwortungsquote von über 49%. Sensationell!
@@ -23,14 +23,14 @@ Bis am Freitag, 08.12. 10:00 Uhr ist die Umfrage offen.
 Wenn es Ihnen NICHT möglich sein sollte, zu antworten, egal aus welchem Grund, würden wir uns über eine E-Mail freuen an:
 contact@democracy-deutschland.de
 Wenn Sie keine weitere E-Mail mehr erhalten wollen, schreiben Sie uns bitte auch.
-
-
+  
+  
 Herzliche Grüße,
 Magnus Rembold & Team DEMOCRACY
 https://democracy-deutschland.de/#!wir
-
-
-
+  
+  
+  
 RÜCKSCHLÜSSE
 
 01 Anrede<br>
