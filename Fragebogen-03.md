@@ -7,41 +7,71 @@ Folgende Fragen wurden gestellt:
 
 [Fragebogen ansehen]()
 
-# 📱 DEMOCRACY App: ${TITLE}
+# 📱 DEMOCRACY App: Politikverdrossenheit?
 
 (Liebe|Lieber) ${NAME},
 
-VIELEN DANK ${TEXT_DANKE}
+VIELEN DANK für die immer noch rege Teilnahme an der zweiten Umfrage. Wir hatten leider nur noch eine Beantwortungsquote von etwa 39%, sind aber guter Dinge, dass das wieder steigen wird.
 
-${TEXT_FRAGEBOGEN}<br>
-${LINK_TYPEFORM}
+Unsere Rückschlüsse aus den Antworten finden Sie weiter unten im Text. 
+Unsere nächsten Fragen haben wir hier zusammengestellt:
+https://democracyapp.typeform.com/to/xxx
 
-Es dauert nicht länger als 3 Minuten, versprochen. Bis am Freitag, 08.12. 10:00 Uhr ist die Umfrage offen. Wenn es Ihnen NICHT möglich sein sollte, zu antworten, egal aus welchem Grund, würden wir uns über eine E-Mail freuen an: contact@democracy-deutschland.de Wenn Sie keine weitere E-Mail mehr erhalten wollen, schreiben Sie uns bitte ebenfalls.
+Es dauert wieder nicht länger als 3 Minuten, versprochen.
+Bis am Donnerstag, 14.12. 10:00 Uhr ist die Umfrage offen.
+Wenn es Ihnen NICHT möglich sein sollte, zu antworten, egal aus welchem Grund, würden wir uns über eine E-Mail freuen an: contact@democracy-deutschland.de
+Wenn Sie keine weitere E-Mail mehr erhalten wollen, schreiben Sie uns bitte ebenfalls.
 
-Herzliche Grüße, Magnus Rembold & Team DEMOCRACY https://democracy-deutschland.de/#!wir
+Herzliche Grüße, Magnus Rembold & Team DEMOCRACY
+https://democracy-deutschland.de/#!wir
+
+
 
 RÜCKSCHLÜSSE
 
-01 Kennen Sie unsere Online-Demo der DEMOCRACY App?<br>
-02 Warum konnten Sie sie noch nicht ansehen?<br>
-03 Was hat Ihnen am besten gefallen?<br>
-04 Möchten Sie unsere E-Mails schön formatiert als HTML-E-Mail empfangen?<br>
-05 Dürfen wir Ihnen einen personalisierten Link zur Umfrage senden?
+01 Informationsfluss
+02 Unbekannte Online-Demo
+03 Fehlende Antwortmöglichkeit
+04 Am besten: Abstimmungen sehen
+05 E-Mail Versand
+06 Begriffsklärung, Unklarheiten
 
-Anonymisierte Ergebnisse der letzten Umfrage können Sie hier einsehen:<br>
+Anonymisierte Ergebnisse der Umfrage können Sie hier einsehen:
 https://democracyapp.typeform.com/report/sdCSFv/ClEBj2elHUbiggaw
 
-${SCHLUSS_1}<br>
-${SCHLUSS_1_TEXT}
 
-${SCHLUSS_2}<br>
-${SCHLUSS_2_TEXT}
+01 Informationsfluss
 
-${SCHLUSS_3}<br>
-${SCHLUSS_3_TEXT}
+Wir stellen leider fest, dass Informationen in Textform nicht so gut weitergegeben werden können, wie wir uns das wünschen. Wir werden also in Zukunft Infos schriftlich ab und an wiederholen, so dass die Wahrscheinlichkeit steigt, dass sie ankommen. Ich bitte hiermit schon Mal um Entschuldigung bei allen Menschen, die sich gewissenhaft immer alles durchlesen… ;-)
 
-${SCHLUSS_4}<br>
-${SCHLUSS_4_TEXT}
 
-${SCHLUSS_5}<br>
-${SCHLUSS_5_TEXT}
+02 Unbekannte Online-Demo
+
+Die grosse Mehrzahl der Antwortenden (fast 70%) wusste nicht von der Existenz der Online-Demo. Hier also nochmals der Link dazu:
+https://www.democracy-deutschland.de/#!prototyp
+oder (falls dieser nicht funktionieren sollte):
+https://invis.io/5SEHZXBFD
+
+
+03 Fehlende Antwortmöglichkeit
+
+Für die Frage danach, warum man die Online-Demo bisher nicht ansehen konnte, hatten wir eine Beantwortungsmöglichkeit vergessen: “Wusste nicht davon” haben wir erst später eingefügt. Von daher muss man mindestens 85% der “Other” Antworten da dazu rechnen und kommt daher auf 54%, die NICHT von der Online-Demo wussten. Da müssen wir uns deutlich verbessern.
+
+
+04 Am besten: Abstimmungen sehen
+
+Den meisten Menschen hat die Möglichkeit gefallen, die Abstimmungen des Bundestags zu sehen (76%), immerhin noch 51% fanden die Pro-/Contra Diskussion am besten. Was wir aber auf jeden Fall überarbeiten werden, ist das Design, denn lediglich 4 Menschen hat das gut gefallen… zu wenig ;-)
+ 
+
+05 Email-Versand
+
+Als Fazit nehmen wie hier mit, dass wir KEINE personalisierten Links versenden werden, denn immerhin 32% der Spenderinnen wollen das nicht. Zudem prüfen wir, ob uns HTML formatierte E-Mails einen wirklichen Vorteil bringen. Oder nur mehr Arbeit und keine Verbesserung beim Lesen.
+
+
+06 Begriffsklärung, Unklarheiten
+
+Wir verwenden leider viele Begriffe, die uns als “digital Geborene” selbstverständlich sind. Wir wollen aber für möglichst viele Menschen verständlich sein. BITTE ZÖGERN SIE NICHT, nachzufragen. Es gibt für (fast) alle Dinge eine Antwort. Wir sammeln die Fragen und beantworten sie baldmöglichst.
+
+DEMOCRACY Deutschland g.e.V.: unser gemeinnütziger Verein für das Projekt
+Startnext: Internet-Service, mit dem wir das Crowdfunding für das Projekt durchgeführt haben
+Typeform: Internet-Service, mit dem wir die Befragung aller Spenderinnen durchführen
