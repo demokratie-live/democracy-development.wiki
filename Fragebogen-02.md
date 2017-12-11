@@ -18,29 +18,28 @@ Unsere Rückschlüsse aus den Antworten finden Sie weiter unten im Text.
 Unsere nächsten Fragen haben wir hier zusammengestellt:  
 https://democracyapp.typeform.com/to/xxx
 
-Es dauert nicht länger als 3 Minuten, versprochen.
-Bis am Freitag, 08.12. 10:00 Uhr ist die Umfrage offen.
-Wenn es Ihnen NICHT möglich sein sollte, zu antworten, egal aus welchem Grund, würden wir uns über eine E-Mail freuen an:
-contact@democracy-deutschland.de
-Wenn Sie keine weitere E-Mail mehr erhalten wollen, schreiben Sie uns bitte auch.
+Es dauert nicht länger als 3 Minuten, versprochen.  
+Bis am Freitag, 08.12. 10:00 Uhr ist die Umfrage offen.  
+Wenn es Ihnen NICHT möglich sein sollte, zu antworten, egal aus welchem Grund, würden wir uns über eine E-Mail freuen an: contact@democracy-deutschland.de  
+Wenn Sie keine weitere E-Mail mehr erhalten wollen, schreiben Sie uns bitte auch.  
   
   
-Herzliche Grüße,
-Magnus Rembold & Team DEMOCRACY
+Herzliche Grüße,  
+Magnus Rembold & Team DEMOCRACY  
 https://democracy-deutschland.de/#!wir
   
   
   
 RÜCKSCHLÜSSE
 
-01 Anrede<br>
-02 Turnus der E-Mail<br>
-03 E-Mail Programm<br>
-04 Typeform als Befragungsinstrument<br>
-05 Nachverfolgbarkeit der Antworten<br>
+01 Anrede  
+02 Turnus der E-Mail  
+03 E-Mail Programm  
+04 Typeform als Befragungsinstrument  
+05 Nachverfolgbarkeit der Antworten  
 06 Begriffsklärung, Unklarheiten
 
-Anonymisierte Ergebnisse der Umfrage können Sie hier einsehen:
+Anonymisierte Ergebnisse der Umfrage können Sie hier einsehen:  
 https://democracyapp.typeform.com/report/jDejeM/q7RXVqNkdJKjaM5X
 
 
@@ -76,8 +75,8 @@ Wir können die Antworten bisher nicht zuordnen, da sie bei typeform anonym eing
 
 Wir verwenden leider viele Begriffe, die uns als “digital Geborene” selbstverständlich sind. Wir wollen aber für möglichst viele Menschen verständlich sein. BITTE ZÖGERN SIE NICHT, nachzufragen. Es gibt für (fast) alle Dinge eine Antwort. Wir sammeln die Fragen und beantworten sie baldmöglichst.
 
-DEMOCRACY Deutschland g.e.V.: unser gemeinnütziger Verein für das Projekt
-Startnext: Internet-Service, mit dem wir das Crowdfunding für das Projekt durchgeführt haben
+DEMOCRACY Deutschland g.e.V.: unser gemeinnütziger Verein für das Projekt  
+Startnext: Internet-Service, mit dem wir das Crowdfunding für das Projekt durchgeführt haben  
 Typeform: Internet-Service, mit dem wir die Befragung aller Spenderinnen durchführen
 
 # Rückschlüsse
