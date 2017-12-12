@@ -7,8 +7,12 @@ Folgende Fragen wurden gestellt:
 
 [Fragebogen ansehen]()
 
-# 📱 DEMOCRACY App: Politikverdrossenheit?
+# Anschreiben Mail zur Vorbereitung
 
+**Betreff**<br>
+📱 DEMOCRACY App: Politikverdrossenheit?
+
+**Text**
 (Liebe|Lieber) ${NAME},
 
 VIELEN DANK für die immer noch rege Teilnahme an der zweiten Umfrage. Wir hatten leider nur noch eine Beantwortungsquote von etwa 39%, sind aber guter Dinge, dass das wieder steigen wird.
