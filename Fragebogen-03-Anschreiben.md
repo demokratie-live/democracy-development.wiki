@@ -9,10 +9,12 @@ Folgende Fragen wurden gestellt:
 
 # Anschreiben Mail zur Vorbereitung
 
-**Betreff**<br>
+## Betreff
+
 📱 DEMOCRACY App: Politikverdrossenheit?
 
-**Text**
+## Text
+
 (Liebe|Lieber) ${NAME},
 
 VIELEN DANK für die immer noch rege Teilnahme an der zweiten Umfrage. Wir hatten leider nur noch eine Beantwortungsquote von etwa 39%, sind aber guter Dinge, dass das wieder steigen wird.
