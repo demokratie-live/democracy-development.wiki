@@ -49,7 +49,7 @@ https://democracyapp.typeform.com/report/sdCSFv/ClEBj2elHUbiggaw
 <br>
 01 Informationsfluss
 
-Wir stellen leider fest, dass Informationen in Textform nicht so gut weitergegeben werden können, wie wir uns das wünschen. Wir werden also in Zukunft Infos schriftlich ab und an wiederholen, so dass die Wahrscheinlichkeit steigt, dass sie ankommen. Ich bitte hiermit schon Mal um Entschuldigung bei allen Menschen, die sich gewissenhaft immer alles durchlesen… ;-)
+Wir stellen leider fest, dass Informationen in Textform nicht so gut weitergegeben werden können, wie wir uns das wünschen. Wir werden also in Zukunft Infos schriftlich ab und an wiederholen, so dass die Wahrscheinlichkeit steigt, dass sie ankommen. Ich bitte hiermit schon mal um Entschuldigung bei allen Menschen, die sich gewissenhaft immer alles durchlesen… ;-)
 <br>
 <br>
 02 Unbekannte Online-Demo
