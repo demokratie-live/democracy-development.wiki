@@ -9,6 +9,7 @@ Welcome to the democracy-app wiki!
 # Fragebögen
 
 [[Fragebogen Template|Fragebogen Template]]
+[[Fragen|Fragen]]
 
 TODO: INTENTION
 
