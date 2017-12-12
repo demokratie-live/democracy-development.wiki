@@ -17,7 +17,7 @@ Folgende Fragen wurden gestellt:
 
 (Liebe|Lieber) ${NAME},
 
-VIELEN DANK für die immer noch rege Teilnahme an der zweiten Umfrage. Wir hatten leider nur noch eine Beantwortungsquote von etwa 39%, sind aber guter Dinge, dass das wieder steigen wird.
+VIELEN DANK für die immer noch rege Teilnahme an der zweiten Umfrage. Wir hatten leider nur noch eine Beantwortungsquote von etwa 39%, sind aber guter Dinge, dass diese wieder steigen wird.
 
 Unsere Rückschlüsse aus den Antworten finden Sie weiter unten im Text.<br>
 Unsere nächsten Fragen haben wir hier zusammengestellt:<br>
