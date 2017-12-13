@@ -1,19 +1,14 @@
-Der Fragebogen 03 wurde am XX.12.2017 an ~ XXX Spender versendet und am XX.12.2017 ausgewertet
+Der Fragebogen 03 wurde am 13.12.2017 an ~ XXX Spender versendet und am XX.12.2017 ausgewertet
 
 Folgende Fragen wurden gestellt:
-- **VORSCHLAG** Schätzen Sie, wieviele Leute, die App herunterladen/Die Seite aufrufen - würden? 0 / 70 / 707 / 7.070 / 70.707 / 707.707?
-- **VORSCHLAG** Sind Sie mit der derzeitigen Politik eher unzufrieden oder eher zufrieden? zufrieden / unzufrieden / sehr unzufrieden / sehr zufrieden / es ist ok / ich interessiere mich nicht für Politik
-- **VORSCHLAG** Werden unsere EMails bei Ihnen als SPAM markiert? Ja/Nein/Ich habe keinen Spamfilter/Weis nicht/Other
+- 
+- 
+- 
+- 
 
 [Fragebogen ansehen]()
 
-# Anschreiben Mail zur Vorbereitung
-
-## Betreff
-
-📱 DEMOCRACY App: Politikverdrossenheit?
-
-## Text
+# 📱 DEMOCRACY App: Politikverdrossenheit?
 
 (Liebe|Lieber) ${NAME},
 
@@ -24,7 +19,7 @@ Unsere nächsten Fragen haben wir hier zusammengestellt:<br>
 https://democracyapp.typeform.com/to/xxx
 
 Es dauert wieder nicht länger als 3 Minuten, versprochen.<br>
-Bis am Donnerstag, 14.12. 10:00 Uhr ist die Umfrage offen.<br>
+Bis am Donnerstag, 18.12. 10:00 Uhr ist die Umfrage offen.<br>
 Wenn es Ihnen NICHT möglich sein sollte, zu antworten, egal aus welchem Grund, würden wir uns über eine E-Mail freuen an: contact@democracy-deutschland.de<br>
 Wenn Sie keine weitere E-Mail mehr erhalten wollen, schreiben Sie uns bitte ebenfalls.
 
