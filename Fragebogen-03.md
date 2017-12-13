@@ -1,4 +1,4 @@
-Der Fragebogen 03 wurde am 13.12.2017 an ~ XXX Spender versendet und am XX.12.2017 ausgewertet
+Der Fragebogen 03 wurde am 13.12.2017 an ~ 546 Spender versendet und am XX.12.2017 ausgewertet
 
 Folgende Fragen wurden gestellt:
 - Landen unsere Mails bei Ihnen im Spam-Ordner?
