@@ -19,7 +19,7 @@ Unsere nächsten Fragen haben wir hier zusammengestellt:<br>
 https://democracyapp.typeform.com/to/xxx
 
 Es dauert wieder nicht länger als 3 Minuten, versprochen.<br>
-Bis am Donnerstag, 18.12. 10:00 Uhr ist die Umfrage offen.<br>
+Bis am Montag, 18.12. 10:00 Uhr ist die Umfrage offen.<br>
 Wenn es Ihnen NICHT möglich sein sollte, zu antworten, egal aus welchem Grund, würden wir uns über eine E-Mail freuen an: contact@democracy-deutschland.de<br>
 Wenn Sie keine weitere E-Mail mehr erhalten wollen, schreiben Sie uns bitte ebenfalls.
 
