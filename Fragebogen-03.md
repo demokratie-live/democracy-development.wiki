@@ -1,10 +1,10 @@
 Der Fragebogen 03 wurde am 13.12.2017 an ~ XXX Spender versendet und am XX.12.2017 ausgewertet
 
 Folgende Fragen wurden gestellt:
-- 
-- 
-- 
-- 
+- Landen unsere Mails bei Ihnen im Spam-Ordner?
+- Wie sehr fühlen Sie sich politisch informiert?
+- Wieviel Zeit verwenden sie täglich in etwa für Ihre politische Information?
+- Welches sind Ihre Hauptinformationsquellen zu politischen Themen?
 
 [Fragebogen ansehen]()
 
