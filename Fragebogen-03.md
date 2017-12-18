@@ -16,7 +16,7 @@ VIELEN DANK für die immer noch rege Teilnahme an der zweiten Umfrage. Wir hatte
 
 Unsere Rückschlüsse aus den Antworten finden Sie weiter unten im Text.<br>
 Unsere nächsten Fragen haben wir hier zusammengestellt:<br>
-https://democracyapp.typeform.com/to/xxx
+https://democracyapp.typeform.com/to/wI8a2c
 
 Es dauert wieder nicht länger als 3 Minuten, versprochen.<br>
 Bis am Montag, 18.12. 10:00 Uhr ist die Umfrage offen.<br>
