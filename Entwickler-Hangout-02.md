@@ -37,7 +37,7 @@ Anhand des Prototpyen https://www.democracy-deutschland/#!prototyp
 - Unklar: Nur auf mehr kann man suchen - warum nicht?
 - Unklar: "Einsteiger" => "Beliebt"
 
--
+#
 
 - Feature Request: Redaktionelle Artikel nach oben - Offizieller Artikel nach unten
 - Feature Request: Client & Server entkoppeln - Beliebige Liste
