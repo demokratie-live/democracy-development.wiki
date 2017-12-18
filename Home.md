@@ -6,6 +6,15 @@ Welcome to the democracy-app wiki!
 - [[Ziele 23.12.2017|Ziele Sprint 02]]
 - [[Ziele 31.12.2017|Ziele Sprint 03]]
 
+# Entwickler Hangout
+
+- [[Entwickler Hangout #01 xx.11.17|Entwickler Hangout 01]]
+- [[Entwickler Hangout #02 13.12.17|Entwickler Hangout 02]]
+
+# Team Meetup
+
+- [[Team Meetup #01 19-20.12.17|Team Meetup 01]]
+
 # Fragebögen
 
 [[Fragebogen Template|Fragebogen Template]]
