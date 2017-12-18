@@ -6,8 +6,6 @@ Folgende Fragen wurden gestellt:
 - Wieviel Zeit verwenden sie täglich in etwa für Ihre politische Information?
 - Welches sind Ihre Hauptinformationsquellen zu politischen Themen?
 
-[Fragebogen ansehen](https://democracyapp.typeform.com/to/wI8a2c)
-
 # 📱 DEMOCRACY App: Politikverdrossenheit?
 
 (Liebe|Lieber) ${NAME},
