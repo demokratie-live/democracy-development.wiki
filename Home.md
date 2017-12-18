@@ -3,7 +3,6 @@ Welcome to the democracy-app wiki!
 # Ziele
 
 - [[Ziele 15.12.2017|Ziele Sprint 01]]
-- [[Ziele 23.12.2017|Ziele Sprint 02]]
 - [[Ziele 31.12.2017|Ziele Sprint 03]]
 
 # Entwickler Hangout
