@@ -4,58 +4,71 @@ Das zweite Entwicklerhangout hat am Mittwoch den 13.12.17 um 20-22:00 Uhr stattg
 
 ## Server Technologie
 
-- PHP Verfechter 1x
-- Ruby Verfechter 1x
-- Node Verhalten 1x
+Die Frage nach der Richtigen Servertechnologie. Alle haben übereingestimmt, das es maßgeblich von dem Entwickler, der mit dieser Aufgabe vertraut ist, abhängt.
 
-Gegenstimmen zu GraphQL - ist zu neu - Technologie nicht erprobt
+- PHP
+  - schnell
+  - verbreitet
+  - sehr basisch, eigenes Framework
+- Ruby
+  - stabiles integriertes Framework
+  - Tests sind gängige Praxis
+  - stabil
+  - langsam
+- Node.js
+  - nicht sonderlich verbreitet, da sehr neu
+  - schnell
+  - gleiche Sprache wie Client
+
+Es gab Gegenstimmen zu GraphQL - es ist zu neu und die Technologie nicht erprobt.
 
 ## Lizenz
 
-- Apache2 wegen Deutschen Recht - Abgabe des Copyrights bei PR
+Die Frage nach der Lizenz unter der der Source-Code veröffentlicht werden soll. Hier ist besonders das deutsche Copyright-Recht zu beachten.
+
+- MIT
+- CC
+- Apache2 aufgrund des Deutschen Recht - Abgabe des Copyrights bei PR
 - Contributer Licence Agreement
 - Lizenzen von Libs gegenchecken
 
 ## UX Feedback
 
-Anhand des Prototpyen https://www.democracy-deutschland/#!prototyp
+Anhand des [Prototpyen](https://www.democracy-deutschland.de/#!prototyp) wurde das UX von den Teilnehmern untersucht. Hier wurde im Besonderen nach Unklarheiten gefragt.
 
-- Unklar: Uhrzeit - wann hat jemand als letztes abgestimmt
-- Unklar: Hamburger = Menü - kein Filter
-- Unklar: Was bedeuten die Zahlen? Ist die grüne Zeitanzeige ein Countdown?
-- Unklar: Upvotes
-- Unklar: 467 Pinmarker
-- Unklar: 74 Kommentar - Zeilen
-- Unklar: 18/11277
-- Unklar: Blauer Knopf enthaltung
-- Unklar: Blauer Knopf auf gleiche Größe - Wage mit ?
-- Unklar: Desk - Kategorien Neu/Einsteiger/Relevant
-- Unklar: Wer bestimmt was relevant ist
-- Unklar: Mehr - Vokable Fragen = Abstimmung? das gleiche?
+- Unklar: Liste: Uhrzeit - "wann hat jemand als letztes abgestimmt"
+- Unklar: Liste: Hamburger = Menü - kein Filter
+- Unklar: Liste: Was bedeuten die Zahlen? Ist die grüne Zeitanzeige ein Countdown?
+- Unklar: Liste: Upvotes
+- Unklar: Details: 467 Pinmarker
+- Unklar: Details: 74 Kommentar - Zeilen
+- Unklar: Details: 18/11277
+- Unklar: Details: Blauer Knopf Enthaltung - Wage mit ? - anderes Symbol wählen
+- Unklar: Desk: Kategorien Neu/Einsteiger/Relevant - Bedeutung?
+- Unklar: Desk: Wer bestimmt was relevant ist
+- Unklar: Mehr: Vokabel Fragen entspricht Vokabel Abstimmung?
+- Unklar: Mehr: Nur dort kann man suchen - warum nicht auf Liste?
+- Unklar: Einstellungen: Was bedeutet Kodex
 - Unklar: Wo kann ich eigene Fragen hochladen?
-- Unklar: Kodex???
-- Unklar: Nur auf mehr kann man suchen - warum nicht?
 - Unklar: "Einsteiger" => "Beliebt"
 
 #
 
-- Feature Request: Redaktionelle Artikel nach oben - Offizieller Artikel nach unten
+- Feature Request: Redaktionelle Titel nach oben - Offizieller Titel nach unten
 - Feature Request: Client & Server entkoppeln - Beliebige Liste
+- Feature Request: Blauer Knopf auf gleiche Größe
 
 ## Testing
 
-- https://github.com/roschaefer/rundfunk-mitbestimmen/blob/master/features/step_definitions/steps.rb
-- https://github.com/roschaefer/rundfunk-mitbestimmen/blob/master/features/landing_page/stats.feature
-- Cucumber Tests
+- Robert's Cucumber Tests: [Definitionen](https://github.com/roschaefer/rundfunk-mitbestimmen/blob/master/features/step_definitions/steps.rb) & [Use Case/Feature](https://github.com/roschaefer/rundfunk-mitbestimmen/blob/master/features/landing_page/stats.feature)
 - User Storys schreiben - Marius schreibt Cucumber User Storys
-- Vortrag1: https://www.youtube.com/watch?v=xSukVhdX0DI&list=PL1CiawkXA01N8PRcrZ4UlFJRT8Bx9gDOp
-- Vortrag2: https://speakerdeck.com/roschaefer/ember-plus-rails-plus-capybara-equals-3
-- Test Pyramide: https://cdn.discordapp.com/attachments/372403545086885891/390601627452702730/Ideal_testing_pyramid1.png
-- React: Enzym
+- Vorträge von Robert zu Testing: [Vortrag 1](https://www.youtube.com/watch?v=xSukVhdX0DI&list=PL1CiawkXA01N8PRcrZ4UlFJRT8Bx9gDOp) & [Vortrag 2](https://speakerdeck.com/roschaefer/ember-plus-rails-plus-capybara-equals-3)
+- [Test Pyramide](https://cdn.discordapp.com/attachments/372403545086885891/390601627452702730/Ideal_testing_pyramid1.png)
+- React Testframework: Enzym
 
 ## Next Hangout
 
-- Alex: über React vs Cordova
+- Alex: möchte über React vs Cordova berichten
 
 ## Rundmail Entwickler Hangout #02
 
