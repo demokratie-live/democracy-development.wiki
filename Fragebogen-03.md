@@ -6,7 +6,7 @@ Folgende Fragen wurden gestellt:
 - Wieviel Zeit verwenden sie täglich in etwa für Ihre politische Information?
 - Welches sind Ihre Hauptinformationsquellen zu politischen Themen?
 
-[Fragebogen ansehen]()
+[Fragebogen ansehen](https://democracyapp.typeform.com/to/wI8a2c)
 
 # 📱 DEMOCRACY App: Politikverdrossenheit?
 
@@ -77,3 +77,8 @@ Wir verwenden leider viele Begriffe, die uns als “digital Geborene” selbstve
 DEMOCRACY Deutschland g.e.V.: unser gemeinnütziger Verein für das Projekt<br>
 Startnext: Internet-Service, mit dem wir das Crowdfunding für das Projekt durchgeführt haben<br>
 Typeform: Internet-Service, mit dem wir die Befragung aller Spenderinnen durchführen
+
+# Rückschlüsse
+
+[Anonymisierte Ergebnisse des Fragebogens 03](https://democracyapp.typeform.com/report/wI8a2c/a3WW8LDYoD9DVn6N)
+
