@@ -83,7 +83,30 @@ Typeform: Internet-Service, mit dem wir die Befragung aller Spenderinnen durchf�
 
 [Anonymisierte Ergebnisse des Fragebogens 02](https://democracyapp.typeform.com/report/sdCSFv/ClEBj2elHUbiggaw)
 
-# Ausgewählte Rückmeldungen
+## Informationsfluss
+
+Wir stellen leider fest, dass Informationen in Textform nicht so gut weitergegeben werden können, wie wir uns das wünschen. Wir werden also in Zukunft Infos schriftlich ab und an wiederholen, so dass die Wahrscheinlichkeit steigt, dass sie ankommen. Ich bitte hiermit schon mal um Entschuldigung bei allen Menschen, die sich gewissenhaft immer alles durchlesen… ;-)
+
+## Unbekannte Online-Demo
+
+Die grosse Mehrzahl der Antwortenden (fast 70%) wusste nicht von der Existenz der Online-Demo. Hier also nochmals der Link dazu:<br>
+https://www.democracy-deutschland.de/#!prototyp<br>
+oder (falls dieser nicht funktionieren sollte):<br>
+https://invis.io/5SEHZXBFD
+
+## Fehlende Antwortmöglichkeit
+
+Für die Frage danach, warum man die Online-Demo bisher nicht ansehen konnte, hatten wir eine Beantwortungsmöglichkeit vergessen: “Wusste nicht davon” haben wir erst später eingefügt. Von daher muss man mindestens 85% der “Other” Antworten da dazu rechnen und kommt daher auf 54%, die NICHT von der Online-Demo wussten. Da müssen wir uns deutlich verbessern.
+
+## Am besten: Abstimmungen sehen
+
+Den meisten Menschen hat die Möglichkeit gefallen, die Abstimmungen des Bundestags zu sehen (76%), immerhin noch 51% fanden die Pro-/Contra Diskussion am besten. Was wir aber auf jeden Fall überarbeiten werden, ist das Design, denn lediglich 4 Menschen hat das gut gefallen… zu wenig ;-)
+
+## Email-Versand
+
+Als Fazit nehmen wie hier mit, dass wir KEINE personalisierten Links versenden werden, denn immerhin 32% der Spenderinnen wollen das nicht. Zudem prüfen wir, ob uns HTML formatierte E-Mails einen wirklichen Vorteil bringen. Oder nur mehr Arbeit und keine Verbesserung beim Lesen.
+
+## Ausgewählte Rückmeldungen
 
 > einfache Bedienbarkeit, nicht zu viele Einstellungsmöglichkeiten - zeitnah aktueller Content - Präventivmaßnahmen gegen trolling in den Kommentaren und zu viele "Kiddie"-Posts ohne fundierte Meinung
 
@@ -176,4 +199,3 @@ Typeform: Internet-Service, mit dem wir die Befragung aller Spenderinnen durchf�
 > Was bedeuten die Sternchen hinter einigen Fragen? **CENSORED** wenn sie wollen Gruß **CENSORED**
 
 > Vielen Dank für Ihr Engagement. Mir ist es ein wichtiges Anliegen, dass die Democracy-App ein wichtiges Instrument wird, um mehr Mitbestimmung zu ermöglichen. Es würde mir gefallen, wenn die Democracy-App ein direktes Verbindungsinstrument zwischen dem Bundestag und den Bundesbürgern wird.
-
