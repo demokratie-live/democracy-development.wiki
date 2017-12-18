@@ -1,5 +1,3 @@
-# Entwicklerhangout #02
-
 Das zweite Entwicklerhangout hat am Mittwoch den 13.12.17 um 20-22:00 Uhr stattgefunden
 
 ## Server Technologie
