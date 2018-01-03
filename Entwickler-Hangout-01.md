@@ -10,7 +10,7 @@ Das erste Entwicklerhangout hat am Mittwoch den 01.11.17 um 18-20:00 Uhr stattge
 - Aktueller Projektstand
 - Let's Talk
 
-## Weitere besprochene Themen
+## Besprochene Themen
 
 - Problemstellungen
 - Die Idee
