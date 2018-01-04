@@ -7,7 +7,7 @@ Welcome to the democracy-app wiki!
 
 # Entwickler Hangout
 
-- [[Entwickler Hangout #01 xx.11.17|Entwickler Hangout 01]]
+- [[Entwickler Hangout #01 01.11.17|Entwickler Hangout 01]]
 - [[Entwickler Hangout #02 13.12.17|Entwickler Hangout 02]]
 
 # Team Meetup
