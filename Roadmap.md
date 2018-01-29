@@ -24,9 +24,9 @@ Die Prototyp-Tester erhalten dabei früher Zugang zu dem Prototyp, sowie einzeln
 
 #### Features
 
-- Installation Beta-Test [US01](https://github.com/demokratie-live/democracy-client/wiki/User-Szenario-01-Closed-Beta-App-Installation)
+- Installation Beta-Test [US01](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-01-Closed-Beta-App-Installation)
   - Mail Benachrichtigung
-- Tutorial-Screen [US02a](https://github.com/demokratie-live/democracy-client/wiki/User-Szenario-02a-Erster-Start-der-App---Mobilger%C3%A4t)
+- Tutorial-Screen [US02a](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-02a-Erster-Start-der-App---Mobilger%C3%A4t)
   - Screen-Definition
   - Themen-Definition
   - Text-Formulierung
