@@ -41,7 +41,7 @@ Die Prototyp-Tester erhalten dabei früher Zugang zu dem Prototyp, sowie einzeln
 
 ### MVP
 
-Der MVP wird bis spätestens 30.09.2018 über die Appstores an alle ausgeliefert.
+Der MVP wird frühstens 30.09.2018 über die Appstores an alle ausgeliefert.
 
 #### Featurs
 
