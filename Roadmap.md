@@ -49,7 +49,7 @@ Der MVP wird frühstens 30.09.2018 über die Appstores an alle ausgeliefert.
 - SMS-Code
 - Bei Google Gesetz suchen S11
   - total abgespeckte Webversion
-- selbsteinstellbarer Filter S06 (nur web?)
+- selbsteinstellbarer Filter [US06](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-06-Nur-bestimmte-Gesetze-sehen) (nur web?)
 - Papier pushen [US03b](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-03b-Benachrichtigung-Neues-Papier) (noch nicht abstimmunsgfähig)
 - Benachrichtigungen ausstellen S10
 - Account löschen [US12](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-12--Account-l%C3%B6schen)
