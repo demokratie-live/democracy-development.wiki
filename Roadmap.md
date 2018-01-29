@@ -1,0 +1,66 @@
+## Testgruppen
+
+- Interner Test (bis zu 4 Tester)
+- Entwickler + Vertraute (bis zu 20 Tester)
+- Prototyp-Tester (bis zu 186 Tester)
+- Alle Startnext-Unterstützer & Sonstige Unterstützer (~1000 Tester)
+
+Releases an die jeweiligen Gruppen nach jedem Sprint. Die Gruppen umschließen dabei jeweils die vorhergehende. Auf diese Weise wird die Anzahl der Tester schrittweise erhöht.
+
+## Software Stages
+
+Die App wird in verschiedenen 3 Stadien released.
+- Prototyp
+- MVP
+- Dream
+
+### Prototyp
+
+Der Prototyp wird bis spätestens 30.04.2018 an alle Startnext-Unterstützer ausgeliefert. Der Teilnehmerkreis ist dabei
+limitiert. Ausgeliefert wird dabei über die Testfeatures des jeweiligen Appstores. Die jeweiligen Gruppen werden über die
+mögliche Teilnahme via EMail informiert und ggf. über ein Formular auf der Webseite für weitere Tester geöffnet.
+
+Die Prototyp-Tester erhalten dabei früher Zugang zu dem Prototyp, sowie einzelner Sprint-Releases.
+
+#### Features
+
+- Installation Beta-Test S01
+  - Mail Benachrichtigung
+- Tutorial-Screen S02a
+  - Screen-Definition
+  - Themen-Definition
+  - Text-Formulierung
+- List-Screen ([US05](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-05-Gesetz-Suchen))
+  - What is hot? (inkl. eine Metrik)
+- Search-Screen [US05](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-05-Gesetz-Suchen)
+- Push-Nachricht [US03a](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-03a-Benachrichtigung-Neue-Abstimmung)
+  - über "hottes abstimmungsfähiges Material"
+  - max. 1x/Woche
+- Abstimmen-Screen S17
+  - inkl. "Schon gewusst?" (ohne Inhalt)
+
+### MVP
+
+Der MVP wird bis spätestens 30.09.2018 über die Appstores an alle ausgeliefert.
+
+#### Featurs
+
+- Verweis bringt Nutzer zur Abstimmung S08
+- SMS-Code
+- Bei Google Gesetz suchen S11
+  - total abgespeckte Webversion
+- selbsteinstellbarer Filter S06 (nur web?)
+- Papier pushen [US03b](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-03b-Benachrichtigung-Neues-Papier) (noch nicht abstimmunsgfähig)
+- Benachrichtigungen ausstellen S10
+- Account löschen [US12](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-12--Account-l%C3%B6schen)
+- Account ausloggen [US13](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-13-Account-ausloggen)
+- Abstimmung teilen S07
+- Forum + Taggen S20
+
+### Dream
+
+Alle anderen Features werden hier aufgelistet - Auslieferung ist noch unklar.
+
+#### Features
+
+- Ressort Abos S06b
