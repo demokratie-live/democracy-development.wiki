@@ -54,7 +54,7 @@ Der MVP wird frühstens 30.09.2018 über die Appstores an alle ausgeliefert.
 - Benachrichtigungen ausstellen S10
 - Account löschen [US12](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-12--Account-l%C3%B6schen)
 - Account ausloggen [US13](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-13-Account-ausloggen)
-- Abstimmung teilen S07
+- Abstimmung teilen [US07](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-07-Abstimmung-teilen)
 - Forum + Taggen S20
 
 ### Dream
