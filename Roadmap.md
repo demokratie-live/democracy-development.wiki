@@ -45,7 +45,7 @@ Der MVP wird frühstens 30.09.2018 über die Appstores an alle ausgeliefert.
 
 #### Featurs
 
-- Verweis bringt Nutzer zur Abstimmung S08
+- Verweis bringt Nutzer zur Abstimmung [US08](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-08-Externer-Link)
 - SMS-Code
 - Bei Google Gesetz suchen S11
   - total abgespeckte Webversion
