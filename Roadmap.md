@@ -36,7 +36,7 @@ Die Prototyp-Tester erhalten dabei früher Zugang zu dem Prototyp, sowie einzeln
 - Push-Nachricht [US03a](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-03a-Benachrichtigung-Neue-Abstimmung)
   - über "hottes abstimmungsfähiges Material"
   - max. 1x/Woche
-- Abstimmen-Screen S17
+- Abstimmen-Screen [US17](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-17-Abstimmen)
   - inkl. "Schon gewusst?" (ohne Inhalt)
 
 ### MVP
@@ -55,7 +55,7 @@ Der MVP wird frühstens 30.09.2018 über die Appstores an alle ausgeliefert.
 - Account löschen [US12](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-12--Account-l%C3%B6schen)
 - Account ausloggen [US13](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-13-Account-ausloggen)
 - Abstimmung teilen [US07](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-07-Abstimmung-teilen)
-- Forum + Taggen S20
+- Forum + Taggen [US20](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-20-Nutzer-m%C3%B6chte-weiterf%C3%BChrende-Infos-einbringen)
 
 ### Dream
 
