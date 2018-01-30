@@ -63,4 +63,4 @@ Alle anderen Features werden hier aufgelistet - Auslieferung ist noch unklar.
 
 #### Features
 
-- Ressort Abos S06b
+- Ressort Abos [US06b](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-06-Nur-bestimmte-Gesetze-sehen)
