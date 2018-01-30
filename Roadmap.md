@@ -9,7 +9,7 @@ Releases an die jeweiligen Gruppen nach jedem Sprint. Die Gruppen umschließen d
 
 ## Software Stages
 
-Die App wird in verschiedenen 3 Stadien released.
+Die App wird in 3 verschiedenen Stadien released.
 - Prototyp
 - MVP
 - Dream
