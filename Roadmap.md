@@ -51,7 +51,7 @@ Der MVP wird frühstens 30.09.2018 über die Appstores an alle ausgeliefert.
   - total abgespeckte Webversion
 - selbsteinstellbarer Filter [US06](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-06-Nur-bestimmte-Gesetze-sehen) (nur web?)
 - Papier pushen [US03b](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-03b-Benachrichtigung-Neues-Papier) (noch nicht abstimmunsgfähig)
-- Benachrichtigungen ausstellen S10
+- Benachrichtigungen ausstellen [US10](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-10-Benachrichtigung-l%C3%B6schen)
 - Account löschen [US12](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-12--Account-l%C3%B6schen)
 - Account ausloggen [US13](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-13-Account-ausloggen)
 - Abstimmung teilen [US07](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-07-Abstimmung-teilen)
