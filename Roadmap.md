@@ -47,7 +47,7 @@ Der MVP wird frühstens 30.09.2018 über die Appstores an alle ausgeliefert.
 
 - Verweis bringt Nutzer zur Abstimmung [US08](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-08-Externer-Link)
 - SMS-Code
-- Bei Google Gesetz suchen S11
+- Bei Google Gesetz suchen [US11](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-11-Bei-Google-nach-Gesetz-suchen)
   - total abgespeckte Webversion
 - selbsteinstellbarer Filter [US06](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-06-Nur-bestimmte-Gesetze-sehen) (nur web?)
 - Papier pushen [US03b](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-03b-Benachrichtigung-Neues-Papier) (noch nicht abstimmunsgfähig)
