@@ -80,3 +80,22 @@ Typeform: Internet-Service, mit dem wir die Befragung aller Spenderinnen durchf�
 
 [Anonymisierte Ergebnisse des Fragebogens 03](https://democracyapp.typeform.com/report/wI8a2c/a3WW8LDYoD9DVn6N)
 
+## Spam Klassifizierung
+
+Ganze 88% aller Befragten geben an, dass unsere EMails bei ihnen nicht als Spam klassifiziert werden; 7% geben allerdings an, dass sie unsere EMails aus dem Spam-Ordner fischen müssen. Da es hier allerdings eine Dunkelziffer gibt, welche wir nicht messen können, haben wir unseren Mailversand nochmals optimiert, um noch mehr Unterstützer erreichen zu können!
+
+## Politisch informiert
+
+Bei der Frage, wie politisch informiert Sie sich fühlen, gibt eine Mehrheit an, dass sie sich gut bis sehr gut informiert fühlen. Nur 11% haben 2 oder weniger Sterne angegeben.
+
+## Tägliche Dosis Politik
+
+Etwa die Hälfte der Befragten (47%) informieren sich täglich zwischen 30 und 60 Minuten über die aktuelle Politik; knapp gefolgt mit 40% von denjenigen, welche unter 30 Minuten ihrer Zeit darauf verwenden der Tagespolitik zu folgen. 11% geben an über 1 Stunde dafür aufzubringen.
+
+## Politische Hauptinformationsquellen
+
+Als Hauptinformationsquelle für ihre politische Bildung geben fast 70% an, Online-Newsportale heranzuziehen. Mit großem Abstand bei jeweils etwas über 30% folgen Radio, Fernsehen und persönliche Gespräche. Nur noch ¼ aller Befragten informieren sich über Tageszeitungen oder Blogs, noch weniger (jeweils ⅕) ziehen die neuen Medien Facebook und Twitter als Informationsquelle heran.
+
+## Politische Gesprächspartner
+
+Wir habe ebenfalls nach Ihren Gesprächspartnern gefragt, mit denen Sie sich über politische Themen unterhalten. Diejenigen, die solche Gespräche suchen sprechen zumeist mit Freunden (~90%). Knapp 60% sprechen mit den Arbeitskollegen und zwischen 30 und 50% sprechen mit Familienmitgliedern.
