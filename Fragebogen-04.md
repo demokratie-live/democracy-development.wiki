@@ -24,11 +24,11 @@ Herzliche Grüße,
 Marius Krüger & Team DEMOCRACY
 
 
-RÜCKSCHLÜSSE
-01 Spam Klassifizierung
-02 Politisch informiert
-03 Tägliche Dosis Politik
-04 Politische Hauptinformationsquellen
+RÜCKSCHLÜSSE<br>
+01 Spam Klassifizierung<br>
+02 Politisch informiert<br>
+03 Tägliche Dosis Politik<br>
+04 Politische Hauptinformationsquellen<br>
 05 Politische Gesprächspartner
 
 Anonymisierte Ergebnisse der Umfrage können Sie hier einsehen:
