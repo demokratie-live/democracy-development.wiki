@@ -32,7 +32,7 @@ RÜCKSCHLÜSSE
 05 Politische Gesprächspartner
 
 Anonymisierte Ergebnisse der Umfrage können Sie hier einsehen:
-[https://democracyapp.typeform.com/report/wI8a2c/a3WW8LDYoD9DVn6N](https://democracyapp.typeform.com/report/wI8a2c/a3WW8LDYoD9DVn6N)
+[https://democracyapp.typeform.com/report/ZlWezn/iK4wsqOoG4ZnlSwm](https://democracyapp.typeform.com/report/ZlWezn/iK4wsqOoG4ZnlSwm)
 
 
 01 Spam Klassifizierung
@@ -64,5 +64,5 @@ Fragebogen #3: [https://github.com/demokratie-live/democracy-app/wiki/Fragebogen
 
 # Rückschlüsse
 
-[Anonymisierte Ergebnisse des Fragebogens 03](https://democracyapp.typeform.com/report/wI8a2c/a3WW8LDYoD9DVn6N)
+[Anonymisierte Ergebnisse des Fragebogens 04](https://democracyapp.typeform.com/report/wI8a2c/a3WW8LDYoD9DVn6N)
 
