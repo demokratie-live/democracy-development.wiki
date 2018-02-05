@@ -11,6 +11,7 @@ Folgende Fragen wurden gestellt:
 ${LIEBE} ${NAME},
 
 nach einer etwas längeren Durststrecke freuen wir uns, Ihnen den nächsten Fragebogen übersenden zu können:
+
 [https://democracyapp.typeform.com/to/ZlWezn](https://democracyapp.typeform.com/to/ZlWezn)
 
 Es dauert wieder nicht länger als 3 Minuten, versprochen.
