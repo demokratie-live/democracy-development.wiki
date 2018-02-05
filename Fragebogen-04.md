@@ -1,4 +1,4 @@
-Der Fragebogen 04 wurde am 05.02.2018 an 550 Spender und Interessierte versendet und am XX.02.2018 ausgewertet
+Der Fragebogen 04 wurde am 05.02.2018 an 551 Spender und Interessierte versendet und am XX.02.2018 ausgewertet
 
 Folgende Fragen wurden gestellt:
 - Wie zufrieden sind Sie mit der derzeitigen Politik?
