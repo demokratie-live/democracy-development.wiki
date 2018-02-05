@@ -17,7 +17,7 @@ nach einer etwas längeren Durststrecke freuen wir uns, Ihnen den nächsten Frag
 Es dauert wieder nicht länger als 3 Minuten, versprochen.
 Bis am Montag, 12.02. 10:00 Uhr ist die Umfrage offen.
 
-Wenn es Ihnen NICHT möglich sein sollte, zu antworten, egal aus welchem Grund, würden wir uns über eine E-Mail an contact@democracy-deutschland.de freuen.
+Wenn es Ihnen NICHT möglich sein sollte, zu antworten, egal aus welchem Grund, würden wir uns über eine E-Mail an contact@democracy-deutschland.de freuen.<br>
 Wenn Sie keine weitere E-Mail mehr erhalten wollen, schreiben Sie uns bitte ebenfalls.
 
 Herzliche Grüße,
@@ -58,8 +58,8 @@ Wir habe ebenfalls nach Ihren Gesprächspartnern gefragt, mit denen Sie sich üb
 
 Soweit unsere Analyse ;-). Sollten Sie einen Fragebogen verpasst haben können Sie die Ergebnisse hier nachlesen. Eine nachträgliche Teilnahme können wir allerdings nicht mehr auswerten.
 
-Fragebogen #1: [https://github.com/demokratie-live/democracy-app/wiki/Fragebogen-01](https://github.com/demokratie-live/democracy-app/wiki/Fragebogen-01)
-Fragebogen #2: [https://github.com/demokratie-live/democracy-app/wiki/Fragebogen-02](https://github.com/demokratie-live/democracy-app/wiki/Fragebogen-02)
+Fragebogen #1: [https://github.com/demokratie-live/democracy-app/wiki/Fragebogen-01](https://github.com/demokratie-live/democracy-app/wiki/Fragebogen-01)<br>
+Fragebogen #2: [https://github.com/demokratie-live/democracy-app/wiki/Fragebogen-02](https://github.com/demokratie-live/democracy-app/wiki/Fragebogen-02)<br>
 Fragebogen #3: [https://github.com/demokratie-live/democracy-app/wiki/Fragebogen-03](https://github.com/demokratie-live/democracy-app/wiki/Fragebogen-03)
 
 # Rückschlüsse
