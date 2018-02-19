@@ -3,6 +3,7 @@ Der Fragebogen 04 wurde am 05.02.2018 an 551 Spender und Interessierte versendet
 Folgende Fragen wurden gestellt:
 - Wie zufrieden sind Sie mit der derzeitigen Politik?
 - Wieviel Zeit würden Sie für eine Abstimmung in der App (inklusive Vorinformation dazu) investieren?
+- Warum wollen Sie über die Vorgänge im Bundestag in der App abstimmen?
 - Haben Sie schon mal eine Bundestagsdrucksache gelesen?
 - Welchen Abstimmungsbereich innerhalb der App präferieren Sie?
 
