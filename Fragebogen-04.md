@@ -66,3 +66,36 @@ Fragebogen #3: [https://github.com/demokratie-live/democracy-app/wiki/Fragebogen
 
 [Anonymisierte Ergebnisse des Fragebogens 04](https://democracyapp.typeform.com/report/wI8a2c/a3WW8LDYoD9DVn6N)
 
+## Die große Unzufriedenheit
+
+Unglaubliche 86% aller Teilnehmer geben an, unzufrieden oder sogar sehr unzufrieden mit der derzeitigen Politik zu sein. Dem stehen lediglich 5% gegenüber, die angeben, zufrieden oder sehr zufrieden zu sein. Die große Preisfrage lautet nun: Ist das Ergebnis repräsentativ und es sind etwa 90% der gesamten Bevölkerung mit der derzeitigen Politik unzufrieden oder sind diejenigen, die durch eine Bürgerbeteiligungsplattform angesprochen werden, von vorneherein eher unzufrieden mit der Politik und fordern deshalb mehr Beteiligung?
+Wir werden uns bemühen, hier Ausgleich zu schaffen und mehr Menschen für die Idee der DEMOCRACY App zu begeistern, auch solche, welche völlig zufrieden mit der Politik sind (sofern es die in diesem Maße gibt ;-).
+
+## In 10 Minuten auf dem Laufenden
+
+Die Frage, wieviel Zeit Sie für Vorabinformation und Abstimmung pro Frage bereit sind aufzuwenden, um eine fundierte Entscheidung zu treffen, haben 24% mit 10 Minuten beantwortet. 65% sind bereit zwischen 5 und 15 Minuten zu investieren. Dagegen möchten nur 26% der Befragten mehr Zeit als 15 Minuten aufwenden.
+Diese Frage ist eine sehr wichtige für uns, da wir nicht möchten, dass die Abstimmungen in der App auf Gefühlsentscheidungen reduziert werden, sondern dem Nutzer die Möglichkeit offen steht sich sachlich zu informieren und eine fundierte Entscheidung zu treffen.
+Daher sehen wir das Ergebnis mit Erleichterung, da die meisten bereit sind ganze 10 Minute pro Abstimmung aufzuwenden - stehen gleichzeitig aber vor der Herausforderung, die Nutzer innerhalb dieser kurzen Zeit mit den wichtigsten Argumenten zu einer Entscheidung informieren zu müssen, um eine fundierte Abstimmung zu ermöglichen.
+
+## Großes Interesse an der Abstimmung
+
+Die Frage nach dem Grund, warum Sie abstimmen möchten, beantworten knapp 80% mit dem Einbringen der eigenen Meinung. Als zweitwichtigster Grund sind gleichauf mit 60% das Interesse an den Ergebnissen und das Nachdenken über die Themen, welche zur Debatte stehen. Der Repräsentanz-Check, welcher von Bundestagsabgeordneten oft an uns herangetragen wird, spielt mit knapp 45% eine eher untergeordnete Rolle für die Befragten.
+
+## Mysterium Bundesdrucksachen
+
+Die Bundesdrucksachen sind für die meisten Befragten ein großes Fragezeichen. Knapp  25% wissen nicht, was das überhaupt ist und etwas mehr als 35% wissen nicht, wo die Drucksachen zu finden sind. Nur ein Drittel aller Teilnehmer haben eine Drucksache entweder schon einmal überflogen oder bereits mehrmals gelesen.
+Um das große Mysterium zu lüften:
+
+Bundestagsdrucksachen sind die Papiervorlagen, über die die Abgeordneten im Bundestag abstimmen. Sie enthalten manchmal eine Begründung und oft Gesetzesausschnitte, die beschlossen werden sollen.
+
+Bundestagsdrucksachen findet man auf der Website des Bundestags:
+http://www.bundestag.de/dokumente/drucksachen/
+
+Ein gutes Beispiel für eine Abstimmung ist die Ehe für Alle:
+http://dipbt.bundestag.de/dip21/btd/18/066/1806665.pdf
+
+Die Drucksachen sind eine der Primärquellen für die DEMOCRACY App und werden zu jeder Abstimmung verlinkt. Um in den 10 Minuten für eine Abstimmung zu bleiben, bieten wir allerdings eine Zusammenfassung (vom Bundestag) an und strukturieren den Gesetzgebungsprozess übersichtlich.
+
+## Alles besser als Mathe
+
+Bei den Symbolen für den Abstimmungsbereich herrscht Uneinigkeit unter den Befragten. Etwa zwei Drittel präferieren die Daumenvarriante, etwa ein Drittel die Darstellung mit Mathe-Symbolen. Wir haben allerdings viele Vorschläge erhalten, wie man die Symbole nochmals umgestalten könnte. Wir werden diese evaluieren und Ihnen ggf. nochmals zur Abstimmung stellen, um die richtige Entscheidung bei dem wichtigsten Bereich der App zu treffen.
