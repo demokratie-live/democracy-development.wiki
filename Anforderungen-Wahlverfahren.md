@@ -1,4 +1,3 @@
-## Anforderungen an Wahlverfahren
 
   Die  Anforderungen an Wahlverfahren sind grob anhand der Wahlgrundsätze in Deutschland
   strukturiert.
