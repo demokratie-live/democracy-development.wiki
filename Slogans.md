@@ -1,3 +1,22 @@
+- DEMOCRACY – Demokratie_live
+- DEMOCRACY – Weil Deine Meinung zählt
+- DEMOCRACY – Verstehen, was läuft
+- DEMOCRACY – Demokratie ist immer
+- DEMOCRACY – Zum Mitmachen (geeignet)
+- DEMOCRACY – Mach mit!
+- DEMOCRACY – Demokratie kann so einfach sein
+- DEMOCRACY – Zeit zum Mit-Bürgern!
+- DEMOCRACY – Politik in meiner Hand
+- DEMOCRACY – Demokratie in der Hosentasche
+- DEMOCRACY – Die Stimme der Bevölkerung
+- DEMOCRACY – Dein Wille geschehe
+- DEMOCRACY – Wie würden Sie entscheiden?
+- DEMOCRACY – Politik to go
+- DEMOCRACY – Jetzt Mitbestimmen!
+- DEMOCRACY – Shape tomorrow by voting today
+
+----
+
 ! Deine Meinung - dein Gewinn
 ! Demokratie für Dich
 ! Deine Stimme zählt
@@ -16,32 +35,23 @@
 ! Demokratie in jeder Hosentasche(bearbeitet)
 ! democracyapp - damit deine Meinung zählt
 ! DEMOCRACY – Dein Wille geschehe.
-
-? Für Staats-User.
-? Meinung made in Germany.
-
 ! DemocracyApp - Wie würden Sie entscheiden?
 ! DemocracyApp - Eure Meinung zählt.
 
+? Für Staats-User.
+? Meinung made in Germany.
 ? democracy - da will ich dabei sein
+? Democracy - erlebe Demokratie
+? Mach's doch besser
+? bleibe mündig
 
+---
 
-Demokratie jetzt - die App für mehr Transparenz Democracy APPetit?
 * Drucksache (0)815?
 
-? Democracy - erlebe Demokratie
-X Wir sind Deutschland. Unsere Stimme zählt!
-X Make Vox Populi Again <- a la Make Vox Great Again
-X Demokratie - Mach mit!
-X Wie würdest du abstimmen?
-X Direkte Demokratie - jetzt!
-X Demokratie per AppStimmung, Den Kurs wählen, Wofür stehst du?(bearbeitet)
-X Sie wollen Transparenz - wir liefern
-X Für Transparenz und Mitbestimmung!
-X Für politische Bildung!
-X Wissen, Meinung, Diskussion, Akzeptanz!
+---
+
 ! Demokratie ist machbar
-X Gemeinsam für eine lebendige Demokratie
 ! Demokratie leben!/erleben.
 X Informieren. Abstimmen. Gestalten.
 ! Demokratie aktiv gestalten
@@ -58,12 +68,6 @@ X be a part of it
 ! Bestimme mit!
 X Wann werden wir gefragt?
 ! Mach mit!
-X ... denn es ist auch Deine Demokratie!
-X es ist DEINE DEMOKRATIE
-X Deine Stimme zählt.
-X Du bist gefragt.
-X Was meinst Du?
-X Du bist dabei!
 ! Ich bin dabei!
 X Government Reconnected
 X MitAPPstimmen - sei dabei!
@@ -75,20 +79,39 @@ X Wir sind der Staat!
 X Informativ. Direktdemokratisch. Vernetzt.
 X Demokratie von allen für alle Mitbestimmung durch Mitwissen
 ! Politik to go(bearbeitet)
+! Nicht meckern, machen!
+! Demokratie in der Hosentasche
+
+----
+
+X ... denn es ist auch Deine Demokratie!
+X es ist DEINE DEMOKRATIE
+X Deine Stimme zählt.
+X Du bist gefragt.
+X Was meinst Du?
+X Du bist dabei!
+X Gemeinsam für eine lebendige Demokratie
+X Wir sind Deutschland. Unsere Stimme zählt!
+X Make Vox Populi Again <- a la Make Vox Great Again
+X Demokratie - Mach mit!
+X Wie würdest du abstimmen?
+X Direkte Demokratie - jetzt!
+X Demokratie per AppStimmung, Den Kurs wählen, Wofür stehst du?(bearbeitet)
+X Sie wollen Transparenz - wir liefern
+X Für Transparenz und Mitbestimmung!
+X Für politische Bildung!
+X Wissen, Meinung, Diskussion, Akzeptanz!
 X bestimme mit und stimme ab
 X  die App für die wichtigen Entscheidungen
-X Mehr Demokratie duch Teilhabe !
-? Mach's doch besser
+X Mehr Demokratie duch Teilhabe!
 X Wir sind ein Volk
 X Demokratie live erleben Analog wie Digital
 X Die Zeit ist reif für Direkte Demokratie. Deutschlandweit. EU-weit.
 X Demokratie jetzt - echt alle dabei
 X Cracy
 X Dem Michel aufs Maul geschaut, den Politikern zeigen was wir wollen, ohne Lobbyisten
-? bleibe mündig
 X Konzept Stadtguerilla? ... g keine Ahnung :-)
 X Demokratie ist, wenn man mit macht
-! Nicht meckern, machen!
 X Deine Meinung zählt!
 X Demokratie zum Mitmachen.
 X Dein Land. Deine Meinung. Deine Entscheidung.
@@ -97,10 +120,7 @@ X Democracy - For you and me
 X Democracy - With you and me
 X Democracy - needs you and me
 X DEMOCRACY - Be Part Of It!
-! Demokratie in der Hosentasche
-
-----
-
+X Demokratie jetzt - die App für mehr Transparenz Democracy APPetit?
 X Deine Stimme 
 X dein Vorteil Abgestimmt
 X mitbestimmt
