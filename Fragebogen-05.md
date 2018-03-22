@@ -1,4 +1,4 @@
-Der Fragebogen 05 wurde am 19.02.2018 an 551 Spender und Interessierte versendet und am XX.0X.2018 ausgewertet
+Der Fragebogen 05 wurde am 19.02.2018 an 551 Spender und Interessierte versendet und am 21.03.2018 ausgewertet
 
 Folgende Fragen wurden gestellt:
 - Wie zufrieden sind Sie mit unserer bisherigen Arbeit?
