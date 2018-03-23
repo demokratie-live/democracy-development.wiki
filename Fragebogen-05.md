@@ -82,3 +82,46 @@ Fragebogen #4: https://github.com/demokratie-live/democracy-app/wiki/Fragebogen-
 # Rückschlüsse
 
 [Anonymisierte Ergebnisse des Fragebogens 05](https://democracyapp.typeform.com/report/IoFShf/erbvv1g1IgwoCATk)
+
+## Zufriedenheit mit unserer Arbeit
+
+In Summe sind 79% aller Befragten zufrieden bzw. sehr zufrieden mit unserer Arbeit – Wow, das ist eine super Rückmeldung. Überdies geben weitere 19% geben an, dass sie unserer Arbeit neutral gegenüberstehen; diese Zahl lässt sich über die Rückmeldung Other vermutlich am besten erklären. Dort wurde einige Male angegeben, dass man unsere Arbeit nicht wirklich beurteilen könne. Dass niemand unzufrieden oder gar sehr unzufrieden ist, freut uns natürlich sehr.
+
+## Optimierungspotential
+
+Bei der Frage, was wir in unserer Arbeit aus Ihrer Perspektive noch verbessern können, gibt eine Mehrheit (61%) an, dass wir mehr Bildmaterial vom Entwicklungsstand zeigen könnten. Wie im letzten Newsletter angekündigt, veröffentlichen wir seither regelmäßig den In-App-Entwicklungsstand unter https://www.twitter.com/democracy_de vgl.
+- https://twitter.com/democracy_de/status/970659405594230784
+- https://twitter.com/democracy_de/status/973519624406003712
+- https://twitter.com/democracy_de/status/976116504939900930
+Überdies wünschen sich jeweils ein ¼ von Ihnen, dass wir mehr Entwicklungsdetails abfragen und regelmäßig(er) Newsletter verwenden, während mehr Fragebögen und öffentliche Fragestunden eher vorsichtig nachgefragt werden. 
+Bezüglich des Newsletterversand sei gesagt, dass dieser zukünftig ungefähr monatlich erscheinen wird. Weiterhin haben wir auf der Website einen Subscribe-Bereich für Ihre Freunde eingerichtet (vgl. https://www.democracy-deutschland.de/ im Footer)
+
+## Ablehnung Demokratie.io-Förderung
+
+Eine in Summe ganz klare Mehrheit (91%) der Befragten befindet unsere Entscheidung, die Förderung von demokratie.io ob der rigiden Bedingungen abzulehnen, als total richtig bzw. eher richtig. 
+Demgegenüber haben aber immerhin 7 Personen angegeben, dass sie die Ablehnung als eher falsch, bzw. 4 Personen als falsch empfanden – wir würden uns sehr freuen, wenn die betreffenden Personen sich mit uns in Verbindung setzen würden, damit wir Ihre Perspektiven und Ihre Argumente in unsere zukünftige Handlungsstrategie einbeziehen können.
+
+## Slogan
+
+Viele Slogans sind bei uns eingangen. Wir hängen Ihnen neben dem aktuellen (Demokratie_live) unten unsere Best-Of-Auswahl an, die Sie im aktuellen Fragebogen abstimmen können.
+
+- DEMOCRACY – Demokratie_live
+- DEMOCRACY – Weil Deine Meinung zählt
+- DEMOCRACY – Verstehen, was läuft
+- DEMOCRACY – Demokratie ist immer
+- DEMOCRACY – Zum Mitmachen (geeignet)
+- DEMOCRACY – Mach mit!
+- DEMOCRACY – Demokratie kann so einfach sein
+- DEMOCRACY – Zeit zum Mit-Bürgern!
+- DEMOCRACY – Politik in meiner Hand
+- DEMOCRACY – Demokratie in der Hosentasche
+- DEMOCRACY – Die Stimme der Bevölkerung
+- DEMOCRACY – Dein Wille geschehe
+- DEMOCRACY – Wie würden Sie entscheiden?
+- DEMOCRACY – Politik to go
+- DEMOCRACY – Jetzt Mitbestimmen!
+- DEMOCRACY – Shape tomorrow by voting today
+
+## In-App: Auf- und Zuklappen von Informationen
+
+Die wahrscheinlich missverständlichste Frage aller bisherigen Fragebögen hat erwartungsgemäß keine allzu klaren Ergebnisse geliefert. Mit 39% aber am weitesten vorne liegt die Lösung ∨ auf – ∧ zu, vor > auf – ∨ zu (23%) und ∧ auf – ∨ zu (23%). Wir haben uns aufgrund dieses Ergebnisses sowie der Diversität alles weiteren Feedbacks, was wir dazu als textliche Antworten erhalten haben, dazu entscheiden, zunächst an dieser Lösung festzuhalten – wir werden sehen, ob wir damit eine verständliche Wahl getroffen haben.
