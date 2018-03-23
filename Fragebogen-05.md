@@ -90,9 +90,11 @@ In Summe sind 79% aller Befragten zufrieden bzw. sehr zufrieden mit unserer Arbe
 ## Optimierungspotential
 
 Bei der Frage, was wir in unserer Arbeit aus Ihrer Perspektive noch verbessern können, gibt eine Mehrheit (61%) an, dass wir mehr Bildmaterial vom Entwicklungsstand zeigen könnten. Wie im letzten Newsletter angekündigt, veröffentlichen wir seither regelmäßig den In-App-Entwicklungsstand unter https://www.twitter.com/democracy_de vgl.
+
 - https://twitter.com/democracy_de/status/970659405594230784
 - https://twitter.com/democracy_de/status/973519624406003712
 - https://twitter.com/democracy_de/status/976116504939900930
+
 Überdies wünschen sich jeweils ein ¼ von Ihnen, dass wir mehr Entwicklungsdetails abfragen und regelmäßig(er) Newsletter verwenden, während mehr Fragebögen und öffentliche Fragestunden eher vorsichtig nachgefragt werden. 
 Bezüglich des Newsletterversand sei gesagt, dass dieser zukünftig ungefähr monatlich erscheinen wird. Weiterhin haben wir auf der Website einen Subscribe-Bereich für Ihre Freunde eingerichtet (vgl. https://www.democracy-deutschland.de/ im Footer)
 
