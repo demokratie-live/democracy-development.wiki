@@ -7,7 +7,7 @@ Folgende Fragen wurden gestellt:
 - Sollte Sie der Prototyp überzeugen: Können Sie sich vorstellen, das Projekt monatlich zu unterstützen?
 - The Choice is Yours: Slogan für das Projekt – Favoritenermittlung
 
-# 📱 DEMOCRACY App: Wir haben da ein paar Fragen an Sie!
+# 📱 DEMOCRACY App: Die Fragen von heute - Realität von morgen! Fragebogen #6
 
 ${LIEBE} ${NAME},
 
