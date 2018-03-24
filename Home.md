@@ -11,8 +11,6 @@ Die DEMOCRACY App - Demokratie für in die Hosentasche
 
 [[Fragebogen Template|Fragebogen Template]]
 
-[[Fragen|Fragen]]
-
 TODO: INTENTION
 
 - Tool: typeform.com
