@@ -7,11 +7,6 @@ Die DEMOCRACY App - Demokratie für in die Hosentasche
 - [[Entwickler Hangout #01 01.11.17|Entwickler Hangout 01]]
 - [[Entwickler Hangout #02 13.12.17|Entwickler Hangout 02]]
 
-# Team Meetup
-
-- [[Team Meetup #01 19-20.12.17|Team Meetup 01]]
-- [[Team Meetup #02 17-19.01.18|Team Meetup 02]]
-
 # Fragebögen
 
 [[Fragebogen Template|Fragebogen Template]]
