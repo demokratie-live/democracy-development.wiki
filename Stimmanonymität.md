@@ -37,7 +37,13 @@ Unser eigentlicher Dienst, die DEMOCRACY App, splittet sich wiederum in 2 Teile,
 
 Wenn wir nun davon sprechen, dass unser Konzept vorsieht, jede Ihrer Abstimmungsentscheidungen (im Application Client) von Ihren personenbezogenen Identifikationsdaten (im Application Server) zu trennen, sprechen wir technisch gesehen von einer sogenannten “serverseitigen Profiling-Daten-Vermeidung”. 
 
-Praktisch bedeutet dies, dass eine Quittung ihrer Abstimmungsentscheidung lediglich lokal auf Ihrem Handy (im Application Client) verbleibt, während Ihre Stimme serverseitig nur akkumuliert gespeichert wird, indem in der jeweiligen Voting-Table (je nach Stimmverhalten) eine Stimme (in der Ja-Nein- bzw. Enthaltungsspalte) auf das vorherige Ergebnis addiert und in der Voted-Tabelle ihre User-ID hinterlegt wird. 
+Praktisch bedeutet dies, dass eine Quittung ihrer Abstimmungsentscheidung lediglich lokal auf Ihrem Handy (im Application Client) verbleibt, während Ihre Stimme serverseitig nur akkumuliert gespeichert wird, indem in der procedurespezifischen Voting-Table (je nach Stimmverhalten) eine Stimme (in der Ja-Nein- bzw. Enthaltungsspalte) auf das vorherige Ergebnis addiert und in der procedurespezifischen Voted-Tabelle ihre User-ID hinterlegt wird. 
+
+Hier BILD
+
+Das Abstimmen und akkumulieren der Stimme funktioniert im Detail also wie folgt:
+![](https://github.com/demokratie-live/democracy-assets/blob/master/docu/vote.png)
+
 Überdies ermöglichen wir Ihnen im MVP natürlich die Option, quittungsfrei abzustimmen, d.h. nicht mal im in Ihrem Application Client ihr Stimmverhalten zu speichern. Sie können damit die Sicherheitseinstellung selbst vornehmen. 
 
 ![](https://github.com/demokratie-live/democracy-assets/blob/master/docu/ServerDatabase.png)
@@ -48,10 +54,6 @@ Notwendige Anonymitätsbedingunung für diese Vorgehensweise ist natürlich, das
 Überdies sorgt der Server natürlich dafür, sie als Abstimmungsberechtigten zu identifizieren. Dies erfolgt gemäß nachstehendem Schaubild wie folgt: 
 
 ![Client -> Server: Authentification](https://github.com/demokratie-live/democracy-assets/blob/master/docu/auth.png)
-
-Das Abstimmen und akkumulieren der Stimme funktioniert wie folgt:
-
-![](https://github.com/demokratie-live/democracy-assets/blob/master/docu/vote.png)
 
 
 ### Zusammenfassung
