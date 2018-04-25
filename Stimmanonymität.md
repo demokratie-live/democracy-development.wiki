@@ -1,0 +1,67 @@
+![](https://github.com/demokratie-live/democracy-assets/blob/master/images/forfb2.png)
+
+Der gemeinnützige Verein DEMOCRACY Deutschland e.V. treibt mit seiner gleichnamigen App DEMOCRACY die Entwicklung einer öffentlichen Beteiligungsinfrastruktur voran, die das Funktionieren einer lebendigen Demokratie begünstigen soll. Als Nutzer informiert Sie die App DEMOCRACY dafür über die aktuellen Bundestagsabstimmungen und ermöglicht Ihnen eine eigene direkte Abstimmung. Aus Sicht des DEMOCRACY Deutschland e.V. sind die dabei entstehenden Nutzerdaten keine handelbaren Wirtschaftsgüter, sondern im Sinne des Grundgesetzes zu schützen. Weiterhin sind wir der Überzeugung, dass die größtmögliche Vermeidung (Konzept der Datenvermeidung) und der Schutz Ihrer Daten (Konzept des Datenschutzes) langfristig wichtig für Ihre informationelle Selbstbestimmung sind. Die Aufrechterhaltung des Abstimmungs- bzw. Wahlgeheimnis ist insofern zentraler Bestandteil der DNA der DEMOCRACY App. 
+
+Dieses Konzeptpapier erklärt Ihnen, welche Nutzerdaten („Profiling Daten“) die App DEMOCRACY über sie (nicht) sammelt und wie die Software das Wahlgeheimnis aufrechterhält.
+
+### Ein kurzer, aber notwendiger Exkurs
+
+Bei der klassischen Papierwahl, wie sie in Deutschland für politische Wahlen verwendet wird, wird dem Wähler die Möglichkeit gegeben, durch ein Kreuz auf einem Stimmzettel, den er anschließend in eine Urne wirft, seine Stimme abzugeben. 
+
+Gelöst werden bei einem solchen, sogenannten Wahlverfahren also mindestens 2 Probleme: (1) das Urnenbuchproblem und (2) das Auszählungsproblem. 
+
+Während sich das Urnenbuchproblem mit der Frage beschäftigt: „Wer darf an der Abstimmung teilnehmen?“ und die Berechtigten eben im sogenannten Urnenbuch führt, befasst sich zweiteres Problem damit, dass die von Berechtigen abgegebenen Stimmen unter der Wahrung des Wahlgeheimnis (Anonymität) korrekt und nachvollziehbar (Nachvollziehbarkeit) ausgezählt werden.
+
+Bezogen auf das Beispiel der klassischen Papierwahl, bedeutet dies, dass der/die Abstimmungsberechtigte zunächst seine Berechtigung im Urnenbuch durch die Wahlkommission prüfen lassen muss (Lösung des Urnenbuchproblems auf Basis der Wählerkartei), bevor er auf einem vorher leeren Stimmzettel, den er in einer Wahlkabine ausfüllt und anschließend in die Urne wirft, durch ein Kreuz, seine Stimme anonym abgibt. Der Wähler kann sich dabei selbst davon überzeugen, dass sein Stimmzettel in der Urne gelandet ist - er hat ihn schließlich selbst hineingeworfen - und durch Wahlbeobachtung kann sichergestellt werden, dass das Wahlergebnis richtig ausgezählt wird. 
+
+Wird nun diese Art der Stimmabgabe durch einen Wahlcomputer ersetzt oder verläuft sogar dezentral über das Internet, entstehen mehrere Probleme und Zielkonflikte, die es zu lösen gilt.
+
+Zum einen ist diese oben beschriebene Nachvollziehbarkeit durch Wahlbeobachtung so nicht mehr gegeben, was bedeutet, dass neue Maßnahmen zum Erhalt der verifizierbaren Korrektheit der Wahl herangezogen werden müssen; zum anderen verschärft sich dabei das vom klassischen Papierwahlsystem durch (Medien-)Bruch gelöste Problem der Interdependenz des Urnenbuch- mit dem Auszählungsproblem.
+
+Wenn wir uns zurückerinnern, bedeutet Wahlgeheimnis, dass während und nach einer Wahl keine Information bekannt werden darf, die darauf schließen lässt, was ein Wähler gewählt hat. Im Konkreten geht es dabei also genau um die Trennung von Person und Stimme in Urnenbuch und Auszählung. Erfolgt eine Stimmabgabe nun digital, ist diese Trennung konzeptuell nicht mehr sauber, denn ggfs. könnte Ihre Stimmabgabe per digitaler Spur zu Ihnen zurückverfolgt werden.
+
+### Wie wird die Stimmanonymität gewährleistet?
+
+Wie also hält die Software DEMOCRACY nun Ihr Wahlgeheimnis aufrecht, wenn in der digitalen Welt doch alles eine Spur hinterlässt? 
+
+Unser Konzept sieht vor vor, jede Ihrer Abstimmungsentscheidungen (Ja, Enthaltung, Nein) zu einem Papier von Ihren personenbezogenen Identifikationsdaten zu trennen. Um für die dazugehörigen technischen Begrifflichkeiten ein besseres Verständnis zu erlange, werfen wir gemeinsam einen Blick auf die Software-Architektur des DEMOCRACY-Dienst.
+
+Weil bundestag.de (1) keine maschinenlesbare API zum Auslesen aller parlamentarischen Informationen für die Zivilgesellschaft bereitstellt, haben wir mit bundestag.io (2) einen eigenen Open-Data-Service geschaffen, der durch ständiges Abgreifen der DIP-21-Parlamentsdatenbank diese Informationen sammelt und strukturiert aufbereitet anbietet.
+
+Unser eigentlicher Dienst, die DEMOCRACY App, splittet sich wiederum in 2 Teile, den DEMOCRACY Application Server (3)  und die eigentliche Applikation auf dem Handy, den DEMOCRACY Application Client (4). Während der Application Server auf der einen Seite als Mittler für die Parlamentsdaten zwischen bundestag.io (Datenquelle) und dem Application Client (Datenanzeiger) dient,
+
+![](https://github.com/demokratie-live/democracy-assets/blob/master/docu/api_structure.png)
+
+ist dieser auf der anderen Seite auch für die Dokumentierung der Nutzeraktivitäten (Abstimmungsentscheidungen,...) sowie deren Identifikation als Abstimmungsberechtigte verantwortlich. 
+
+Wenn wir nun davon sprechen, dass unser Konzept vorsieht, jede Ihrer Abstimmungsentscheidungen (im Application Client) von Ihren personenbezogenen Identifikationsdaten (im Application Server) zu trennen, sprechen wir technisch gesehen von einer sogenannten “serverseitigen Profiling-Daten-Vermeidung”. 
+
+Praktisch bedeutet dies, dass eine Quittung ihrer Abstimmungsentscheidung lediglich lokal auf Ihrem Handy (im Application Client) verbleibt, während Ihre Stimme serverseitig nur akkumuliert gespeichert wird, indem in der jeweiligen Voting-Table (je nach Stimmverhalten) eine Stimme (in der Ja-Nein- bzw. Enthaltungsspalte) auf das vorherige Ergebnis addiert wird. 
+Überdies ermöglichen wir Ihnen im MVP natürlich die Option, quittungsfrei abzustimmen, d.h. nicht mal im in Ihrem Application Client ihr Stimmverhalten zu speichern. Sie können damit die Sicherheitseinstellung selbst vornehmen. 
+
+
+Voting-Table Bild
+
+Notwendige Anonymitätsbedingunung für diese Vorgehensweise ist natürlich, dass der Zeitpunkt einer Stimmabgabe serverseitig nicht erfasst wird, denn ansosten wäre eine Rückverfolgbarkeit über die Zeit prinzipiell möglich.
+
+
+Überdies sorgt der Server natürlich dafür, sie als Abstimmungsberechtigten zu identifizieren. Dies erfolgt gemäß nachstehendem Schaubild wie folgt: 
+
+![Client -> Server: Authentification](https://github.com/demokratie-live/democracy-assets/blob/master/docu/auth.png)
+
+Das Abstimmen und akkumulieren der Stimme funktioniert wie folgt:
+
+![](https://github.com/demokratie-live/democracy-assets/blob/master/docu/vote.png)
+
+
+### Zusammenfassung
+Ihre Stimmnonymität stellen wir also sicher, indem
+- wir Ihre Stimme serverseitig nur akkumuliert speichern (für Sie besteht wie erwähnt die Möglichkeit, eine Quittung über Ihre Stimme auf Ihrem Handy unakkumuliert zu speichern)
+- wir keinen Servertraffic loggen 
+- und wir kein Datum (Time-Stamps in der Datenbank) zu Ihrer Stimmabgabe speichern (notwendige Bedingung für diese Anonymisierungsstrategie). 
+
+
+Der Vollständigkeit halber sei gesagt, dass dieses Verfahren in Grenzfällen zur Deanonymisierung führt, nämlich wenn
+- nur Sie abgestimmt haben
+- wenige Nutzer inklusive Ihnen abgestimmt haben und die Stimme der anderen bekannt ist, so dass Ihre Stimme ermittelt werden kann
+- Der Netzwerkverkehr überwacht wird und das SSL Zertifikat gebrochen wird.
