@@ -66,7 +66,7 @@ Notwendige Anonymitätsbedingunung für diese Vorgehensweise ist natürlich, das
 
 Überdies sorgt der Server natürlich dafür, Sie als Abstimmungsberechtigte/n zu identifizieren. Dies erfolgt gemäß nachstehendem Schaubild wie folgt: 
 
-##### Registieren
+#### Registieren
 1. Das Gerät registriert sich automatisch mittels des Hashes der Device-ID am Server.
 2. Der Server gibt dem Gerät ein Authentifizierungstoken zurück, welches allen folgenden Netzwerkverkehr absichert.
 3. Um abzustimmen wird im [[MVP|todo]] von dem Nutzer verlangt seine Telefonnummer zu registrieren
@@ -78,7 +78,7 @@ Notwendige Anonymitätsbedingunung für diese Vorgehensweise ist natürlich, das
 4. Der Server markiert das Gerät (Hash der Device-ID) als verifiziert
 5. Das Clientgerät ist nun abstimmungsberechtigt
 
-##### Login
+#### Login
 1. Das Gerät sendet den Hash seiner Device-ID an den Server
 2. Der Server prüft, ob das Gerät verifiziert ist
 3. Der Server sendet ein gültiges Authentifizierungstoken an den Client
