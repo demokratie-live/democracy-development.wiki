@@ -45,16 +45,16 @@ Das Abstimmen und akkumulieren der Stimme funktioniert im Detail also wie folgt:
 
 1. Der authentifizierte Nutzer sendet sein Authentifizierungstoken, die Prozedur zu der er abstimmen möchte und seine Stimme(Ja/Nein/Enthaltung) über eine SSL-Verschlüsselte Verbindung an den Server
 2. Der Server prüft, ob der Nutzer, dessen Token er erhalten hat, bereits für die entsprechende Prozedur abgestimmt hat.
-2.1.a Hat der Nutzer noch nicht abgestimmt speichert der Server, dass der Nutzer abgestimmt hat
-2.1.b und zählt das akkumulierte Ergebnis der Prozedur im entsprechenden Bereich(Ja/Nein/Enthaltung) um eine Stimme nach oben.
-2.1.c Danach prüft der Server, ob der Nutzer schon Aktivität auf der Prozedur hatte.
-2.1.d Hatte der Nutzer noch nicht mit der Prozedur interagiert, speichert der Server Aktivität für den Nutzer zu der Prozedur.
+    1. Hat der Nutzer noch nicht abgestimmt speichert der Server, dass der Nutzer abgestimmt hat
+    2. und zählt das akkumulierte Ergebnis der Prozedur im entsprechenden Bereich(Ja/Nein/Enthaltung) um eine Stimme nach oben.
+    3. Danach prüft der Server, ob der Nutzer schon Aktivität auf der Prozedur hatte.
+    4. Hatte der Nutzer noch nicht mit der Prozedur interagiert, speichert der Server Aktivität für den Nutzer zu der Prozedur.
 3. Die neuen Werte der Prozedur werden nun zurück an das Endgerät des Nutzers gegeben und die Darstellung aktualisiert.
 4. Das Endgerät speichert (sofern nicht quittungsfrei abgestimmt wurde) die Stimme des Nutzers, so dass die konkrete Stimme dem Nutzer auf seinem Gerät angezeigt werden kann.
 
 ![](https://github.com/demokratie-live/democracy-assets/blob/master/docu/vote.png)
 
-TL;DR
+**TL;DR**
 - Die Anonymität der Stimme des Nutzers ist nur so sicher, wie das Handy, welches er benutzt (sofern quittiert abgestimmt wird).
 - Die konkrete Stimme wird (verschlüsselt) über das Netzwerk übertragen. Kann eine dritte Person den Netzwerkverkehr belauschen und entschlüsseln verliert die Stimme ihre Anonymität.
 - Der Server kennt die Stimme des Nutzers für die Zeit des oben beschriebenen Prozesses. Danach ist die Stimme anonym, vorausgesetzt es sind genügend diverse Stimmen eingegangen.
