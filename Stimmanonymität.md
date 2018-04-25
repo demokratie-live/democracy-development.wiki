@@ -12,7 +12,7 @@ Das Wahlgeheimnis ist eine der zentralen [[Anforderungen an ein Wahlverfahren|An
 Bei der klassischen Papierwahl, wie sie in Deutschland für politische Wahlen verwendet wird, wird dem Wähler die Möglichkeit gegeben, durch ein Kreuz auf einem Stimmzettel, den er anschließend in eine Urne wirft, seine Stimme abzugeben. 
 
 Gelöst werden bei einem solchen, sogenannten Wahlverfahren also mindestens 2 Probleme: 
-(1) das Urnenbuchproblem und (2) das Auszählungsproblem. 
+**(1) das Urnenbuchproblem** und **(2) das Auszählungsproblem**. 
 
 Während sich das Urnenbuchproblem mit der Frage beschäftigt: „Wer darf an der Abstimmung teilnehmen?“ und die Berechtigten eben im sogenannten Urnenbuch führt, befasst sich zweiteres Problem damit, dass die von Berechtigen abgegebenen Stimmen unter der Wahrung des Wahlgeheimnis (Anonymität) korrekt und nachvollziehbar (Nachvollziehbarkeit) ausgezählt werden.
 
