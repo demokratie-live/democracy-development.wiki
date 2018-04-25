@@ -35,7 +35,7 @@ Unser eigentlicher Dienst, die DEMOCRACY App, splittet sich wiederum in 2 Teile,
 
 ![](https://github.com/demokratie-live/democracy-assets/blob/master/docu/api_structure.png)
 
-ist dieser auf der anderen Seite auch für die Dokumentierung der Nutzeraktivitäten (Abstimmungsentscheidungen,...) sowie deren Identifikation als Abstimmungsberechtigte verantwortlich. 
+ist dieser auf der anderen Seite auch für die Dokumentierung der Nutzeraktivitäten (Abstimmungsentscheidungen,...) sowie deren Identifikation als Abstimmungsberechtigte zuständig. 
 
 Wenn wir nun davon sprechen, dass unser Konzept vorsieht, jede Ihrer Abstimmungsentscheidungen (im Application Client) von Ihren personenbezogenen Identifikationsdaten (im Application Server) zu trennen, sprechen wir technisch gesehen von einer sogenannten “serverseitigen Profiling-Daten-Vermeidung”. 
 
