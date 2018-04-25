@@ -43,6 +43,8 @@ Hier BILD
 
 Das Abstimmen und akkumulieren der Stimme funktioniert im Detail also wie folgt:
 
+Erklärung Ulf
+
 ![](https://github.com/demokratie-live/democracy-assets/blob/master/docu/vote.png)
 
 Überdies ermöglichen wir Ihnen im MVP natürlich die Option, quittungsfrei abzustimmen, d.h. nicht mal im in Ihrem Application Client ihr Stimmverhalten zu speichern. Sie können damit die Sicherheitseinstellung selbst vornehmen. 
@@ -53,6 +55,8 @@ Notwendige Anonymitätsbedingunung für diese Vorgehensweise ist natürlich, das
 
 
 Überdies sorgt der Server natürlich dafür, sie als Abstimmungsberechtigten zu identifizieren. Dies erfolgt gemäß nachstehendem Schaubild wie folgt: 
+
+Erklärung Ulf
 
 ![Client -> Server: Authentification](https://github.com/demokratie-live/democracy-assets/blob/master/docu/auth.png)
 
