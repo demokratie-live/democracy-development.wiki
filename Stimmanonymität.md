@@ -67,3 +67,5 @@ Der Vollständigkeit halber sei gesagt, dass dieses Verfahren in Grenzfällen zu
 - nur Sie abgestimmt haben
 - wenige Nutzer inklusive Ihnen abgestimmt haben und die Stimme der anderen bekannt ist, so dass Ihre Stimme ermittelt werden kann
 - Der Netzwerkverkehr überwacht wird und das SSL Zertifikat gebrochen wird.
+
+Der Vollständigkeit halber sei überdies gesagt, dass dieses Verfahren für die Ergebnissicherheit, bzw. die (individuelle wie globale) Verifizierbarkeit des korrekten Ergebnis (eine weitere Anforderung an Wahlverfahren) keine adäquate Lösung bietet.
