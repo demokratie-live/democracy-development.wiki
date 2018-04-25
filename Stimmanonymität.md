@@ -42,6 +42,7 @@ Praktisch bedeutet dies, dass eine Quittung ihrer Abstimmungsentscheidung ledigl
 Hier BILD
 
 Das Abstimmen und akkumulieren der Stimme funktioniert im Detail also wie folgt:
+
 ![](https://github.com/demokratie-live/democracy-assets/blob/master/docu/vote.png)
 
 Überdies ermöglichen wir Ihnen im MVP natürlich die Option, quittungsfrei abzustimmen, d.h. nicht mal im in Ihrem Application Client ihr Stimmverhalten zu speichern. Sie können damit die Sicherheitseinstellung selbst vornehmen. 
