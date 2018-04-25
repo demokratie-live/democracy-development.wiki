@@ -54,7 +54,7 @@ Das Abstimmen und akkumulieren der Stimme funktioniert im Detail also wie folgt:
 
 ![](https://github.com/demokratie-live/democracy-assets/blob/master/docu/vote.png)
 
-**TL;DR**
+#### TL;DR
 - Die Anonymität der Stimme des Nutzers ist nur so sicher, wie das Handy, welches er benutzt (sofern quittiert abgestimmt wird).
 - Die konkrete Stimme wird (verschlüsselt) über das Netzwerk übertragen. Kann eine dritte Person den Netzwerkverkehr belauschen und entschlüsseln verliert die Stimme ihre Anonymität.
 - Der Server kennt die Stimme des Nutzers für die Zeit des oben beschriebenen Prozesses. Danach ist die Stimme anonym, vorausgesetzt es sind genügend diverse Stimmen eingegangen.
@@ -83,7 +83,7 @@ Notwendige Anonymitätsbedingunung für diese Vorgehensweise ist natürlich, das
 2. Der Server prüft, ob das Gerät verifiziert ist
 3. Der Server sendet ein gültiges Authentifizierungstoken an den Client
 
-**TL;DR**
+#### TL;DR
 - Im Prototyp gibt es keine Verifikation der Identität des Gerätes/Nutzers
 - Der Hash der Device-ID dient als primärer Identifikator des Gerätes/Nutzers
 - Die Telefonnummer dient der Verifikation der Identität des Gerätes/Nutzers
