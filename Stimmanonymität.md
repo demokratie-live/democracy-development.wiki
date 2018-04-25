@@ -29,11 +29,11 @@ Wie also hält die Software DEMOCRACY nun Ihr Wahlgeheimnis aufrecht, wenn in de
 
 Unser Konzept sieht vor vor, jede Ihrer Abstimmungsentscheidungen (Ja, Enthaltung, Nein) zu einem Papier von Ihren personenbezogenen Identifikationsdaten zu trennen. Um für die dazugehörigen technischen Begrifflichkeiten ein besseres Verständnis zu erlange, werfen wir gemeinsam einen Blick auf die Software-Architektur des DEMOCRACY-Dienst.
 
+![](https://github.com/demokratie-live/democracy-assets/blob/master/docu/api_structure.png)
+
 Weil bundestag.de (1) keine maschinenlesbare API zum Auslesen aller parlamentarischen Informationen für die Zivilgesellschaft bereitstellt, haben wir mit bundestag.io (2) einen eigenen Open-Data-Service geschaffen, der durch ständiges Abgreifen der DIP-21-Parlamentsdatenbank diese Informationen sammelt und strukturiert aufbereitet anbietet.
 
 Unser eigentlicher Dienst, die DEMOCRACY App, splittet sich wiederum in 2 Teile, den DEMOCRACY Application Server (3)  und die eigentliche Applikation auf dem Handy, den DEMOCRACY Application Client (4). Während der Application Server auf der einen Seite als Mittler für die Parlamentsdaten zwischen bundestag.io (Datenquelle) und dem Application Client (Datenanzeiger) dient,
-
-![](https://github.com/demokratie-live/democracy-assets/blob/master/docu/api_structure.png)
 
 ist dieser auf der anderen Seite auch für die Dokumentierung der Nutzeraktivitäten (Abstimmungsentscheidungen,...) sowie deren Identifikation als Abstimmungsberechtigte zuständig. 
 
