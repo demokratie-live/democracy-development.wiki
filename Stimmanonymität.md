@@ -57,15 +57,18 @@ Notwendige Anonymitätsbedingunung für diese Vorgehensweise ist natürlich, das
 
 
 ### Zusammenfassung
+
 Ihre Stimmnonymität stellen wir also sicher, indem
 - wir Ihre Stimme serverseitig nur akkumuliert speichern (für Sie besteht wie erwähnt die Möglichkeit, eine Quittung über Ihre Stimme auf Ihrem Handy unakkumuliert zu speichern)
 - wir keinen Servertraffic loggen 
 - und wir kein Datum (Time-Stamps in der Datenbank) zu Ihrer Stimmabgabe speichern (notwendige Bedingung für diese Anonymisierungsstrategie). 
 
 
+### Kritische Würdigung
+
 Der Vollständigkeit halber sei gesagt, dass dieses Verfahren in Grenzfällen zur Deanonymisierung führt, nämlich wenn
 - nur Sie abgestimmt haben
 - wenige Nutzer inklusive Ihnen abgestimmt haben und die Stimme der anderen bekannt ist, so dass Ihre Stimme ermittelt werden kann
 - Der Netzwerkverkehr überwacht wird und das SSL Zertifikat gebrochen wird.
 
-Der Vollständigkeit halber sei überdies gesagt, dass dieses Verfahren für die Ergebnissicherheit, bzw. die (individuelle wie globale) Verifizierbarkeit des korrekten Ergebnis (eine weitere [[Anforderung an ein Wahlverfahren|Anforderungen-Wahlverfahren]]) keine adäquate Lösung bietet.
+Der Vollständigkeit halber sei überdies gesagt, dass dieses Verfahren für die Ergebnissicherheit, bzw. die (individuelle wie globale) Verifizierbarkeit des korrekten Auszählungsergebnis (eine weitere [[Anforderung an ein Wahlverfahren|Anforderungen-Wahlverfahren]]) noch keine adäquate Lösung bietet.
