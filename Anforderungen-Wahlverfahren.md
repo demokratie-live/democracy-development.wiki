@@ -57,4 +57,6 @@
    - Wahlspezifische Zusatzanforderungen: z.B. vorgegebene Reihenfolge der Kandidaten
    auf Stimmzettel, vorgegebenes Layout, ungültig wählen möglich, . . .
    
-   - [Datenschutz Grundverordnung](https://dsgvo-gesetz.de/) & [Wiki](https://de.wikipedia.org/wiki/Datenschutz-Grundverordnung)
+   - [Datenschutz Grundverordnung](https://dsgvo-gesetz.de/) 
+
+Quelle: Skript zur Vorlesung Kryptographische Wahlverfahren,Bernhard Löwe, Carmen Kempka, 2013, http://crypto.iti.kit.edu/fileadmin/User/Vorlesung_kryptische_Wahlverfahren/skript_01.pdf
