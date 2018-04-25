@@ -37,7 +37,7 @@ Unser eigentlicher Dienst, die DEMOCRACY App, splittet sich wiederum in 2 Teile,
 
 Wenn wir nun davon sprechen, dass unser Konzept vorsieht, jede Ihrer Abstimmungsentscheidungen (im Application Client) von Ihren personenbezogenen Identifikationsdaten (im Application Server) zu trennen, sprechen wir technisch gesehen von einer sogenannten “serverseitigen Profiling-Daten-Vermeidung”. 
 
-Praktisch bedeutet dies, dass eine Quittung ihrer Abstimmungsentscheidung lediglich lokal auf Ihrem Handy (im Application Client) verbleibt, während Ihre Stimme serverseitig nur akkumuliert gespeichert wird, indem in der jeweiligen Voting-Table (je nach Stimmverhalten) eine Stimme (in der Ja-Nein- bzw. Enthaltungsspalte) auf das vorherige Ergebnis addiert wird. 
+Praktisch bedeutet dies, dass eine Quittung ihrer Abstimmungsentscheidung lediglich lokal auf Ihrem Handy (im Application Client) verbleibt, während Ihre Stimme serverseitig nur akkumuliert gespeichert wird, indem in der jeweiligen Voting-Table (je nach Stimmverhalten) eine Stimme (in der Ja-Nein- bzw. Enthaltungsspalte) auf das vorherige Ergebnis addiert und in der Voted-Tabelle ihre User-ID hinterlegt wird. 
 Überdies ermöglichen wir Ihnen im MVP natürlich die Option, quittungsfrei abzustimmen, d.h. nicht mal im in Ihrem Application Client ihr Stimmverhalten zu speichern. Sie können damit die Sicherheitseinstellung selbst vornehmen. 
 
 ![](https://github.com/demokratie-live/democracy-assets/blob/master/docu/ServerDatabase.png)
