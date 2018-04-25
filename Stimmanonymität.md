@@ -43,13 +43,13 @@ Praktisch bedeutet dies, dass eine Quittung ihrer Abstimmungsentscheidung ledigl
 
 Das Abstimmen und akkumulieren der Stimme funktioniert im Detail also wie folgt:
 
-1. Der authentifizierte Nutzer sendet sein Authentifizierungstoken, die Prozedur zu der er abstimmen möchte und seine Stimme(Ja/Nein/Enthaltung) über eine SSL-Verschlüsselte Verbindung an den Server
-2. Der Server prüft, ob der Nutzer, dessen Token er erhalten hat, bereits für die entsprechende Prozedur abgestimmt hat.
+1. Der authentifizierte Nutzer sendet sein Authentifizierungstoken, den Vorgang zu der er abstimmen möchte und seine Stimme(Ja/Nein/Enthaltung) über eine SSL-Verschlüsselte Verbindung an den Server
+2. Der Server prüft, ob der Nutzer, dessen Token er erhalten hat, bereits für die entsprechenden Vorgang abgestimmt hat.
     1. Hat der Nutzer noch nicht abgestimmt speichert der Server, dass der Nutzer abgestimmt hat
-    2. und zählt das akkumulierte Ergebnis der Prozedur im entsprechenden Bereich(Ja/Nein/Enthaltung) um eine Stimme nach oben.
-    3. Danach prüft der Server, ob der Nutzer schon Aktivität auf der Prozedur hatte.
-    4. Hatte der Nutzer noch nicht mit der Prozedur interagiert, speichert der Server Aktivität für den Nutzer zu der Prozedur.
-3. Die neuen Werte der Prozedur werden nun zurück an das Endgerät des Nutzers gegeben und die Darstellung aktualisiert.
+    2. und zählt das akkumulierte Ergebnis des Vorgangs im entsprechenden Bereich(Ja/Nein/Enthaltung) um eine Stimme nach oben.
+    3. Danach prüft der Server, ob der Nutzer schon Aktivität auf dem Vorgang hatte.
+    4. Hatte der Nutzer noch nicht mit dem Vorgang interagiert, speichert der Server Aktivität für den Nutzer zu dem Vorgang.
+3. Die neuen Werte des Vorgangs werden nun zurück an das Endgerät des Nutzers gegeben und die Darstellung aktualisiert.
 4. Das Endgerät speichert (sofern nicht quittungsfrei abgestimmt wurde) die Stimme des Nutzers, so dass die konkrete Stimme dem Nutzer auf seinem Gerät angezeigt werden kann.
 
 ![](https://github.com/demokratie-live/democracy-assets/blob/master/docu/vote.png)
@@ -66,7 +66,28 @@ Notwendige Anonymitätsbedingunung für diese Vorgehensweise ist natürlich, das
 
 Überdies sorgt der Server natürlich dafür, Sie als Abstimmungsberechtigte/n zu identifizieren. Dies erfolgt gemäß nachstehendem Schaubild wie folgt: 
 
-Erklärung Ulf
+##### Registieren
+1. Das Gerät registriert sich automatisch mittels des Hashes der Device-ID am Server.
+2. Der Server gibt dem Gerät ein Authentifizierungstoken zurück, welches allen folgenden Netzwerkverkehr absichert.
+3. Um abzustimmen wird im [[MVP|todo]] von dem Nutzer verlangt seine Telefonnummer zu registrieren
+    1. Der Nutzer gibt seine Telefonnummer in der Client-Software an und sendet diese an den Server
+    2. Der Server generiert eine Zufallszahl und sendet diese, zusammen mit der Telefonnummer an einen SMS-Verifikations-Service.
+    3. Dieser sendet der Telefonnummer eine SMS mit der Zufallszahl.
+    4. Der Nutzer tippt die Zufallszahl im Client ein und sendet diese, zusammen mit dem Hash seiner Gerätekennung, an den Server
+    5. Der Server prüft die Gültigkeit der Zufallszahl und
+4. Der Server markiert das Gerät (Hash der Device-ID) als verifiziert
+5. Das Clientgerät ist nun abstimmungsberechtigt
+
+##### Login
+1. Das Gerät sendet den Hash seiner Device-ID an den Server
+2. Der Server prüft, ob das Gerät verifiziert ist
+3. Der Server sendet ein gültiges Authentifizierungstoken an den Client
+
+**TL;DR**
+- Im Prototyp gibt es keine Verifikation der Identität des Gerätes/Nutzers
+- Der Hash der Device-ID dient als primärer Identifikator des Gerätes/Nutzers
+- Die Telefonnummer dient der Verifikation der Identität des Gerätes/Nutzers
+- (nicht abgebildet) Es ist geplant die Länderkennung der Telefonnummer als zusätzliche Metadaten zu der Device-ID zu speichern, um die Stimmberechtigung auf Länder zu begrenzen (Abstimmen zu Vorgängen des Bundestags nur mit einer deutschen Handynummer (Vorwahl: +49))
 
 ![Client -> Server: Authentification](https://github.com/demokratie-live/democracy-assets/blob/master/docu/auth.png)
 
