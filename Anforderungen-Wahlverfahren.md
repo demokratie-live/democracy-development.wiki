@@ -59,6 +59,6 @@
    
    - [Datenschutz Grundverordnung](https://dsgvo-gesetz.de/) 
 
-###Quelle
+### Quelle
 
 Skript zur Vorlesung Kryptographische Wahlverfahren, B. Löwe/C. Kempka, 2013, Link:http://crypto.iti.kit.edu/fileadmin/User/Vorlesung_kryptische_Wahlverfahren/skript_01.pdf
