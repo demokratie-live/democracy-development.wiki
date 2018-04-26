@@ -41,16 +41,16 @@ Praktisch bedeutet dies, dass eine Quittung ihrer Abstimmungsentscheidung ledigl
 
 ![](https://github.com/demokratie-live/democracy-assets/blob/master/docu/Abstimmung.png)
 
-#### Registieren
+#### Abstimmen
 
-Das Abstimmen und akkumulieren der Stimme funktioniert im Detail also wie folgt
+Das Abstimmen und akkumulieren der Stimme funktioniert im Detail also wie folgt:
 
-1. Der authentifizierte Nutzer sendet sein Authentifizierungstoken, den Vorgang zu der er abstimmen möchte und seine Stimme(Ja/Nein/Enthaltung) über eine SSL-Verschlüsselte Verbindung an den Server
+1. Der authentifizierte Nutzer sendet sein Authentifizierungstoken, den Vorgang zu der er abstimmen möchte und seine Stimme(Ja/Nein/Enthaltung) über eine SSL-verschlüsselte Verbindung an den Server.
 2. Der Server prüft, ob der Nutzer, dessen Token er erhalten hat, bereits für die entsprechenden Vorgang abgestimmt hat.
     1. Hat der Nutzer noch nicht abgestimmt speichert der Server, dass der Nutzer abgestimmt hat
     2. und zählt das akkumulierte Ergebnis des Vorgangs im entsprechenden Bereich(Ja/Nein/Enthaltung) um eine Stimme nach oben.
-    3. Danach prüft der Server, ob der Nutzer schon Aktivität auf dem Vorgang hatte.
-    4. Hatte der Nutzer noch nicht mit dem Vorgang interagiert, speichert der Server Aktivität für den Nutzer zu dem Vorgang.
+    3. Danach prüft der Server, ob der Nutzer schon eine Aktivität auf dem Vorgang hatte.
+    4. Hatte der Nutzer noch nicht mit dem Vorgang interagiert, speichert der Server eine Aktivität für den Nutzer zu dem Vorgang.
 3. Die neuen Werte des Vorgangs werden nun zurück an das Endgerät des Nutzers gegeben und die Darstellung aktualisiert.
 4. Das Endgerät speichert (sofern nicht quittungsfrei abgestimmt wurde) die Stimme des Nutzers, so dass die konkrete Stimme dem Nutzer auf seinem Gerät angezeigt werden kann.
 
