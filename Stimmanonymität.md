@@ -41,9 +41,9 @@ Praktisch bedeutet dies, dass eine Quittung ihrer Abstimmungsentscheidung ledigl
 
 ![](https://github.com/demokratie-live/democracy-assets/blob/master/docu/Abstimmung.png)
 
-Das Abstimmen und akkumulieren der Stimme funktioniert im Detail also wie folgt:
+#### Registieren
 
-![](https://github.com/demokratie-live/democracy-assets/blob/master/docu/vote.png)
+Das Abstimmen und akkumulieren der Stimme funktioniert im Detail also wie folgt
 
 1. Der authentifizierte Nutzer sendet sein Authentifizierungstoken, den Vorgang zu der er abstimmen möchte und seine Stimme(Ja/Nein/Enthaltung) über eine SSL-Verschlüsselte Verbindung an den Server
 2. Der Server prüft, ob der Nutzer, dessen Token er erhalten hat, bereits für die entsprechenden Vorgang abgestimmt hat.
@@ -53,6 +53,8 @@ Das Abstimmen und akkumulieren der Stimme funktioniert im Detail also wie folgt:
     4. Hatte der Nutzer noch nicht mit dem Vorgang interagiert, speichert der Server Aktivität für den Nutzer zu dem Vorgang.
 3. Die neuen Werte des Vorgangs werden nun zurück an das Endgerät des Nutzers gegeben und die Darstellung aktualisiert.
 4. Das Endgerät speichert (sofern nicht quittungsfrei abgestimmt wurde) die Stimme des Nutzers, so dass die konkrete Stimme dem Nutzer auf seinem Gerät angezeigt werden kann.
+
+![](https://github.com/demokratie-live/democracy-assets/blob/master/docu/vote.png)
 
 #### TL;DR
 - Die Anonymität der Stimme des Nutzers ist nur so sicher, wie das Handy, welches er benutzt (sofern quittiert abgestimmt wird).
