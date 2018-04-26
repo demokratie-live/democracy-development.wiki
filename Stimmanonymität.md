@@ -37,11 +37,13 @@ Unser eigentlicher Dienst, die DEMOCRACY App, splittet sich wiederum in 2 Teile,
 
 Wenn wir nun davon sprechen, dass unser Konzept vorsieht, jede Ihrer Abstimmungsentscheidungen (im Application Client) von Ihren personenbezogenen Identifikationsdaten (im Application Server) zu trennen, sprechen wir technisch gesehen von einer sogenannten “serverseitigen Profiling-Daten-Vermeidung”. 
 
-Praktisch bedeutet dies, dass eine Quittung ihrer Abstimmungsentscheidung lediglich lokal auf Ihrem Handy (im Application Client) verbleibt, während Ihre Stimme serverseitig nur akkumuliert gespeichert wird, indem in der procedurespezifischen Voting-Table (je nach Stimmverhalten) eine Stimme (in der Ja-Nein- bzw. Enthaltungsspalte) auf das vorherige Ergebnis addiert und in der procedurespezifischen Voted-Tabelle ihre User-ID hinterlegt wird. Das [schematische Datenbankmodell](https://github.com/demokratie-live/democracy-assets/blob/master/docu/ServerDatabase.png) können Sie sich im Detail hier ansehen.
+Praktisch bedeutet dies, dass eine Quittung ihrer Abstimmungsentscheidung lediglich lokal auf Ihrem Handy (im Application Client) verbleibt, während Ihre Stimme serverseitig nur akkumuliert gespeichert wird, indem in der procedurespezifischen Voting-Table (je nach Stimmverhalten) eine Stimme (in der Ja-Nein- bzw. Enthaltungsspalte) auf das vorherige Ergebnis addiert und in der procedurespezifischen Voted-Tabelle ihre User-ID hinterlegt wird (vgl. Abbildung). Das [schematische Datenbankmodell](https://github.com/demokratie-live/democracy-assets/blob/master/docu/ServerDatabase.png) können Sie sich im Detail hier ansehen.
 
 ![](https://github.com/demokratie-live/democracy-assets/blob/master/docu/Abstimmung.png)
 
 Das Abstimmen und akkumulieren der Stimme funktioniert im Detail also wie folgt:
+
+![](https://github.com/demokratie-live/democracy-assets/blob/master/docu/vote.png)
 
 1. Der authentifizierte Nutzer sendet sein Authentifizierungstoken, den Vorgang zu der er abstimmen möchte und seine Stimme(Ja/Nein/Enthaltung) über eine SSL-Verschlüsselte Verbindung an den Server
 2. Der Server prüft, ob der Nutzer, dessen Token er erhalten hat, bereits für die entsprechenden Vorgang abgestimmt hat.
@@ -51,8 +53,6 @@ Das Abstimmen und akkumulieren der Stimme funktioniert im Detail also wie folgt:
     4. Hatte der Nutzer noch nicht mit dem Vorgang interagiert, speichert der Server Aktivität für den Nutzer zu dem Vorgang.
 3. Die neuen Werte des Vorgangs werden nun zurück an das Endgerät des Nutzers gegeben und die Darstellung aktualisiert.
 4. Das Endgerät speichert (sofern nicht quittungsfrei abgestimmt wurde) die Stimme des Nutzers, so dass die konkrete Stimme dem Nutzer auf seinem Gerät angezeigt werden kann.
-
-![](https://github.com/demokratie-live/democracy-assets/blob/master/docu/vote.png)
 
 #### TL;DR
 - Die Anonymität der Stimme des Nutzers ist nur so sicher, wie das Handy, welches er benutzt (sofern quittiert abgestimmt wird).
