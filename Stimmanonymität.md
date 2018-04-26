@@ -13,7 +13,7 @@ Bei der klassischen Papierwahl, wie sie in Deutschland für politische Wahlen ve
 
 Gelöst werden bei einem solchen, sogenannten Wahlverfahren also mindestens 2 Probleme: <br>**(1) das Urnenbuchproblem** und **(2) das Auszählungsproblem**. 
 
-Während sich das Urnenbuchproblem mit der Frage beschäftigt: „Wer darf an der Abstimmung teilnehmen?“ und die Berechtigten eben im sogenannten Urnenbuch führt, befasst sich zweiteres Problem damit, dass die von Berechtigen abgegebenen Stimmen unter der Wahrung des Wahlgeheimnis (Anonymität) korrekt und nachvollziehbar (Nachvollziehbarkeit) ausgezählt werden.
+Während sich das Urnenbuchproblem mit der Frage beschäftigt: „Wer darf an der Abstimmung teilnehmen?“ und die Berechtigten eben im sogenannten Urnenbuch führt, befasst sich zweiteres Problem damit, dass die von Berechtigten abgegebenen Stimmen unter der Wahrung des Wahlgeheimnis (Anonymität) korrekt und nachvollziehbar (Nachvollziehbarkeit) ausgezählt werden.
 
 Bezogen auf das Beispiel der klassischen Papierwahl, bedeutet dies, dass der/die Abstimmungsberechtigte zunächst seine Berechtigung im Urnenbuch durch die Wahlkommission prüfen lassen muss (Lösung des Urnenbuchproblems auf Basis der Wählerkartei), bevor er auf einem vorher leeren Stimmzettel, den er in einer Wahlkabine ausfüllt und anschließend in die Urne wirft, durch ein Kreuz, seine Stimme anonym abgibt. Der Wähler kann sich dabei selbst davon überzeugen, dass sein Stimmzettel in der Urne gelandet ist - er hat ihn schließlich selbst hineingeworfen - und durch Wahlbeobachtung kann sichergestellt werden, dass das Wahlergebnis richtig ausgezählt wird. 
 
