@@ -92,7 +92,7 @@ Wie bereits erwähnt, ermöglichen wir Ihnen im MVP die Option, auch quittungsfr
 #### Anmerkungen zu diesem Verfahren
 - Im Prototyp gibt es keine Verifikation der Identität des Gerätes/Nutzers
 - Der Hash der Device-ID dient als primärer Identifikator des Gerätes/Nutzers
-- Die Telefonnummer dient der Verifikation der Identität des Gerätes/Nutzers
+- Ab dem MVP dient die Telefonnummer der Verifikation der Identität des Gerätes/Nutzers
 - (nicht abgebildet) Es ist geplant die Länderkennung der Telefonnummer als zusätzliche Metadaten zu der Device-ID zu speichern, um die Stimmberechtigung auf Länder zu begrenzen (Abstimmen zu Vorgängen des Bundestags nur mit einer deutschen Handynummer (Vorwahl: +49))
 
 
