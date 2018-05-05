@@ -1,4 +1,4 @@
-Der Fragebogen 06 wurde am 23.03.2018 an 560 Spender und Interessierte versendet und am XX.0X.2018 ausgewertet
+Der Fragebogen 06 wurde am 23.03.2018 an 560 Spender und Interessierte versendet und am 30.04.2018 ausgewertet
 
 Folgende Fragen wurden gestellt:
 - Wie zufrieden sind Sie damit, dass der DEMOCRACY Prototyp nur als App für iOS und Android erscheint?
