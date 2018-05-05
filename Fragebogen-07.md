@@ -6,7 +6,7 @@ Folgende Fragen wurden gestellt:
   - Das bisherige Produkt hat ihre Erwartungen...?
   - Welche Funktionen der bisherigen Features erachten Sie am wichtigsten
 - Wenn nein, warum haben Sie die App noch nicht getestet?
-  - Welche Funktionen aus der unterstehenden Liste wollen Sie als nächstes umgesetzt sehen?
+- Welche Funktionen aus der unterstehenden Liste wollen Sie als nächstes umgesetzt sehen?
 
 # 📱 DEMOCRACY App: #7 Fragenbogen - Zum Prototyp
 
