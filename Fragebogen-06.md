@@ -92,3 +92,21 @@ Fragebogen #5: https://github.com/demokratie-live/democracy-development/wiki/Fra
 # Rückschlüsse
 
 [Anonymisierte Ergebnisse des Fragebogens 06](https://democracyapp.typeform.com/report/NBXORR/vVlSMVB3Yia2UOkT)
+
+## Zufriedenheit mit der App-Lösung
+In Summe sind (nur) 46,7% aller Befragten zufrieden bzw. sehr zufrieden mit unserer Entscheidung, DEMOCRACY zunächst als iOS-/Android-App herauszubringen. 39% stehen dieser Entscheidung neutral gegenüber; die restlichen 10, bzw. 2,2% geben an, unzufrieden oder sogar sehr unzufrieden damit zu sein. Aus unserer Perspektive ein absolut verständliches Ergebnis. Ein Fragebogenbeantwortender bringt es sehr treffend auf den Punkt, indem er schreibt: “Schade, aber für den Anfang Ok”. Vielen Dank für so viel entgegengebrachtes Vertrauen und dass Sie verstehen, dass wir die Dinge Schritt für Schritt angehen müssen. 
+ 
+## Browser-Version
+Auf die Frage, ob Sie befürworten würden, ebenfalls Zugriff auf DEMOCRACY per Browser zu erhalten, gibt eine große Mehrheit (74,9%) dann erwartungsgemäß “Ja” bzw. “eher ja” an, lediglich 6,5% brauchen nach eigenen Angaben keine Browser-Version. Für uns ist damit bestätigt: DEMOCRACY braucht definitiv eine Desktop-Version – ob es dann schlussendlich die Browser-Version oder eine Desktop-App wird, entscheidet sich in den nächsten Wochen.
+ 
+## Features der Desktop-Version
+Mit welchen Funktionen diese Desktop-Version ausgestattet werden sollte, klärt die Auswertung der Frage 3 des vorherigen Fragebogens.
+Knapp 58% der Befragten geben an, Beiträge von anderen Nutzern lieber in der Desktop-Version als in der App lesen zu wollen (Rang 1), gefolgt davon, sich über die Gesetzgebungsverfahren zu informieren (Rang 2 mit 54%) , eigene Beiträge einzubringen (Rang 3 mit 35%) sowie die Abstimmungsergebnisse zu analysieren (Rang 4, ebenfalls 35%). Abstimmen wollen nur 18% über den PC und auch das Liken von anderen Beiträgen, so die Ergebnisse, könne man getrost von seinem Handy machen. Das sind wertvolle Informationen, die wir in der Konzeption der Desktop-Version bedenken werden – vielen Dank.
+  
+## Monatliche Unterstützung
+Wow – In Summe können sich 67% der Befragten vorstellen, das DEMOCRACY Projekt dauerhaft zu unterstützen, insofern Sie der Prototyp überzeugt. 
+Das sind wunderbare Aussichten. Haben Sie eigentlich schon den Prototyp getestet? Hier nochmal der Link zum Anmeldeformular: https://www.democracy-deutschland.de/invite/E93BE499
+ 
+ 
+## Slogan
+Sie haben abgestimmt. Nun ist die Entscheidung getroffen. Der offizielle Slogan für das Projekt ist mit 32% aller Stimmen “DEMOCRACY – Weil Deine Meinung zählt”. Eine nach unserem Geschmack passende Devise – auch für das Auswahlverfahren dieses Slogans.
