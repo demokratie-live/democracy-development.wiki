@@ -24,7 +24,7 @@ Die Ausarbeitung erfolgte in Kleingruppen; die Vorstellung im Plenum.
 - Produkte unsichtbar - Haftung/Gewährleistung in Frage
 
 ### Das demokratische Immunsystem/ökonomischer Ausgleich versagt.
-Der Sozialvertrag als bürgerschaftlicher Vertrag steht in Frage, weil die demokratische Selbst??? versagt.
+Der Sozialvertrag als bürgerschaftlicher Vertrag steht in Frage, weil die demokratische Selbstkorrektur versagt.
 
 #### Geringverdiener
 - Bildungsarmut: Wissen, Kompetenz
@@ -60,7 +60,35 @@ Flucht vor Ängsten?
   - Schnelle Probleme erfordern schnelle Lösungen
   - z.b. Atomausstieg
 
-### 
+### Demokratische Ästhetik & Krankheit
+#### Schwindel
+- Orientierungslosigkeit / verwirrt
+- Überfülle an Veränderungen
+- Spagat zwischen ästetischer, politischer, ökologischer, ökonomischer, ethischer und sozialer Entwicklung
+
+#### Antriebslosigkeit
+- Depression
+- Visionslosigkeit
+- von negativ zu positiv Erzählung
+- Fehlenden Chancen auf Erfolg
+
+#### Narzistische Kränkung
+- Erwachsenwerden können
+- Selbstwirksamkeit
+
+#### Lösungen
+- Co-Kreativität entfalten lernen - Gestaltungskompetenz, darin entwickeln, ausbilden
+- Spiel/Experimentierräume - Frei: 3 Jahre Neues/Prozedur ausprobieren dürfen
+
+#### Slogan
+- "Mit Demokratie spielt man nicht!"
+
+#### Hyperallergie gegen Mündikeit
+- Psycho-Somatische Übersensibilität gegen fluides, ungesu ??? Vorgehen
+- Metastasierender Tumor der soz. syst.  Ausdifferenzierung
+
+Vorgehen:
+
 
 ## Teilnehmende
 - Prof. Dr. Ulrich Hemel (Weltethos-Institut)
