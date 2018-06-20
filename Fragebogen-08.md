@@ -1,12 +1,10 @@
 Der Fragebogen 08 wurde am xx.06.2018 an 2687 Spender und Newsletterabonnenten versendet und am tt.mm.2018 ausgewertet
 
 Folgende Fragen wurden gestellt:
-- Haben Sie die DEMOCRACY Beta bereits getestet?
-- Wenn ja, wie zufrieden sind sie mit dem bisherigen Produkt?
-  - Das bisherige Produkt hat ihre Erwartungen...?
-  - Welche Funktionen der bisherigen Features erachten Sie am wichtigsten
-- Wenn nein, warum haben Sie die App noch nicht getestet?
-- Welche Funktionen aus der unterstehenden Liste wollen Sie als nächstes umgesetzt sehen?
+- Haben Sie die den letzten DEMOCRACY Newsletter doppelt erhalten?
+- Haben Sie den Newsletter gelesen?
+- Wie zufrieden sind Sie damit, dass zum 01.10. (MVP Release) auch eine informierende Browser-Version von DEMOCRACY erscheinen wird?
+- Verbreitung von Papieren in den Sozialen Medien: Neutrales Bild oder Campaigning?
 
 # 📱 DEMOCRACY App: Fragenbogen #8 
 
