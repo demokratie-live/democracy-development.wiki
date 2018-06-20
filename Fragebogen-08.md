@@ -1,4 +1,4 @@
-Der Fragebogen 08 wurde am xx.06.2018 an 2687 Spender und Newsletterabonnenten versendet und am tt.mm.2018 ausgewertet
+Der Fragebogen 08 wurde am 20.06.2018 an 2687 Spender und Newsletterabonnenten versendet und am tt.mm.2018 ausgewertet
 
 Folgende Fragen wurden gestellt:
 - Haben Sie die den letzten DEMOCRACY Newsletter doppelt erhalten?
