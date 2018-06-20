@@ -14,6 +14,7 @@ nach der etwas schwächeren Beteiligung beim letzten Fragebogen (208 Antworten),
 https://democracyapp.typeform.com/to/D7yZs5
 
 Die Umfrage ist bis Montag, den 02.07. um 10:00 Uhr geöffnet.
+
 Auf eine rege Beteiligung und mit herzlichen Grüßen,
 
 Ihr Marius Krüger & Team DEMOCRACY
