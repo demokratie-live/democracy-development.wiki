@@ -19,7 +19,7 @@ Auf eine rege Beteiligung und mit herzlichen Grüßen,
 Ihr Marius Krüger & Team DEMOCRACY
 
 
-RÜCKSCHLÜSSE
+RÜCKSCHLÜSSE<br>
 01 2/3 Beta-Tester <br>
 02 Hinderungsgründe <br>
 03 Zufriedenheit mit dem Produkt <br>
