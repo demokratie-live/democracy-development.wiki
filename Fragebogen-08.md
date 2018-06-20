@@ -14,19 +14,18 @@ nach der etwas schwächeren Beteiligung beim letzten Fragebogen (208 Antworten),
 https://democracyapp.typeform.com/to/D7yZs5
 
 Die Umfrage ist bis Montag, den 02.07. um 10:00 Uhr geöffnet.
-
 Auf eine rege Beteiligung und mit herzlichen Grüßen,
 
 Ihr Marius Krüger & Team DEMOCRACY
 
 
 RÜCKSCHLÜSSE
-01 2/3 Beta-Tester
-02 Hinderungsgründe
-03 Zufriedenheit mit dem Produkt
-04 Erwartungen eher übertroffen
-05 Wichtigstes Feature
-06 Nächstes Feature
+01 2/3 Beta-Tester <br>
+02 Hinderungsgründe <br>
+03 Zufriedenheit mit dem Produkt <br>
+04 Erwartungen eher übertroffen <br>
+05 Wichtigstes Feature <br>
+06 Nächstes Feature <br>
 
 Anonymisierte Ergebnisse der Umfrage können Sie hier einsehen:
 https://democracyapp.typeform.com/report/ovIUCz/gQ34Yynqo3rai57o
