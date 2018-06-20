@@ -1,4 +1,4 @@
-Der Fragebogen 07 wurde am 05.05.2018 an 829 Spender und Interessierte versendet und am xx.xx.2018 ausgewertet
+Der Fragebogen 07 wurde am 05.05.2018 an 829 Spender und Interessierte versendet und am 19.06.2018 ausgewertet
 
 Folgende Fragen wurden gestellt:
 - Haben Sie die DEMOCRACY Beta bereits getestet?
