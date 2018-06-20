@@ -4,6 +4,7 @@ Folgende Fragen wurden gestellt:
 - Haben Sie die den letzten DEMOCRACY Newsletter doppelt erhalten?
 - Haben Sie den Newsletter gelesen?
 - Wie zufrieden sind Sie damit, dass zum 01.10. (MVP Release) auch eine informierende Browser-Version von DEMOCRACY erscheinen wird?
+- Haben Sie das Gefühl, dass wir Ihr Feedback angemessen berücksichtigen?
 - Verbreitung von Papieren in den Sozialen Medien: Neutrales Bild oder Campaigning?
 
 # 📱 DEMOCRACY App: Fragenbogen #8 
