@@ -74,4 +74,4 @@ Fragebogen #7: https://github.com/demokratie-live/democracy-development/wiki/Fra
 
 # Rückschlüsse
 
-[Anonymisierte Ergebnisse des Fragebogens 07](https://democracyapp.typeform.com/report/D7yZs5/QadNcIItpPxxgGXW)
+[Anonymisierte Ergebnisse des Fragebogens 08](https://democracyapp.typeform.com/report/D7yZs5/QadNcIItpPxxgGXW)
