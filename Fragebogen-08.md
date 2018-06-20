@@ -71,6 +71,7 @@ Fragebogen #3: https://github.com/demokratie-live/democracy-development/wiki/Fra
 Fragebogen #4: https://github.com/demokratie-live/democracy-development/wiki/Fragebogen-04<br>
 Fragebogen #5: https://github.com/demokratie-live/democracy-development/wiki/Fragebogen-05<br>
 Fragebogen #6: https://github.com/demokratie-live/democracy-development/wiki/Fragebogen-06<br>
+Fragebogen #7: https://github.com/demokratie-live/democracy-development/wiki/Fragebogen-07<br>
 
 
 # Rückschlüsse
