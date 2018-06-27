@@ -28,7 +28,7 @@ Mathematisch bildet der Wahl-O-Mat einen Mittelwert der eigenen Zustimmungen, Ab
 Vom Wahl-O-Mat werden alle zu den jeweiligen Wahlen zugelassenen Parteien berücksichtigt, die den Fragebögen beantwortet haben.
 
 **Kritik?**
-In der Kritik steht der Wahl-o-Mat vor allem dafür, nur die Aussagen von maximal acht Parteien gleichzeitig vergleichen. Die bpb begründet dies mit einer besseren Übersicht und Vergleichbarkeit. „Eine Auswertung von mehr als acht Parteien gleichzeitig kann im Wahl-O-Maten nicht mehr sinnvoll und für den Nutzer nachvollziehbar dargestellt werden.“ 
+In der Kritik steht der Wahl-o-Mat vor allem dafür, nur die Aussagen von maximal acht Parteien gleichzeitig zu vergleichen. Die bpb begründet dies mit einer besseren Übersicht und Vergleichbarkeit. „Eine Auswertung von mehr als acht Parteien gleichzeitig kann im Wahl-O-Maten nicht mehr sinnvoll und für den Nutzer nachvollziehbar dargestellt werden.“ 
 Im Juli 2015 gab die Bundesregierung an, bis 2016 auch Versionen des Wahl-O-Maten in Leichter Sprache und Deutscher Gebärdensprache zu prüfen. Bisher ist die Umsetzung nicht erfolgt.
 Grundsätzlich problematisch ist weiterhin, dass die von den Parteien behaupteten Positionen im Wahlkampf nicht mit dem späteren, tatsächlichen Verhalten übereinstimmen müssen – es liegt insofern nahe, auch das bisherige, reale Abstimmungsverhalten der Parlamentarier VAA's zu Grunde zu legen.
 
