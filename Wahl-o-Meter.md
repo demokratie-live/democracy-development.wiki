@@ -32,5 +32,5 @@ In der Kritik steht der Wahl-o-Mat vor allem dafür, nur die Aussagen von maxima
 Im Juli 2015 gab die Bundesregierung an, bis 2016 auch Versionen des Wahl-O-Maten in Leichter Sprache und Deutscher Gebärdensprache zu prüfen. Bisher ist die Umsetzung nicht erfolgt.
 Grundsätzlich problematisch ist weiterhin, dass die von den Parteien behaupteten Positionen im Wahlkampf nicht mit dem späteren, tatsächlichen Verhalten übereinstimmen müssen – es liegt insofern nahe, auch das bisherige, reale Abstimmungsverhalten der Parlamentarier VAA's zu Grunde zu legen.
 
-**Weitere Anwendungen**
+**Weitere Anwendungen?**
 An den Wahl-O-Mat angelehnt, entstanden auch themenspezifische Angebote wie der Digital-O-Mat (Netzpolitik) oder der Sozial-O-Mat (Sozialpolitik).
