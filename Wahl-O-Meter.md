@@ -8,3 +8,5 @@ In Vorbereitung auf eine anstehende Wahl ermöglicht ihnen dieses Tool, die eige
 (2) Wie hat der von mir gewählte Direktkandidat (in mir wichtigen Belangen) abgestimmt?
 
 Insgesamt mangelt es in unserer modernen repräsentativen Demokratien an Controllinginstrumenten, die uns als Bürger vor einer Wahl über die Qualität unserer Repräsentanten informieren. Der Wahl-o-Meter – ein noch umzusetzendes Feature unserer DEMOCRACY App – setzt genau an diesem Punkt an. 
+
+Dieses Konzeptpapier erklärt Ihnen insofern den konzeptuellen Ursprung, die genaue Ausgestaltung sowie die Anwendungsformen des Wahl-o-Meters.
