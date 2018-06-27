@@ -36,13 +36,9 @@ Grundsätzlich problematisch ist weiterhin, dass die von den Parteien behauptete
 An den Wahl-O-Mat angelehnt, entstanden auch themenspezifische Angebote wie der [Digital-O-Mat](https://bund.digital-o-mat.de) (Netzpolitik) oder der offensichtlich derzeit pausierende [Sozial-O-Mat](https://www.sozial-o-mat.de) (Sozialpolitik).
 
 ### 1.2 DEMOCRACY App
-Die DEMOCRACY App ist eine [Open-Source-Software](https://github.com/demokratie-live) des gleichnamigen Trägervereins [DEMOCRACY Deutschland e.V.](https://www.democracy-deutschland.de/#!donate). Mit DEMOCRACY können Sie in Echtzeit alle vergangenen, aktuellen und zukünftigen Abstimmungen des Deutschen Bundestages beobachten und sich entlang der offiziellen Parlamentsinformationen über diese Anträge und Gesetzesvorlagen informieren. Zusätzlich zur Information bekommen Sie als virtueller Bundestagsabgeordneter auch die Möglichkeit, selbst über die Papiere abzustimmen. DEMOCRACY fasst alle Einzel-Vota dann zu einem kumulierten Communityergebnis zusammen, welches noch vor der offiziellen Bundestagsentscheidung in-app publiziert und somit den Bundestagsabgeordneten übergeben wird. DEMOCRACY ermöglicht Ihnen insofern, den Grat der Bestätigung bzw. Ablehnung Ihrer Positionen in der Nutzerschaft zu ermitteln. 
+Die DEMOCRACY App ist eine [Open-Source-Software](https://github.com/demokratie-live) des gleichnamigen Trägervereins [DEMOCRACY Deutschland e.V.](https://www.democracy-deutschland.de/#!donate) Mit DEMOCRACY können Sie in Echtzeit alle vergangenen, aktuellen und zukünftigen Abstimmungen des Deutschen Bundestages beobachten und sich entlang der offiziellen Parlamentsinformationen über diese Anträge und Gesetzesvorlagen informieren. Zusätzlich zur Information bekommen Sie als virtueller Bundestagsabgeordneter auch die Möglichkeit, selbst über die Papiere abzustimmen. DEMOCRACY fasst alle Einzel-Vota dann zu einem kumulierten Communityergebnis zusammen, welches noch vor der offiziellen Bundestagsentscheidung in-app publiziert und somit den Bundestagsabgeordneten übergeben wird. DEMOCRACY ermöglicht Ihnen insofern, den Grat der Bestätigung bzw. Ablehnung Ihrer Positionen in der Nutzerschaft zu ermitteln. 
 Parallel dazu und nach dem offiziellen Entscheid, können Sie dieses individuelle bzw. mehrheitliche Abstimmungsverhalten mit den offiziellen Resultaten des Bundestags, der Fraktionen  bzw. dem einzelnen Abgeordneten vergleichen. 
-Durch regelmäßiges Abstimmen in der App, nehmen Sie als Benutzer Stellung ("Zustimmung" – "Ablehnung" – "Enthaltung")
 
-DEMOCRACY erlaubt Ihnen insofern Ihre Vertretung im Bundestag an echten Entscheidungen zu messen.
+Durch regelmäßiges Abstimmen in der App nehmen Sie als BenutzerIn also Stellung ("Zustimmung" – "Ablehnung" – "Enthaltung") zu den konkreten Abstimmungen im Bundestag – genau wie beim Wahl-O-Mat zu den 30 Thesen.
 
-
-
- 
-
+Obschon wir uns begrifflich an der bekannten Bezeichnung des Wahl-O-Mats ("Automat") anlehnen, weißt der **"Wahl-⦻-Meter"** doch einen entscheidenden Unterschied auf: Die Übereinstimmungen bzw. Differenzen zwischen Ihren und den Politiker-/Parteipositionen werden auf Basis der tatsächlichen Entscheidungen im Bundestag "gemessen". Der Wahl-O-Meter ist insofern ein Werkzeug zum evident-messenden Beurteilen von politischer Vertretung.
