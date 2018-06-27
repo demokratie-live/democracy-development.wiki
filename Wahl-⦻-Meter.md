@@ -45,3 +45,6 @@ Durch regelmäßiges Abstimmen in der App nehmen Sie als BenutzerIn also Stellun
 Obschon wir uns begrifflich an der bekannten Bezeichnung des Wahl-O-Mats ("Automat") anlehnen, weißt der **"Wahl-⦻-Meter"** doch einen entscheidenden Unterschied auf: Die Übereinstimmungen bzw. Differenzen zwischen Ihren und den PolitikerInnen-/Parteipositionen werden auf Basis der tatsächlichen Entscheidungen im Bundestag "gemessen". Der Wahl-O-Meter ist insofern ein Werkzeug zum evidenten Beurteilen von qualitativer (subjektiver) politischer Vertretung.
 
 ## 2. Funktionsweise des Wahl-⦻-Meter
+Vergeht also eine Legislaturperiode regelmäßigen Abstimmens Ihrerseits und Sie fragen sich kurz vor der anstehenden Wahl, welche politische Richtung Sie mit Ihren beiden Stimmen stärken möchten, hat der DEMOCRACY Wahl-⦻-Meter die Lösung parat.
+
+Denn DEMOCRACY kann für Dich in Echtzeit die Partei berechnen, die zu Deinem (vergangenen) Abstimmungs-Verhalten die größte Übereinstimmung aufweist. Insofern kann der Wahlprozess für Dich endlich entlang von Sachfragen geführt und die Wahlversprechen durch Politikcontrolling überprüft werden.
