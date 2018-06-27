@@ -33,4 +33,4 @@ Im Juli 2015 gab die Bundesregierung an, bis 2016 auch Versionen des Wahl-O-Mate
 Grundsätzlich problematisch ist weiterhin, dass die von den Parteien behaupteten Positionen im Wahlkampf nicht mit dem späteren, tatsächlichen Verhalten übereinstimmen müssen – es liegt insofern nahe, auch das bisherige, reale Abstimmungsverhalten der Parlamentarier VAA's zu Grunde zu legen.
 
 **Weitere Anwendungen?**
-An den Wahl-O-Mat angelehnt, entstanden auch themenspezifische Angebote wie der Digital-O-Mat (Netzpolitik) oder der Sozial-O-Mat (Sozialpolitik).
+An den Wahl-O-Mat angelehnt, entstanden auch themenspezifische Angebote wie der [Digital-O-Mat](https://bund.digital-o-mat.de) (Netzpolitik) oder der offensichtlich derzeit pausierende [Sozial-O-Mat](https://www.sozial-o-mat.de) (Sozialpolitik).
