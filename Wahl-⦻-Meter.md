@@ -12,8 +12,8 @@ Insgesamt mangelt es in unserer modernen repräsentativen Demokratie also an Con
 
 Dieses Konzeptpapier erklärt Ihnen insofern den konzeptuellen Ursprung, die genaue Ausgestaltung sowie die Anwendungsformen des **Wahl-⦻-Meter**s. 
 
-## 1. Konzeptueller Ursprung
-### 1.1 Wahl-o-Mat
+## 1. Konzeptueller Ursprung des Wahl-⦻-Meter
+### 1.1 Wahl-O-Mat
 Gemäß [Wikipedia](https://de.wikipedia.org/wiki/Wahl-O-Mat) ist der Wahl-O-Mat eine Entscheidungshilfe für aktuell anstehende Europa-, Bundestags- und Landtagswahlen. Er ist in die Kategorie der [Voting Advice Applications (VAA)](https://de.wikipedia.org/wiki/Voting_advice_application) einzuordnen. Gemäß Definition können solche Anwendungen Teilnehmern politischer Wahlen helfen, einen Kandidaten oder eine Partei zu finden, der/die seinen politischen Einstellungen am nächsten kommt.
 
 Konzeptuell basiert der Wahl-O-Mat auf dem [„StemWijzer“](https://www.stemwijzer.nl) aus den Niederlanden (Instituut voor Publiek en Politiek, IPP). In Deutschland wurde er erstmalig zur Bundestagswahl 2002 in Zusammenarbeit mit der [studentischen Agentur für politische Kommunikation Politikfabrik](https://de.wikipedia.org/wiki/Politikfabrik) angeboten. Seitdem die Bundeszentrale für Politische Bildung in das Projekt eingestiegen ist, steht er in etwa vier Wochen vor der jeweiligen Europa-, Bundestags- und Landtagswahl zur Verfügung.
