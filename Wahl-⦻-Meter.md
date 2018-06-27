@@ -42,3 +42,5 @@ Parallel dazu und nach dem offiziellen Entscheid, können Sie dieses individuell
 Durch regelmäßiges Abstimmen in der App nehmen Sie als BenutzerIn also Stellung ("Zustimmung" – "Ablehnung" – "Enthaltung") zu den konkreten Abstimmungen im Bundestag – genau wie beim Wahl-O-Mat zu den 30 Thesen.
 
 Obschon wir uns begrifflich an der bekannten Bezeichnung des Wahl-O-Mats ("Automat") anlehnen, weißt der **"Wahl-⦻-Meter"** doch einen entscheidenden Unterschied auf: Die Übereinstimmungen bzw. Differenzen zwischen Ihren und den Politiker-/Parteipositionen werden auf Basis der tatsächlichen Entscheidungen im Bundestag "gemessen". Der Wahl-O-Meter ist insofern ein Werkzeug zum evident-messenden Beurteilen von politischer Vertretung.
+
+## 2. Funktionsweise des Wahl-⦻-Meter
