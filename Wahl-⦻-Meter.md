@@ -8,12 +8,12 @@ In Vorbereitung auf eine anstehende Wahl ermöglicht ihnen dieses Tool, die eige
 - Haben die Parteien das Versprochene umgesetzt und 
 - wie hat der von mir gewählte Direktkandidat / die von mir gewählte Partei (in mir wichtigen Belangen) abgestimmt?
 
-Insgesamt mangelt es in unserer modernen repräsentativen Demokratie also an Controllinginstrumenten, die uns als BürgerInnen (insbesondere vor einer Wahl) über die Qualität unserer RepräsentantInnen informieren. Der Wahl-o-Meter – ein noch umzusetzendes Feature unserer [DEMOCRACY App](www.democracy-deutschland.de) – setzt genau an diesem Punkt an. 
+Insgesamt mangelt es in unserer modernen repräsentativen Demokratie also an Controllinginstrumenten, die uns als BürgerInnen (insbesondere vor einer Wahl) über die Qualität unserer RepräsentantInnen informieren. Der **Wahl-⦻-Meter** – ein noch umzusetzendes Feature unserer [DEMOCRACY App](www.democracy-deutschland.de) – setzt genau an diesem Punkt an. 
 
-Dieses Konzeptpapier erklärt Ihnen insofern den konzeptuellen Ursprung, die genaue Ausgestaltung sowie die Anwendungsformen des **Wahl-O-Meter**s. 
+Dieses Konzeptpapier erklärt Ihnen insofern den konzeptuellen Ursprung, die genaue Ausgestaltung sowie die Anwendungsformen des **Wahl-⦻-Meter**s. 
 
 ## 1. Konzeptueller Ursprung
-### 1.1. Wahl-o-Mat
+### 1.1 Wahl-o-Mat
 Gemäß [Wikipedia](https://de.wikipedia.org/wiki/Wahl-O-Mat) ist der Wahl-O-Mat eine Entscheidungshilfe für aktuell anstehende Europa-, Bundestags- und Landtagswahlen. Er ist in die Kategorie der [Voting Advice Applications (VAA)](https://de.wikipedia.org/wiki/Voting_advice_application) einzuordnen. Gemäß Definition können solche Anwendungen Teilnehmern politischer Wahlen helfen, einen Kandidaten oder eine Partei zu finden, der/die seinen politischen Einstellungen am nächsten kommt.
 
 Konzeptuell basiert der Wahl-O-Mat auf dem [„StemWijzer“](https://www.stemwijzer.nl) aus den Niederlanden (Instituut voor Publiek en Politiek, IPP). In Deutschland wurde er erstmalig zur Bundestagswahl 2002 in Zusammenarbeit mit der [studentischen Agentur für politische Kommunikation Politikfabrik](https://de.wikipedia.org/wiki/Politikfabrik) angeboten. Seitdem die Bundeszentrale für Politische Bildung in das Projekt eingestiegen ist, steht er in etwa vier Wochen vor der jeweiligen Europa-, Bundestags- und Landtagswahl zur Verfügung.
@@ -34,3 +34,15 @@ Grundsätzlich problematisch ist weiterhin, dass die von den Parteien behauptete
 
 **Weitere Anwendungen?**
 An den Wahl-O-Mat angelehnt, entstanden auch themenspezifische Angebote wie der [Digital-O-Mat](https://bund.digital-o-mat.de) (Netzpolitik) oder der offensichtlich derzeit pausierende [Sozial-O-Mat](https://www.sozial-o-mat.de) (Sozialpolitik).
+
+### 1.2 DEMOCRACY App
+Die DEMOCRACY App ist eine [Open-Source-Software](https://github.com/demokratie-live) des gleichnamigen Trägervereins [DEMOCRACY Deutschland e.V.](https://www.democracy-deutschland.de/#!donate). Mit DEMOCRACY können Sie in Echtzeit alle vergangenen, aktuellen und zukünftigen Abstimmungen des Deutschen Bundestages beobachten und sich entlang der offiziellen Parlamentsinformationen über diese Anträge und Gesetzesvorlagen informieren. Zusätzlich zur Information bekommen Sie als virtueller Bundestagsabgeordneter auch die Möglichkeit, selbst über die Papiere abzustimmen. DEMOCRACY fasst alle Einzel-Vota dann zu einem kumulierten Communityergebnis zusammen, welches noch vor der offiziellen Bundestagsentscheidung in-app publiziert und somit den Bundestagsabgeordneten übergeben wird. DEMOCRACY ermöglicht Ihnen insofern, den Grat der Bestätigung bzw. Ablehnung Ihrer Positionen in der Nutzerschaft zu ermitteln. 
+Parallel dazu und nach dem offiziellen Entscheid, können Sie dieses individuelle bzw. mehrheitliche Abstimmungsverhalten mit den offiziellen Resultaten des Bundestags, der Fraktionen  bzw. dem einzelnen Abgeordneten vergleichen. 
+Durch regelmäßiges Abstimmen in der App, nehmen Sie als Benutzer Stellung ("Zustimmung" – "Ablehnung" – "Enthaltung")
+
+DEMOCRACY erlaubt Ihnen insofern Ihre Vertretung im Bundestag an echten Entscheidungen zu messen.
+
+
+
+ 
+
