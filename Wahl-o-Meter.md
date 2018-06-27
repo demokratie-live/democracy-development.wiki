@@ -14,7 +14,7 @@ Dieses Konzeptpapier erklärt Ihnen insofern den konzeptuellen Ursprung, die gen
 
 ## 1. Konzeptueller Ursprung
 ### 1.1. Wahl-o-Mat
-Gemäß [Wikipedia](https://de.wikipedia.org/wiki/Wahl-O-Mat) ist der Wahl-O-Mat eine Entscheidungshilfe für aktuell anstehende Europa-, Bundestags- und Landtagswahlen. Er ist in die Kategorie der Voting Advice Applications (VAA) einzuordnen. Gemäß Definition können solche Anwendungen Teilnehmern politischer Wahlen helfen, einen Kandidaten oder eine Partei zu finden, der/die seinen politischen Einstellungen am nächsten kommt.
+Gemäß [Wikipedia](https://de.wikipedia.org/wiki/Wahl-O-Mat) ist der Wahl-O-Mat eine Entscheidungshilfe für aktuell anstehende Europa-, Bundestags- und Landtagswahlen. Er ist in die Kategorie der [Voting Advice Applications (VAA)](https://de.wikipedia.org/wiki/Voting_advice_application) einzuordnen. Gemäß Definition können solche Anwendungen Teilnehmern politischer Wahlen helfen, einen Kandidaten oder eine Partei zu finden, der/die seinen politischen Einstellungen am nächsten kommt.
 
 Konzeptuell basiert der Wahl-O-Mat auf dem [„StemWijzer“](https://www.stemwijzer.nl) aus den Niederlanden (Instituut voor Publiek en Politiek, IPP). In Deutschland wurde er erstmalig zur Bundestagswahl 2002 in Zusammenarbeit mit der [studentischen Agentur für politische Kommunikation Politikfabrik](https://de.wikipedia.org/wiki/Politikfabrik) angeboten. Seitdem die Bundeszentrale für Politische Bildung in das Projekt eingestiegen ist, steht er in etwa vier Wochen vor der jeweiligen Europa-, Bundestags- und Landtagswahl zur Verfügung.
 
@@ -30,6 +30,7 @@ Vom Wahl-O-Mat werden alle zu den jeweiligen Wahlen zugelassenen Parteien berüc
 **Kritik?**
 In der Kritik steht der Wahl-o-Mat vor allem dafür, nur die Aussagen von maximal acht Parteien gleichzeitig vergleichen. Die bpb begründet dies mit einer besseren Übersicht und Vergleichbarkeit. „Eine Auswertung von mehr als acht Parteien gleichzeitig kann im Wahl-O-Maten nicht mehr sinnvoll und für den Nutzer nachvollziehbar dargestellt werden.“ 
 Im Juli 2015 gab die Bundesregierung an, bis 2016 auch Versionen des Wahl-O-Maten in Leichter Sprache und Deutscher Gebärdensprache zu prüfen. Bisher ist die Umsetzung nicht erfolgt.
+Grundsätzlich problematisch ist weiterhin, dass die von den Parteien behaupteten Positionen im Wahlkampf nicht mit dem späteren, tatsächlichen Verhalten übereinstimmen müssen – es liegt insofern nahe, auch das bisherige, reale Abstimmungsverhalten der Parlamentarier VAA's zu Grunde zu legen.
 
 **Weitere Anwendungen**
 An den Wahl-O-Mat angelehnt, entstanden auch themenspezifische Angebote wie der Digital-O-Mat (Netzpolitik) oder der Sozial-O-Mat (Sozialpolitik).
