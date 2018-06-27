@@ -27,7 +27,7 @@ Als Auswertung erhalten Sie als Benutzer ein Balkendiagramm, das zeigt, mit welc
 Mathematisch bildet der Wahl-O-Mat einen Mittelwert der eigenen Zustimmungen, Ablehnungen und neutralen Antworten mit den Positionen jeder Partei für die 30 Thesen und sortiert diese Werte absteigend.
 Vom Wahl-O-Mat werden alle zu den jeweiligen Wahlen zugelassenen Parteien berücksichtigt, die den Fragebögen beantwortet haben.
 
-**Kritik**
+**Kritik?**
 In der Kritik steht der Wahl-o-Mat vor allem dafür, nur die Aussagen von maximal acht Parteien gleichzeitig vergleichen. Die bpb begründet dies mit einer besseren Übersicht und Vergleichbarkeit. „Eine Auswertung von mehr als acht Parteien gleichzeitig kann im Wahl-O-Maten nicht mehr sinnvoll und für den Nutzer nachvollziehbar dargestellt werden.“ 
 Im Juli 2015 gab die Bundesregierung an, bis 2016 auch Versionen des Wahl-O-Maten in Leichter Sprache und Deutscher Gebärdensprache zu prüfen. Bisher ist die Umsetzung nicht erfolgt.
 
