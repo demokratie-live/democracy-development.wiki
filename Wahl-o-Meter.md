@@ -10,7 +10,7 @@ In Vorbereitung auf eine anstehende Wahl ermöglicht ihnen dieses Tool, die eige
 
 Insgesamt mangelt es in unserer modernen repräsentativen Demokratie also an Controllinginstrumenten, die uns als BürgerInnen (insbesondere vor einer Wahl) über die Qualität unserer RepräsentantInnen informieren. Der Wahl-o-Meter – ein noch umzusetzendes Feature unserer [DEMOCRACY App](www.democracy-deutschland.de) – setzt genau an diesem Punkt an. 
 
-Dieses Konzeptpapier erklärt Ihnen insofern den konzeptuellen Ursprung, die genaue Ausgestaltung sowie die Anwendungsformen des Wahl-O-Meters. 
+Dieses Konzeptpapier erklärt Ihnen insofern den konzeptuellen Ursprung, die genaue Ausgestaltung sowie die Anwendungsformen des **Wahl-O-Meter**s. 
 
 ## 1. Konzeptueller Ursprung
 ### 1.1. Wahl-o-Mat
