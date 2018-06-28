@@ -77,6 +77,7 @@ Kreuzt man ferner Ihr individuelles Stimmverhalten sogar mit den im parlamentari
 Weiter gefasst kann der Wahl-⦻-Meter aber auch darüber Auskunft geben, wie stark Sie die Community repräsentieren (3) bzw. ob Sie der Bundestag im Allgemeinen repräsentiert (4). Darüber hinausgehend ist ferner die Auswertung, welche Partei (5) bzw. welcher Abgeordneter (6) die Community "am besten repräsentiert" denkbar.
 
 ### 3. individuelles Stimmverhalten X Community-Stimmverhalten
+Kreuzt man Ihr individuelles Stimmverhalten mit dem der kumulierten der Community, erhalten Sie eine Aussage darüber, zu welchem Grat sie die Community vertreten. Geeignete unabhängige Direkt- bzw. Communitykandidaten könnten auf diese Weise relativ einfach gefunden werden. Als Darstellung sind hier ihr individuellen Übereinstimmungswerte wie auch ihre Positionierung auf einer eine Bestenliste [nach Übereinstimmung in %] denkbar.
 
 ### 4. individuelles Stimmverhalten X Bundestags-Stimmverhalten
 
