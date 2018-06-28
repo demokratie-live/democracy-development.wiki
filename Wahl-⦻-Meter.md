@@ -45,6 +45,19 @@ Durch regelmäßiges Abstimmen in der App nehmen Sie als BenutzerIn also Stellun
 Obschon wir uns begrifflich an der bekannten Bezeichnung des Wahl-O-Mats ("Automat") anlehnen, weißt der **"Wahl-⦻-Meter"** doch einen entscheidenden Unterschied auf: Die Übereinstimmungen bzw. Differenzen zwischen Ihren und den PolitikerInnen-/Parteipositionen werden auf Basis der tatsächlichen Entscheidungen im Bundestag "gemessen". Der Wahl-O-Meter ist insofern ein Werkzeug zum evidenten Beurteilen von qualitativer (subjektiver) politischer Vertretung.
 
 ## 2. Funktionsweise des Wahl-⦻-Meter
+Als BenutzerIn der DEMOCRACY App können Sie zu etwa ~800 Gesetzgebungsverfahren und ~1.500 Anträgen pro Legislaturperiode mit den drei Antwortmöglichkeiten „stimme zu“, „neutral = enthalte mich“ und „stimme nicht zu = lehne ab“ Stellung beziehen.
+Obschon die DEMOCRACY App diese politischen Profilingdaten serverseitig vermeidet (vgl. dazu unser Konzept zur [Stimmmanonymisierung](https://github.com/demokratie-live/democracy-development/wiki/Stimmanonymität) – Unterpunkt: Wie wird Stimmanonymität gewährleistet?), können Sie als NutzerIn einstellen, dass Quittungen ihrer einzelnen Abstimmungsentscheidungen lokal auf ihrem Handy verbleiben. Prinzipiell liegen auf ihrem Handy durch den Service der DEMOCRACY App also folgende Datenbestände vor:
+
+- Ihre Stellungnahme zum jeweiligen Bundestagsvorgang (Gesetz/Antrag) sowie 
+- die Stellungnahme des Bundestages, die sich 
+- a) aus den Stellungnahmen der einzelnen Fraktionen bzw.
+- b) aus den Stellungnahmen der Abgeordneten ergeben
+
+Sie können beliebig vielen Thesen doppeltes Gewicht geben. Es besteht auch die Möglichkeit, Thesen zu überspringen und später oder gar nicht zu bewerten. 
+Als Auswertung erhalten Sie als Benutzer ein Balkendiagramm, das zeigt, mit welcher Partei sie wie stark übereinstimmen sowie eine Tabelle mit dem detaillierten Vergleich der eigenen Antworten mit den Aussagen der ausgewählten Parteien.
+Mathematisch bildet der Wahl-O-Mat einen Mittelwert der eigenen Zustimmungen, Ablehnungen und neutralen Antworten mit den Positionen jeder Partei für die 30 Thesen und sortiert diese Werte absteigend.
+Vom Wahl-O-Mat werden alle zu den jeweiligen Wahlen zugelassenen Parteien berücksichtigt, die den Fragebögen beantwortet haben.
+
 Vergeht also eine Legislaturperiode regelmäßigen Abstimmens Ihrerseits und Sie fragen sich kurz vor der anstehenden Wahl, welche politische Richtung Sie mit Ihren beiden Stimmen stärken möchten, hat der DEMOCRACY Wahl-⦻-Meter die Lösung parat.
 
 Denn DEMOCRACY kann für Dich in Echtzeit die Partei berechnen, die zu Deinem (vergangenen) Abstimmungs-Verhalten die größte Übereinstimmung aufweist. Insofern kann der Wahlprozess für Dich endlich entlang von Sachfragen geführt und die Wahlversprechen durch Politikcontrolling überprüft werden.
