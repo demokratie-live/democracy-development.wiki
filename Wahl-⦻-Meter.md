@@ -66,6 +66,23 @@ Wahl-⦻-Meter-relevante Datenquellen sind im Kontext der DEMOCRACY App:
 -  die zu Fraktionsergebnissen akkumulierten Stellungnahmen (anwesender) Abgeordneter – im folgenden **Fraktions-Stimmverhalten** genannt
 -  die einzelnen Stellungnahmen (anwesender) Abgeordneter – im folgenden **Abgeordneten-Stimmverhalten** genannt.
 
+Betrachtet man den Wahl-⦻-Meter ausschließlich im Sinne eines Voting Advice Applications (VAA's), sind folgende Kombinationen denkbar. Wir erinnern uns: solche Anwendungen wollen den TeilnehmerInnen politischer Wahlen helfen, einen Kandidaten oder eine Partei zu finden, der/die seinen politischen Einstellungen am nächsten kommt. 
+
+### 1. individuelles Stimmverhalten X Fraktions-Stimmverhalten
+Kreuzt man Ihr individuelles Stimmverhalten mit den aus dem parlamentarischen Echtbetrieb hervorgehenden Fraktionsstellungnahmen, erhalten Sie eine Aussage darüber, wie stark sie in ihrem Stimmverhalten mit den im Bundestag vertretenen Parteien übereinstimmen, in kurz: Wer sie als Partei wie gut vertritt. Die Darstellung per Balkendiagramm mit je einem Übereinstimmungsbalken je Partei [in % Übereinstimmung] ist hierbei naheliegend.
+
+### 2. individuelles Stimmverhalten X Abgeordneten-Stimmverhalten
+Kreuzt man ferner Ihr individuelles Stimmverhalten sogar mit den im parlamentarischen Echtbetrieb geäußerten Abgeordnetenstellungnahmen, erhalten Sie zusätzlich eine Aussage darüber, welcher Abgeordnete sie wie gut vertritt. Diese Auswertung funktioniert allerdings nur für eine kleine Stichprobe aller in DEMOCRACY vorhandenen Abstimmungen – die namentlichen Abstimmungen. Als Darstellung sind sowohl ein absteigendes Abgeordneten-Ranking [mit Übereinstimmung in %]  sowie eine fixierte Anzeige für ihren Wahlkreis-Direktkandidaten [mit Übereinstimmung in %] denkbar.
+
+Weiter gefasst kann der Wahl-⦻-Meter aber auch darüber Auskunft geben, wie stark Sie die Community repräsentieren (3) bzw. ob Sie der Bundestag im Allgemeinen repräsentiert (4). Darüber hinausgehend ist ferner die Auswertung, welche Partei (5) bzw. welcher Abgeordneter (6) die Community "am besten repräsentiert" denkbar.
+
+### 3. individuelles Stimmverhalten X Community-Stimmverhalten
+
+### 4. individuelles Stimmverhalten X Bundestags-Stimmverhalten
+
+### 5. Community-Stimmverhalten X Fraktions-Stimmverhalten
+
+### 6. Community-Stimmverhalten X Abgeordneten-Stimmverhalten
 
 
 Genau wie beim Wahl-O-Mat gäbe es beim Wahl-⦻-Meter auch die die Möglichkeit, Thesen (=Vorgänge) zu überspringen und später oder gar nicht zu bewerten. 
