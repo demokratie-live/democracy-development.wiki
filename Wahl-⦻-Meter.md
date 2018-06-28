@@ -48,16 +48,23 @@ Obschon wir uns begrifflich an der bekannten Bezeichnung des Wahl-O-Mats ("Autom
 Als BenutzerIn der DEMOCRACY App können Sie zu etwa ~800 Gesetzgebungsverfahren und ~1.500 Anträgen pro Legislaturperiode mit den drei Antwortmöglichkeiten „stimme zu“, „neutral = enthalte mich“ und „stimme nicht zu = lehne ab“ Stellung beziehen.
 Obschon die DEMOCRACY App diese politischen Profilingdaten serverseitig vermeidet (vgl. dazu unser Konzept zur [Stimmmanonymisierung](https://github.com/demokratie-live/democracy-development/wiki/Stimmanonymität) – Unterpunkt: Wie wird Stimmanonymität gewährleistet?), können Sie als NutzerIn einstellen, dass Quittungen ihrer einzelnen Abstimmungsentscheidungen lokal auf ihrem Handy verbleiben. Prinzipiell liegen auf ihrem Handy durch den Service der DEMOCRACY App also folgende Datenbestände vor:
 
-- Ihre Stellungnahme zum jeweiligen Bundestagsvorgang (Gesetz/Antrag) sowie 
-- die Stellungnahme des Bundestages, die sich 
-- a) aus den Stellungnahmen der einzelnen Fraktionen bzw.
-- b) aus den Stellungnahmen der Abgeordneten ergeben
+- Ihre Stellungnahmen zu den jeweiligen Bundestagsvorgängen (Gesetzen/Anträgen) sowie 
+- die tatsächlichen Stellungnahmen aus dem Bundestages, die sich 
+- a) aus den realpolitischen, echten Stellungnahmen der einzelnen Fraktionen bzw.
+- b) aus dem tatsächlichen Abstimmungsverhalten der Abgeordneten ergeben.
 
-Sie können beliebig vielen Thesen doppeltes Gewicht geben. Es besteht auch die Möglichkeit, Thesen zu überspringen und später oder gar nicht zu bewerten. 
-Als Auswertung erhalten Sie als Benutzer ein Balkendiagramm, das zeigt, mit welcher Partei sie wie stark übereinstimmen sowie eine Tabelle mit dem detaillierten Vergleich der eigenen Antworten mit den Aussagen der ausgewählten Parteien.
-Mathematisch bildet der Wahl-O-Mat einen Mittelwert der eigenen Zustimmungen, Ablehnungen und neutralen Antworten mit den Positionen jeder Partei für die 30 Thesen und sortiert diese Werte absteigend.
-Vom Wahl-O-Mat werden alle zu den jeweiligen Wahlen zugelassenen Parteien berücksichtigt, die den Fragebögen beantwortet haben.
+Im Unterschied zum o.g. Wahl-O-Mat kann auf Basis dieser Daten nicht mehr nur das Ex-ante-Wahl-Versprechen einer Partei mit der Ex-ante-Wahl-Erwartung eines Bürgers verglichen werden, sondern eine viel tiefergehende Voting Advice Application entwickelt werden. Der Wahl-⦻-Meter ist eine Unternehmung in genau diese Richtung:
 
-Vergeht also eine Legislaturperiode regelmäßigen Abstimmens Ihrerseits und Sie fragen sich kurz vor der anstehenden Wahl, welche politische Richtung Sie mit Ihren beiden Stimmen stärken möchten, hat der DEMOCRACY Wahl-⦻-Meter die Lösung parat.
+Entsprechend des Wahl-O-Mat soll der/die NutzerIn mit dem Wahl-⦻-Meter, ein Auswertungsmöglichkeit zur Verfügung gestellt bekommen, die ihm für den parlamentarischen Echtbetrieb zeigt, mit welcher (Bundestagas-)Partei er/sie wie stark übereinstimmt. Mathematisch bildet der Wahl-⦻-Meter dafür ebenfalls Mittelwerte der eigenen Zustimmungen, Ablehnungen und neutralen Antworten mit den Zustimmungen, Ablehnungen und neutralen Antworten z.B. jeder Partei für die X vom Nutzer abgestimmten Vorgänge und sortiert diese Mittelwerte absteigend. Die Darstellung per Balkendiagramm ist hierbei naheliegend. 
 
-Denn DEMOCRACY kann für Dich in Echtzeit die Partei berechnen, die zu Deinem (vergangenen) Abstimmungs-Verhalten die größte Übereinstimmung aufweist. Insofern kann der Wahlprozess für Dich endlich entlang von Sachfragen geführt und die Wahlversprechen durch Politikcontrolling überprüft werden.
+Genau wie beim Wahl-O-Mat gäbe es beim Wahl-⦻-Meter auch die die Möglichkeit, Thesen (=Vorgänge) zu überspringen und später oder gar nicht zu bewerten. 
+
+Vergeht also eine Legislaturperiode regelmäßigen Abstimmens Ihrerseits und Sie fragen sich kurz vor einer anstehenden (Bundestags-)Wahl, welche politische Richtung Sie mit Ihren beiden Stimmen stärken möchten, hätte der DEMOCRACY Wahl-⦻-Meter die Lösung parat: Nämlich die zu Ihrem (vergangenen) Abstimmungsverhalten die größte Übereinstimmung aufweisende(n) Partei(en) – um bei diesem Beispiel zu bleiben.
+
+Auf diesen Erkenntnissen aufbauen, möchten wir im nachfolgenden Kapitel alle denkbaren Anwendungsszenarien für einen Wahl-⦻-Meter behandeln. Aufgegriffen werden dabei auch die Optionen den Wahl-⦻-Meter auf eine Stichprobe aller (beantworteten) BT-Vorgänge anzuwenden sowie diese in ihrer (subjektiven) Wichtigkeit selbstständig anzuordnen.
+
+## 3. Anwendungschancen des Wahl-⦻-Meter
+
+
+## 4. Kritische Würdigung
+Insofern kann der Wahlprozess für Dich endlich entlang von Sachfragen geführt und die Wahlversprechen durch Politikcontrolling überprüft werden.
