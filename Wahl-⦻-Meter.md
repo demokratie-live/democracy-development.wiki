@@ -59,6 +59,13 @@ Entsprechend des Wahl-O-Mats soll der/die NutzerIn mit dem Wahl-⦻-Meter, ein A
 Auf diesen Erkenntnissen aufbauend, möchten wir im nachfolgenden Kapitel alle Sinnvollen Anwendungsszenarien für einen Wahl-⦻-Meter behandeln. Aufgegriffen werden dabei auch die Optionen den Wahl-⦻-Meter auf eine Stichprobe aller (beantworteten) BT-Vorgänge anzuwenden sowie diese in ihrer (subjektiven) Wichtigkeit selbstständig zu gewichten.
 
 ## 3. Anwendungschancen des Wahl-⦻-Meter
+Wahl-⦻-Meter-relevante Datenquellen sind im Kontext der DEMOCRACY App:
+- Ihre inviduellen Stellungnahmen zu den (Bundestags-)Vorgängen – Im folgenden **individuelles Stimmverhalten** genannt
+- alle individuellen zum Communityergbnis akkumulierten Stellungnahmen – Im folgenden **Community-Stimmverhalten** genannt
+- die zum Bundestagsergebnis akkumulierten Stellungnahmen der Parteien/Abgeordneten – im folgenden **Bundestags-Stimmverhalten** genannt
+-  die zu Fraktionsergebnissen akkumulierten Stellungnahmen (anwesender) Abgeordneter – im folgenden **Fraktions-Stimmverhalten** genannt
+-  die einzelnen Stellungnahmen (anwesender) Abgeordneter – im folgenden **Abgeordneten-Stimmverhalten** genannt.
+
 
 
 Genau wie beim Wahl-O-Mat gäbe es beim Wahl-⦻-Meter auch die die Möglichkeit, Thesen (=Vorgänge) zu überspringen und später oder gar nicht zu bewerten. 
