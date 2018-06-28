@@ -59,6 +59,7 @@ Entsprechend des Wahl-O-Mats soll der/die NutzerIn mit dem Wahl-⦻-Meter, ein A
 Auf diesen Erkenntnissen aufbauend, möchten wir im nachfolgenden Kapitel alle Sinnvollen Anwendungsszenarien für einen Wahl-⦻-Meter behandeln. Aufgegriffen werden dabei auch die Optionen den Wahl-⦻-Meter auf eine Stichprobe aller (beantworteten) BT-Vorgänge anzuwenden sowie diese in ihrer (subjektiven) Wichtigkeit selbstständig zu gewichten.
 
 ## 3. Anwendungschancen des Wahl-⦻-Meter
+## 3.1 Inhaltliche Anwendungen
 Wahl-⦻-Meter-relevante Datenquellen sind im Kontext der DEMOCRACY App:
 - Ihre inviduellen Stellungnahmen zu den (Bundestags-)Vorgängen – Im folgenden **individuelles Stimmverhalten** genannt
 - alle individuellen zum Communityergbnis akkumulierten Stellungnahmen – Im folgenden **Community-Stimmverhalten** genannt
@@ -68,29 +69,48 @@ Wahl-⦻-Meter-relevante Datenquellen sind im Kontext der DEMOCRACY App:
 
 Betrachtet man den Wahl-⦻-Meter ausschließlich im Sinne eines Voting Advice Applications (VAA's), sind folgende Kombinationen denkbar. Wir erinnern uns: solche Anwendungen wollen den TeilnehmerInnen politischer Wahlen helfen, einen Kandidaten oder eine Partei zu finden, der/die seinen politischen Einstellungen am nächsten kommt. 
 
-### 1. individuelles Stimmverhalten X Fraktions-Stimmverhalten
+### 3.1.1 individuelles Stimmverhalten X Fraktions-Stimmverhalten
 Kreuzt man Ihr individuelles Stimmverhalten mit den aus dem parlamentarischen Echtbetrieb hervorgehenden Fraktionsstellungnahmen, erhalten Sie eine Aussage darüber, wie stark sie in ihrem Stimmverhalten mit den im Bundestag vertretenen Parteien übereinstimmen, in kurz: Wer sie als Partei wie gut vertritt. Die Darstellung per Balkendiagramm mit je einem Übereinstimmungsbalken je Partei [in % Übereinstimmung] ist hierbei naheliegend.
 
-### 2. individuelles Stimmverhalten X Abgeordneten-Stimmverhalten
+### 3.1.2 individuelles Stimmverhalten X Abgeordneten-Stimmverhalten
 Kreuzt man ferner Ihr individuelles Stimmverhalten sogar mit den im parlamentarischen Echtbetrieb geäußerten Abgeordnetenstellungnahmen, erhalten Sie zusätzlich eine Aussage darüber, welcher Abgeordnete sie wie gut vertritt. Diese Auswertung funktioniert allerdings nur für eine kleine Stichprobe aller in DEMOCRACY vorhandenen Abstimmungen – die namentlichen Abstimmungen. Als Darstellung sind sowohl ein absteigendes Abgeordneten-Ranking [mit Übereinstimmung in %]  sowie eine fixierte Anzeige für ihren Wahlkreis-Direktkandidaten [mit Übereinstimmung in %] denkbar.
 
-Weiter gefasst kann der Wahl-⦻-Meter aber auch darüber Auskunft geben, wie stark Sie die Community repräsentieren (3) bzw. ob Sie der Bundestag im Allgemeinen repräsentiert (4). Darüber hinausgehend ist ferner die Auswertung, welche Partei (5) bzw. welcher Abgeordneter (6) die Community "am besten repräsentiert" denkbar.
 
-### 3. individuelles Stimmverhalten X Community-Stimmverhalten
+Weiter gefasst kann der Wahl-⦻-Meter aber auch darüber Auskunft geben, wie stark Sie die Community repräsentieren (3.1.3) bzw. ob Sie der Bundestag im Allgemeinen repräsentiert (3.1.4). Darüber hinausgehend ist ferner die Auswertung, welche Partei (3.1.5) bzw. welcher Abgeordneter (3.1.6) die Community "am besten repräsentiert" denkbar.
+
+### 3.1.3 individuelles Stimmverhalten X Community-Stimmverhalten
 Kreuzt man Ihr individuelles Stimmverhalten mit dem der kumulierten der Community, erhalten Sie eine Aussage darüber, zu welchem Grat sie die Community vertreten. Geeignete unabhängige Direkt- bzw. Communitykandidaten könnten auf diese Weise relativ einfach gefunden werden. Als Darstellung sind hier ihr individuellen Übereinstimmungswerte wie auch ihre Positionierung auf einer eine Bestenliste [nach Übereinstimmung in %] denkbar.
 
-### 4. individuelles Stimmverhalten X Bundestags-Stimmverhalten
+### 3.1.4 individuelles Stimmverhalten X Bundestags-Stimmverhalten
+Kreuzt man Ihr individuelles Stimmverhalten mit dem kumulierten Gesamt-Bundestags-Ergebnissen, erhalten Sie eine Aussage darüber, inwiefern der Bundestag im allgemeinen für Sie als Volksvertretung funktioniert. Wichtig ist, an dieser Stelle zu verstehen, dass diese Ergebnisse einen Bias enthalten, denn abgestimmt wird im Bundestag geschäftsordnungbedingt ohnehin nur über solche Anträge/Gesetzesvorlagen die von min. 5 Abgeordneten oder einer Fraktion eingebracht werden; diese Einbringungen müssen nicht zwingend die Anliegen aus der Bevölkerung repräsentieren. Weiterhin ist es logisch, dass über eingebrachte Papiere entweder einstimmig, aber zumindest mit Dafür-Stimme der einbringenden Fraktion abgestimmt wird. Das Ergebnis ist insofern dahingehend verzerrt, dass Sie zumindest immer eine Sockelübereinstimmung mit mindestens einer Partei haben. Als Darstellung für die o.g. Anwendung ist ein Übereinstimmungsbalken mit dem Bundestag als solchen [in %] denkbar.
 
-### 5. Community-Stimmverhalten X Fraktions-Stimmverhalten
+### 3.1.5 Community-Stimmverhalten X Fraktions-Stimmverhalten
+Kreuzt man überdies das aus allem individuellen Stimmverhalten hervorgehende Community-Stimmverhalten mit den Fraktionspositionen, erhalten Sie als App-Nutzerschaft eine Aussage darüber, welche Partei dem Community-Stimmverhalten am nächsten kommt. Mathematisch werden den Parteien hierbei die Communityergebnisse je Abstimmungsvorgang (z.B. "67% Zustimmung", "12% Enthaltung", "21% Ablehnung") je nach ihrem Abstimmungsverhalten (z.B. Zustimmung) zugerechnet und über die Anzahl der Vorgänge gemittelt. Als Darstellung ist auch hier ein Balkendiagramm mit je einem Übereinstimmungsbalken je Partei [in % Übereinstimmung zur Community] naheliegend. Problematisch ist diese Darstellung allerdings insofern, als das die dabei herauskommenden Ergebnisse in der derzeitigen Konfiguration der DEMOCRACY App uneindeutig interpretierbar sind. Ein Beispiel: Nehmen wir exemplarisch an, die Linke erziele eine 63%-Übereinstimmung mit der Community, würde uns das in zweierlei Hinsicht zu denken geben; a) die BürgerInnen würden tatsächlich alle links wählen, wenn sie sich mit den tatsächlichen Inhalten beschäftigen würden oder b) in der Community befinden sich überwiegend "politisch Linke".
+Zwischen diesen beiden möglichen Deutungsextremen können wir auch auf Basis unseres Konzepts, den Antragsteller in der App nicht prominent anzuzeigen, nicht unterscheiden. Insofern wohnt dieser Kreuzung kaum evidente Aussagekraft inne, obschon man Tendenzen über die nutzende Community aus ihr ableiten könnte. 
 
-### 6. Community-Stimmverhalten X Abgeordneten-Stimmverhalten
+### 3.1.6 Community-Stimmverhalten X Abgeordneten-Stimmverhalten
+Gleiches gilt auch für die Kreuzung des Community-Stimmverhaltens mit dem Abgeordnetenstimmverhalten. Mittels dieser Berechnungsmethode würde Sie als App-Nutzerschaft eine Aussage darüber erhalten, welcher Abgeordnete dem Community-Stimmverhalten am nächsten kommt. Mathematisch werden den Abgeordneten hierbei wie oben auch die Communityergebnisse je Abstimmungsvorgang (z.B. "67% Zustimmung", "12% Enthaltung", "21% Ablehnung") je nach ihrem Abstimmungsverhalten (z.B. Zustimmung) zugerechnet und über die Anzahl der Vorgänge gemittelt. Diese Auswertung funktioniert wie unter 2. beschrieben allerdings nur für die namentlichen Abstimmungen. Als Darstellung ist ein absteigendes Abgeordneten-Ranking [mit Übereinstimmung in %] denkbar. Problematisch ist diese Berechnung insofern, als das die Abgeordnete nicht zuletzt wegen der Fraktionsdisziplin sehr häufig mit ihren Parteien stimmen. Insofern gelten die Grenzen des Ansatzes 5. auch für 6. 
 
+## 3.2 Methodische Variationen
+Nachdem wir nun relativ lange die inhaltlichen Anwendungsgebiete des Wahl-⦻-Meters erläutert haben, widmet sich der folgende Abschnitt methodischer Variationen dieser inhaltlichen Anwendungen. Grundsätzlich gilt dafür zunächst, dass es beim beim Wahl-⦻-Meter genau wie beim Wahl-O-Mat auch die Möglichkeit gibt, Thesen (=Vorgänge) zu überspringen und später oder gar nicht zu bewerten, indem man sie gar nicht abstimmt. Das Messen des Wahl-⦻-Meters kann sich selbstredend nur auf diejenigen Vorgänge beziehen, die vom Nutzer auch abgestimmt wurden (Abstimmungsauswahl des Nutzers). Innerhalb dieser Abstimmungen ist es konzeptuell denkbar, den Wahl-⦻-Meter auf eine (gefilterte) Subauswahl von Vorgängen anzuwenden (3.2.1) und/oder Vorgänge oder Subauswahlen unterschiedlich zu gewichten (3.2.2).
 
-Genau wie beim Wahl-O-Mat gäbe es beim Wahl-⦻-Meter auch die die Möglichkeit, Thesen (=Vorgänge) zu überspringen und später oder gar nicht zu bewerten. 
+### 3.2.1 Community-Stimmverhalten X Abgeordneten-Stimmverhalten
+
 
 Vergeht also eine Legislaturperiode regelmäßigen Abstimmens Ihrerseits und Sie fragen sich kurz vor einer anstehenden (Bundestags-)Wahl, welche politische Richtung Sie mit Ihren beiden Stimmen stärken möchten, hätte der DEMOCRACY Wahl-⦻-Meter die Lösung parat: Nämlich die zu Ihrem (vergangenen) Abstimmungsverhalten die größte Übereinstimmung aufweisende(n) Partei(en) – um bei diesem Beispiel zu bleiben.
 
 ## 4. Kritische Würdigung
-Obschon sich der **"Wahl-⦻-Meter"** an der bekannten Bezeichnung des Wahl-O-Mats ("Automat") anlehnt, weißt er doch einen entscheidenden Unterschied auf: Die Übereinstimmungen bzw. Differenzen zwischen Ihren und den PolitikerInnen-/Parteipositionen werden auf Basis der tatsächlichen Entscheidungen im Bundestag "gemessen". Der Wahl-O-Meter ist insofern ein Werkzeug zum evidenten Beurteilen von qualitativer (subjektiver) politischer Vertretung.
+Obschon sich der **"Wahl-⦻-Meter"** an der bekannten Bezeichnung des Wahl-O-Mats ("Automat") anlehnt, weißt er doch einen entscheidenden Unterschied auf: Die Übereinstimmungen bzw. Differenzen zwischen z.B. Ihren und den PolitikerInnen-/Parteipositionen werden auf Basis der tatsächlichen Entscheidungen im Bundestag "gemessen". Der Wahl-O-Meter ist insofern ein Werkzeug zum evidenten Beurteilen von qualitativer (subjektiver) politischer Vertretung.
 
-Insofern kann der Wahlprozess für Dich endlich entlang von Sachfragen geführt und die Wahlversprechen durch Politikcontrolling überprüft werden.
+Obschon er damit ein riesiges Potential in Sachen Politikcontrolling und Voting Advice hebt, weißt der Wahl-⦻-Meter auch methodische Grenzen auf. Obwohl seine Benutzung prinzipiell auch ad-hoc funktioniert, hängt seine Aussagekraft, weil er vergangenheitsdatenbasiert arbeit, natürlich mit einer (Vorab-) Leistung des Nutzers ab; so wächst seine Aussagequalität mit der Anzahl der betätigten eigenen Stellungnahmen.
+
+Wendet man den Wahl-⦻-Meter zeitlich indifferent, z.B. auf die gesamte Legislaturperiode an, könnte dies (temporale)  Veränderungen in der eigenen politischen Einstellung über die Zeit unterschlagen (Mittelwertproblem). Es macht insofern Sinn den BenutzerInnen verschiedene Messintervalle anzubieten.
+
+Darüber hinaus werden vom Wahl-⦻-Meter in der Basisvariante nur die im Bundestag vertretenen Fraktionen erfasst, nicht aber die Kleinstparteien, die auch zur nächsten BT-Wahl zugelassen sind. Abhilfe könnte an dieser Stelle durch autorisierte Parteizugänge geleistet werden, über die sie ihre Stellungnahmen abgeben können. 
+
+Zusammenfassend kann gesagt werden, dass der Wahl-O-Mat seine Berechtigung als VAA durch den Wahl-⦻-Meter keinesfalls verliert. 
+In Bezugnahme auf die beiden oben aufgeworfenen Fragen: 
+- Haben die Parteien das Versprochene umgesetzt und 
+- wie hat der von mir gewählte Direktkandidat / die von mir gewählte Partei (in mir wichtigen Belangen) abgestimmt?
+kann bei entsprechender Nutzung des Service Wahl-⦻-Meter insbesondere Frage 2 sehr evident von Ihnen beantwortet werden.
+Auf diese Weise können Sie politische Kampagnen im Wahlprozess in Zukunft hoffentlich besser durchschauen und diejenigen politischen Richtungen stärken, die wirklich ihre Interessen vertreten. 
