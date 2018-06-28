@@ -39,9 +39,6 @@ An den Wahl-O-Mat angelehnt, entstanden auch themenspezifische weitere Angebote 
 Die DEMOCRACY App ist eine [Open-Source-Software](https://github.com/demokratie-live) des gleichnamigen Trägervereins [DEMOCRACY Deutschland e.V.](https://www.democracy-deutschland.de/#!donate) Mit DEMOCRACY können Sie in Echtzeit alle vergangenen, aktuellen und zukünftigen Abstimmungen des Deutschen Bundestages beobachten und sich entlang der offiziellen Parlamentsinformationen über diese Anträge und Gesetzesvorlagen informieren. Zusätzlich zur Information bekommen Sie als virtueller Bundestagsabgeordneter auch die Möglichkeit, selbst über die Papiere abzustimmen. DEMOCRACY fasst alle Einzel-Vota dann zu einem kumulierten Communityergebnis zusammen, welches noch vor der offiziellen Bundestagsentscheidung in-app publiziert und somit den Bundestagsabgeordneten übergeben wird. Damit ermöglicht DEMOCRACY Ihnen nicht nur, ihrer Stimme im politischen Berlin innerhalb der Legislaturperiode Gehör zu verleihen, sondern auch den Grat der Bestätigung bzw. Ablehnung Ihrer Positionen in der Nutzerschaft zu ermitteln. 
 Parallel dazu und nach dem offiziellen Entscheid, können Sie dieses individuelle bzw. mehrheitliche Abstimmungsverhalten mit den offiziellen Resultaten des Bundestags, der Fraktionen  bzw. dem einzelnen Abgeordneten vergleichen. 
 
-Durch regelmäßiges Abstimmen in der App nehmen Sie als BenutzerIn also Stellung ("Zustimmung" – "Ablehnung" – "Enthaltung") zu den konkreten Abstimmungen im Bundestag 
-– genau wie beim Wahl-O-Mat zu den 30 Thesen.
-
 ## 2. Funktionsweise des Wahl-⦻-Meters
 Als BenutzerIn der App DEMOCRACY können Sie zu etwa ~800 Gesetzgebungsverfahren und ~1.500 Anträgen pro Legislaturperiode mit den drei Antwortmöglichkeiten „stimme zu“, „neutral = enthalte mich“ und „stimme nicht zu = lehne ab“ Stellung beziehen
 – genau wie beim Wahl-O-Mat zu den 30 Thesen.
