@@ -94,10 +94,50 @@ Gleiches gilt auch für die Kreuzung des Community-Stimmverhaltens mit dem Abgeo
 ## 3.2 Methodische Variationen
 Nachdem wir nun relativ lange die inhaltlichen Anwendungsgebiete des Wahl-⦻-Meters erläutert haben, widmet sich der folgende Abschnitt methodischer Variationen dieser inhaltlichen Anwendungen. Grundsätzlich gilt dafür zunächst, dass es beim beim Wahl-⦻-Meter genau wie beim Wahl-O-Mat auch die Möglichkeit gibt, Thesen (=Vorgänge) zu überspringen und später oder gar nicht zu bewerten, indem man sie gar nicht abstimmt. Das Messen des Wahl-⦻-Meters kann sich selbstredend nur auf diejenigen Vorgänge beziehen, die vom Nutzer auch abgestimmt wurden (Abstimmungsauswahl des Nutzers). Innerhalb dieser Abstimmungen ist es konzeptuell denkbar, den Wahl-⦻-Meter auf eine (gefilterte) Subauswahl von Vorgängen anzuwenden (3.2.1) und/oder Vorgänge oder Subauswahlen unterschiedlich zu gewichten (3.2.2).
 
-### 3.2.1 Community-Stimmverhalten X Abgeordneten-Stimmverhalten
+### 3.2.1 Subauswahl
+Wie bereits erklärt, nehmen Sie als BenutzerIn mit der Stellungnahme zu bestimmten Vorgängen schon eine "Vorauswahl" für den Wahl-⦻-Meter vor; genauer definieren sie seinen Anwendungsbereich damit exakt. Der Wahl-⦻-Meter kann in seiner Basisvariante also bereits mit Fug und Recht behaupten, ihre politische Vertretung in den für Sie wichtigen Belangen zu messen. Darüber hinausgehend ist es denkbar, diese Gesamtauswahl in mehrere Subauswahlen zu zerlegen, um den Informationsgehalt des Meters noch anzureichern bzw. statistische Ausgleichseffekte abzufedern. In Frage kommt hier vor allem die Übertragung des Sachgebietsfilter auf den Wahl-⦻-Meter. Auf diese Weise wäre es ihnen z.B. möglich, [Anwendungsfall 3.1.1](https://github.com/demokratie-live/democracy-development/wiki/Wahl-⦻-Meter#311-individuelles-stimmverhalten-x-fraktions-stimmverhalten) und [Anwendungsfall 3.1.2](https://github.com/demokratie-live/democracy-development/wiki/Wahl-⦻-Meter#312-individuelles-stimmverhalten-x-abgeordneten-stimmverhalten) nicht über alle Themen, sondern in den einzelnen Sachgebieten zu messen. Als Sachgebiete bieten sich hierfür die 28 [Themengebiete aus dem Parlamentsinformationssystem DIP 21](https://dipbt.bundestag.de/dip21.web/bt) an, die lauten:
 
+1. Arbeit und Beschäftigung
+2. Ausländerpolitik, Zuwanderung
+3. Außenpolitik und internationale Beziehungen
+4. Außenwirtschaft
+5. Bildung und Erziehung
+6. Bundestag
+7. Energie
+8. Entwicklungspolitik
+9. Europapolitik und Europäische Union
+10. Gesellschaftspolitik, soziale Gruppen
+11. Gesundheit
+12. Innere Sicherheit
+13. Kultur
+14. Landwirtschaft und Ernährung
+15. Medien, Kommunikation und Informationstechnik
+16. Neue Bundesländer
+17. Öffentliche Finanzen, Steuern und Abgaben
+18. Politisches Leben, Parteien
+19. Raumordnung, Bau- und Wohnungswesen
+20. Recht
+21. Soziale Sicherung
+22. Sport, Freizeit und Tourismus
+23. Staat und Verwaltung
+24. Umwelt
+25. Verkehr
+26. Verteidigung
+27. Wirtschaft
+28. Wissenschaft, Forschung und Technologie 
 
-Vergeht also eine Legislaturperiode regelmäßigen Abstimmens Ihrerseits und Sie fragen sich kurz vor einer anstehenden (Bundestags-)Wahl, welche politische Richtung Sie mit Ihren beiden Stimmen stärken möchten, hätte der DEMOCRACY Wahl-⦻-Meter die Lösung parat: Nämlich die zu Ihrem (vergangenen) Abstimmungsverhalten die größte Übereinstimmung aufweisende(n) Partei(en) – um bei diesem Beispiel zu bleiben.
+So könnten Sie je Sachgebiet, ihr individuelles Abstimmungsverhalten mit dem
+- der Parteien bzw.
+- der Abgeordneten 
+
+vergleichen und/oder ihren individuellen Wahl-O-Meter zusammenstellen, indem Sie ihn (kumuliert) nur für z.B. ihre 5 wichtigsten Sachgebiete "Wirtschaft", "Verteidigung", "Soziale Sicherung", "Energie" und "Arbeit und Beschäftigung" anwenden (und somit mehrere Subauswahlen in gleicher Gewichtung zusammenfassen). Mathematisch wird zur Ergebnisberechnung hierbei immer noch die Formel des ungewichteten Mittelwerts (auf eine kleinere Stichprobe als die Grundgesamtheit) angewendet.
+
+### 3.2.2 Gewichtung
+Wenn der Wahl-O-Meter wie im Ende des letzten Abschnitts formuliert solche "Warenkorbergebnisse, z.B. auf Basis einer eigenen Sachgebietszusammenstellung ermöglicht, ist es überdies auch naheliegend, die einzelnen Elemente im Warenkorb unterschiedlich zu gewichten. In Anlehnung an den Wahl-O-Mat wäre es im Meter entsprechend möglich, beliebig vielen Sachgebieten doppeltes Gewicht geben. Hierbei auf die granularste Ebene, den einzelnen Vorgang zu gehen, erscheint nur bei Gering-Nutzern sinnvoll.
+
+Neben diesen Idee (1) der "gleichstarken 5 Sachgebiete" bzw. (2) "beliebig vielen doppelt-starken Sachgebieten" bei n Sachgebieten, könnten die ausgewählten Sachgebiete auch (3) in eine (gewichtende) Rangfolge gebracht werden. Zu unterscheiden wären dabei vorgegebene Gewichtungszahlen (z.B. 25,25,15,15,10) oder individuelle Gewichtungsmöglichkeiten. 
+
+Mathematisch verändert sich die Ergebnisberechnung damit hin zu einem gewichteten Mittelwert. Die Gewichtungskoeffizienten ergeben sich dabei gemäß der Gewichtungsregeln des oberen Absatzes.
 
 ## 4. Kritische Würdigung
 Obschon sich der **"Wahl-⦻-Meter"** an der bekannten Bezeichnung des Wahl-O-Mats ("Automat") anlehnt, weißt er doch einen entscheidenden Unterschied auf: Die Übereinstimmungen bzw. Differenzen zwischen z.B. Ihren und den PolitikerInnen-/Parteipositionen werden auf Basis der tatsächlichen Entscheidungen im Bundestag "gemessen". Der Wahl-O-Meter ist insofern ein Werkzeug zum evidenten Beurteilen von qualitativer (subjektiver) politischer Vertretung.
@@ -109,7 +149,7 @@ Wendet man den Wahl-⦻-Meter zeitlich indifferent, z.B. auf die gesamte Legisla
 Darüber hinaus werden vom Wahl-⦻-Meter in der Basisvariante nur die im Bundestag vertretenen Fraktionen erfasst, nicht aber die Kleinstparteien, die auch zur nächsten BT-Wahl zugelassen sind. Abhilfe könnte an dieser Stelle durch autorisierte Parteizugänge geleistet werden, über die sie ihre Stellungnahmen abgeben können. 
 
 Zusammenfassend kann gesagt werden, dass der Wahl-O-Mat seine Berechtigung als VAA durch den Wahl-⦻-Meter keinesfalls verliert. 
-In Bezugnahme auf die beiden oben aufgeworfenen Fragen: 
+In Bezugnahme auf die beiden oben aufgeworfenen Fragen
 - Haben die Parteien das Versprochene umgesetzt und 
 - wie hat der von mir gewählte Direktkandidat / die von mir gewählte Partei (in mir wichtigen Belangen) abgestimmt?
 
