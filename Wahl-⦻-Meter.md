@@ -112,5 +112,6 @@ Zusammenfassend kann gesagt werden, dass der Wahl-O-Mat seine Berechtigung als V
 In Bezugnahme auf die beiden oben aufgeworfenen Fragen: 
 - Haben die Parteien das Versprochene umgesetzt und 
 - wie hat der von mir gewählte Direktkandidat / die von mir gewählte Partei (in mir wichtigen Belangen) abgestimmt?
+
 kann bei entsprechender Nutzung des Service Wahl-⦻-Meter insbesondere Frage 2 sehr evident von Ihnen beantwortet werden.
 Auf diese Weise können Sie politische Kampagnen im Wahlprozess in Zukunft hoffentlich besser durchschauen und diejenigen politischen Richtungen stärken, die wirklich ihre Interessen vertreten. 
