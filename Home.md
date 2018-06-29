@@ -4,7 +4,8 @@ Die DEMOCRACY App - Demokratie für in die Hosentasche
 
 [[Anforderungen an Wahlverfahren|Anforderungen-Wahlverfahren]]
 
-[[Paper Stimmanonymität|Stimmanonymität]
+[[Paper Stimmanonymität|Stimmanonymität]]
+
 [[Paper Wahl ⦻ Meter|Wahl ⦻ Meter]]
 
 # Entwickler Hangout
