@@ -1,6 +1,6 @@
 Die DEMOCRACY App - Demokratie für in die Hosentasche
 
-[[Roadmap|Roadmap]]
+[Roadmap](https://www.democracy-deutschland.de/#!engineering)
 
 [[Anforderungen an Wahlverfahren|Anforderungen-Wahlverfahren]]
 
@@ -28,3 +28,5 @@ In jedem Fragebogen wird das Ergebnis des vorigen verlinkt und die formulierten 
 - [[Fragebogen 04|Fragebogen 04]]
 - [[Fragebogen 05|Fragebogen 05]]
 - [[Fragebogen 06|Fragebogen 06]]
+- [[Fragebogen 07|Fragebogen 07]]
+- [[Fragebogen 08|Fragebogen 08]]
