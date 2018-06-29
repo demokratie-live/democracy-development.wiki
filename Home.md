@@ -1,4 +1,4 @@
-Die DEMOCRACY App - Demokratie für in die Hosentasche
+DEMOCRACY – Weil Deine Stimme zählt!
 
 [Roadmap](https://www.democracy-deutschland.de/#!engineering)
 
