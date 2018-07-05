@@ -139,7 +139,7 @@ Mathematisch verändert sich die Ergebnisberechnung damit hin zu einem gewichtet
 ## 4. Kritische Würdigung
 Auch wenn sich der "Wahl-⦻-Meter" an der bekannten Bezeichnung des Wahl-O-Mats ("Automat") anlehnt, weißt er doch einen entscheidenden Unterschied auf: Die Übereinstimmungen bzw. Differenzen zwischen ihren und den PolitikerInnen-/Parteipositionen werden auf Basis der tatsächlichen Entscheidungen im Bundestag "gemessen". Der Wahl-O-Meter ist insofern ein Werkzeug zum evidenten Beurteilen (subjektiver) politischer Vertretung.
 
-Obschon er damit ein riesiges Potential in Sachen Politikcontrolling und Voting Advice hebt, weißt der Wahl-⦻-Meter auch methodische Grenzen auf. Obwohl seine Benutzung prinzipiell auch ad-hoc funktioniert, hängt seine Aussagekraft, weil er vergangenheitsdatenbasiert arbeit, natürlich mit einer (Vorab-) Leistung des Nutzers ab; so wächst seine Aussagequalität mit der Anzahl der betätigten eigenen Stellungnahmen.
+Obschon er damit ein riesiges Potential in Sachen Politikcontrolling und Voting Advice hebt, weißt der Wahl-⦻-Meter auch methodische Grenzen auf. Obwohl seine Benutzung prinzipiell auch ad-hoc funktioniert, hängt seine Aussagekraft, weil er vergangenheitsdatenbasiert arbeitet, natürlich von einer (Vorab-) Leistung des Nutzers ab; so wächst seine Aussagequalität mit der Anzahl der betätigten eigenen Stellungnahmen.
 
 Wendet man den Wahl-⦻-Meter zeitlich indifferent, z.B. auf die gesamte Legislaturperiode an, könnte dies (temporale)  Veränderungen in der eigenen politischen Einstellung über die Zeit unterschlagen (Mittelwertproblem). Es macht insofern Sinn den BenutzerInnen verschiedene Messintervalle anzubieten.
 
