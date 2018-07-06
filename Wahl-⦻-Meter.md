@@ -1,4 +1,4 @@
-![](https://github.com/demokratie-live/democracy-assets/blob/master/images/forfb2.png)
+![AltText](https://github.com/demokratie-live/democracy-assets/blob/master/images/Produkt-Wahlometer.png)
 
 ## Präambel
 
