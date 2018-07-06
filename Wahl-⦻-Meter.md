@@ -72,6 +72,7 @@ Kreuzt man Ihr individuelles Stimmverhalten mit den aus dem parlamentarischen Ec
 ### 3.1.2 individuelles Stimmverhalten X Abgeordneten-Stimmverhalten
 Kreuzt man ferner Ihr individuelles Stimmverhalten sogar mit den im parlamentarischen Echtbetrieb geäußerten Abgeordnetenstellungnahmen, erhalten Sie zusätzlich eine Aussage darüber, welcher Abgeordnete sie wie gut vertritt. Diese Auswertung funktioniert allerdings nur für eine kleine Stichprobe aller in der DEMOCRACY App vorhandenen Abstimmungen – die namentlichen Abstimmungen. Als Darstellung sind sowohl ein absteigendes Abgeordneten-Ranking [mit Übereinstimmung in %]  sowie eine fixierte Anzeige für ihren Wahlkreis-Direktkandidaten [mit Übereinstimmung in %] denkbar.
 
+![AltText](https://github.com/demokratie-live/democracy-assets/blob/master/images/Wahl-O-Meter.png)
 
 Weiter gefasst kann der Wahl-⦻-Meter aber auch darüber Auskunft geben, wie stark Sie die Community repräsentieren (3.1.3) bzw. ob Sie der Bundestag im Allgemeinen repräsentiert (3.1.4). Darüber hinausgehend ist ferner die Auswertung, welche Partei (3.1.5) bzw. welcher Abgeordneter (3.1.6) die Community "am besten repräsentiert" denkbar.
 
@@ -135,9 +136,6 @@ Wenn der Wahl-O-Meter wie im Ende des letzten Abschnitts formuliert solche "Ware
 Neben diesen Ideen, (1) der "gleichstarken 5 Sachgebiete" bzw. (2) "beliebig vielen doppelt-starken Sachgebieten" bei n Sachgebieten, könnten die ausgewählten Sachgebiete auch (3) in eine (gewichtende) Rangfolge gebracht werden. Zu unterscheiden wären dabei vorgegebene Gewichtungszahlen (z.B. 25,25,15,15,10) oder individuelle Gewichtungsmöglichkeiten. 
 
 Mathematisch verändert sich die Ergebnisberechnung damit hin zu einem gewichteten Mittelwert. Die Gewichtungskoeffizienten ergeben sich dabei gemäß der Gewichtungsregeln des oberen Absatzes.
-
-
-![AltText](https://github.com/demokratie-live/democracy-assets/blob/master/images/Wahl-O-Meter.png)
 
 
 ## 4. Kritische Würdigung
