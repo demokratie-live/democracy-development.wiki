@@ -136,7 +136,9 @@ Neben diesen Ideen, (1) der "gleichstarken 5 Sachgebiete" bzw. (2) "beliebig vie
 
 Mathematisch verändert sich die Ergebnisberechnung damit hin zu einem gewichteten Mittelwert. Die Gewichtungskoeffizienten ergeben sich dabei gemäß der Gewichtungsregeln des oberen Absatzes.
 
+
 ![AltText](https://github.com/demokratie-live/democracy-assets/blob/master/images/Wahl-O-Meter.png)
+
 
 ## 4. Kritische Würdigung
 Auch wenn sich der "Wahl-⦻-Meter" an der bekannten Bezeichnung des Wahl-O-Mats ("Automat") anlehnt, weißt er doch einen entscheidenden Unterschied auf: Die Übereinstimmungen bzw. Differenzen zwischen ihren und den PolitikerInnen-/Parteipositionen werden auf Basis der tatsächlichen Entscheidungen im Bundestag "gemessen". Der Wahl-O-Meter ist insofern ein Werkzeug zum evidenten Beurteilen (subjektiver) politischer Vertretung.
