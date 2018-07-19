@@ -1,1 +1,0 @@
-Moved to: https://github.com/demokratie-live/democracy-docu/wiki/Fragebogen-Template
