@@ -1,1 +1,1 @@
-Moved to: https://github.com/demokratie-live/democracy-docu/wiki/Zur%C3%BCck-zum-Vertrauen:-Was-lernen-wir-f%C3%BCr-unsere-Demokratie%3F
+Moved to: https://github.com/demokratie-live/democracy-docu/wiki/Zur%C3%BCck-zum-Vertrauen:-Was-lernen-wir-f%C3%BCr-unsere-Demokratie
